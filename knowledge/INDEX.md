@@ -1,5 +1,6 @@
 # WoW Forever Knowledge Base — Plague guild
 Data as of: 2026-11-07 b:1.60.1.70862 (newest client, product `wowf`, datamined) for talents, racials, Legacy and Camping. Dates, rulesets and world content: refreshed 2026-11-07 from Blizzard posts (6 Nov hotfixes, 10 Nov tuning notice). Editions, Camping, combat rules: 2026-09-15 b:blizzcon-demo. The beta closed 23 Oct 2026; launch is 4 Nov 2026.
+Newest live client: b:1.60.1.71619 (22 Dec 2026), registered but **not datamined here**. Only the Shaman notes and the two level-60 gear files were refreshed on 2026-12-26. Every other class, racial and system value predates the 10 Nov, 7 Dec and 15 Dec hotfixes: run `forever-refresh` before relying on them.
 Provenance tags: `[T<tier> <source-id> <date> b:<build>]`, see docs/sop-provenance.md and sources.md. Build labels in data/builds.json.
 
 Built 15 Sept 2026 from classicwowforever.com (talent calculator data chunk, racials, Legacy, Deep Dive recap), Warcraft Tavern hands-on racials, and Blizzard's official recaps. Everything is **pre-release demo data**; beta opens 17 Sept 2026 and values will shift. Treat "captured" as "seen in a BlizzCon demo tooltip," not "final."
@@ -20,7 +21,11 @@ Built 15 Sept 2026 from classicwowforever.com (talent calculator data chunk, rac
 | `mechanics.md` | Cross-class combat rules: hit/crit unification, weapon skill, Rage, threat, pets. Player-measured formulas allowed at T5 with the unconfirmed flag |
 | `systems-legacy-servers-dates.md` | Dates, editions, realmless rulesets, Legacy tree, Camping, combat rules, new zones/dungeons, quest log and vendor rules |
 | `gear/paladin-ret-20.md` | Retribution gear at the beta cap: weapon rule, two-hand targets, Blacksmithing. First file under `gear/` |
+| `gear/shaman-enhancement-60.md` | Enhancement Shaman at 60: stat weights, pre-raid targets, stand-ins, best weapons, talents, rotation, consumables, Tier 0.5 |
+| `gear/stat-priorities-60.md` | Hit and Expertise caps, and stat order for the specs researched so far |
 | `quests/wolfsbane-paladin.md` | The Wolfsbane weapon chain: confirmed steps, unverified tail, and the Classic quests ruled out of it. First file under `quests/` |
+
+Method for BiS lists and character reports: `docs/bis-method.md` (a procedure, so it lives outside `knowledge/`).
 
 ## Guild context
 *Provenance: guild choice, not game data. The Normal ruleset itself: [T1 blizz-news 2026-10-22] (article 24302070).*

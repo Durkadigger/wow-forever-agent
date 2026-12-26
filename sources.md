@@ -68,6 +68,13 @@ Wago product slug for Forever: **`wowf`** from 13 Oct 2026 (probe of 1.60.1.7063
 | `fan-wowforevertalents` | wowforevertalents.com — profession recipe and skill-level tables |
 | `gold-mmoexp` | mmoexp quest and levelling guides. **Gold-seller site.** Never cite as support for a value; verify every step in game before acting on it |
 | `press-icyveins` | Icy Veins articles and developer interviews. A Blizzard quote inside one is only as good as a verified Blizzard echo; do not promote it to tier 1 on the outlet's word |
+| `fan-itemdb` | Item databases used for stats, drop chances and prices: foreverchanges.pro, outof.games, metaforge.app, wowforeverbislist.com. Some guide tables leave out Intellect or Stamina, so open the full item page |
+| `sim-wowsims` | wowsims Forever branch, Enhancement stat weights: https://github.com/wowsims/forever/pull/1375 |
+| `sim-sixtysim` | SixtySim: https://sixtysim.com/guides/shaman/enhancement/gear/?fight=bench60 · https://sixtysim.com/guides/shaman/enhancement/stats/ |
+| `sim-mythicsim` | MythicSim BiS lists: https://mythicsim.com/wow-forever/bis/enhancement-shaman |
+| `fan-wowhandbook` | wowhandbook.com: stat priorities and hit caps, https://wowhandbook.com/classes/shaman/stat-priority/ |
+| `fan-swingtimer` | swingtimer.com: stat weights, https://swingtimer.com/wow-forever/stat-weights/ |
+| `fan-conquestcapped` | conquestcapped.com: gear, enchant, raid buff and Tier 0.5 guides. Its item tables leave out some stats |
 | `addon-leatrix` | leatrix.com — Leatrix Plus documentation (addon behaviour, not game data) |
 
 ## Deliberately not used

@@ -1,12 +1,13 @@
 # WoW Forever — Combat and resource mechanics (cross-class)
 
-Data as of: 2026-11-07 b:1.60.1.70790
+Data as of: 2026-11-07 b:1.60.1.70790 (hit caps line: 2026-12-26 b:1.60.1.71619)
 Provenance: [T1 blizz-forum 2026-10-02] and the tags on each line. This file holds rules that are not talents and not racials: resource generation, weapon skill, hit and crit, threat. Server-side formulas cannot be datamined, so player measurements are allowed here at tier 5 **only** when the line says Blizzard has not confirmed them; a tier 1–2 source replaces them. Added after wargame drill 02 (`docs/wargame/drill-02-questions.md`, root cause R2): the Warrior Rage change had no file to live in.
 Source: Blizzard staff posts in `data/forum/staff-posts.json`; the launch-client tables for anything the tables can show; player forum threads for measured formulas (tier 5, leads only).
 
 ## Hit and crit
 - Hit and crit are unified across spell, melee and ranged in Forever [T1 blizz-deepdive 2026-09-12] (`racials.md`). One hit stat, one crit stat; a melee racial crit bonus applies to spells and vice versa.
 - Classic baseline, not confirmed for Forever: 8% melee miss against a level-63 boss (9% dual-wield extra), 16% spell miss cap; treat these as assumptions and say so.
+- Working caps against a level 63 boss, from guides and sims, not confirmed by Blizzard: 8% melee and ranged hit, 17% spell hit (the sources used here give 17, not the Classic 16), 27% for dual-wield plain swings, about 6.5% Expertise from behind and 14% from the front [T5 fan-wowhandbook 2026-12-26]. Details by spec: `gear/stat-priorities-60.md`.
 
 ## Weapon skill
 - The weapon-skill racials (Orc axes, Human swords and maces, Dwarf guns, Troll bows) are gone; their replacements give crit or hit without a weapon condition [T1 blizz-deepdive 2026-09-12; T2 wago 2026-11-04 b:1.60.1.70790] (`racials.md`).

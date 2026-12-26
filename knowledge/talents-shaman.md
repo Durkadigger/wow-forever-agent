@@ -1,5 +1,5 @@
 # WoW Forever — Shaman Talents
-Data as of: 2026-11-07 b:1.60.1.70862 (Overrides block: datamined, tier 2). Generated lines below the block: 2026-10-27 b:beta, tier 3, superseded wherever the block covers the same talent.
+Data as of: 2026-11-07 b:1.60.1.70862 (Overrides block: datamined, tier 2). Hotfix block: 2026-12-26 b:1.60.1.71619, tier 1. Generated lines below the block: 2026-10-27 b:beta, tier 3, superseded wherever the block covers the same talent.
 Source: classicwowforever.com talent calculator chunk. Rank-1 captured tooltips; higher ranks are the site's estimates. Values change with each build.
 Provenance: [T3 cwf 2026-10-27 b:beta] applies to every talent line below unless an Overrides entry says otherwise. The tag date is the date this script fetched the site; the site's own capture may be earlier. Provenance tags: `[T<tier> <source-id> <date> b:<build>]`, see docs/sop-provenance.md and sources.md. Build labels in data/builds.json.
 
@@ -40,9 +40,20 @@ Provenance: [T3 cwf 2026-10-27 b:beta] applies to every talent line below unless
 - **Enhancement:** Stormstrike now 150% weapon damage (was normal weapon damage) with a 6 sec cooldown (was 8). Mental Dexterity is 50 / 100 / 150% of Intellect (was 33 / 67 / 100%). Flurry is 6 / 12 / 18 / 24 / 30% (was 5 / 10 / 15 / 20 / 25%). Improved Ghost Wolf moved to row 4. Maelstrom Weapon trigger chance doubled [T1 blizz-forum 2026-11-03] (a proc rate; not seen in the spell tables).
 - **Dual Wield:** spell 674 still has its SkillLineAbility row on the Shaman skill line, as in b:1.60.1.70634, but no talent, trigger or level grant was found and no trainer has been seen offering it; treat Shaman dual wield as unavailable until confirmed in game (unconfirmed; drill 02 finding F1, 7 Nov 2026). The new passive spell 1300344 "Dual Wield" (Off Hand weapons in the Off Hand) is not granted to any class by a SkillLineAbility row, a talent definition or another spell's trigger in b:1.60.1.70790, and was equally unreferenced in b:1.60.1.70634 [T2 wago 2026-11-04 b:1.60.1.70790].
 
-### 6 Nov 2026 post-launch notice (announcement; hotfix due Tue 10 Nov)
+### 6 Nov 2026 post-launch notice (announcement; the hotfix is live, see the 10 Nov block below)
 *[T1 blizz-forum 2026-11-06] Kaivax, "Class Tuning Incoming - November 10", https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-november-10/2404092/1. Current values in the tree below stay until the hotfix lands; the hotfix is server-side, so check it in game or in the 10 Nov hotfix notes.*
 - **Enhancement stat priority.** Current: Intellect and Spell Power are stronger than Strength and Attack Power for Enhancement (Blizzard's statement of live behaviour) [T1 blizz-forum 2026-11-06]. Announced: changes so that Strength is always Enhancement's strongest stat and its best items carry Strength or Attack Power with some Intellect or Spell Power; Blizzard tells levelling Enhancement Shamans to collect Strength and Attack Power gear from now on [T1 blizz-forum 2026-11-06]. The post does not say which numbers change (Mental Dexterity, Intellect scaling or Strength scaling).
+
+### 10 Nov to 18 Dec 2026 hotfixes (live; supersede the tree below and the blocks above wherever they overlap)
+*[T1 blizz-hotfix 2026-12-18] Blizzard's running hotfix thread, read 26 Dec 2026: https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-15-2026/2403040. Not checked against a datamine: build 1.60.1.71619 has not been snapshotted.*
+- **Enhancement, 10 Nov** (live in all regions 12 Nov): Stormstrike 100% weapon damage, 8 sec cooldown. Mental Dexterity 33 / 66 / 100% of Intellect. Maelstrom Weapon gives 20% less cast time and mana per stack at every rank; ranks now set how often it triggers, 6 / 7 / 8 / 9 / 10 times per minute. With 5 points that is a 60% chance per swing at 3.6 speed and 33% at 2.0 speed [T1 blizz-hotfix 2026-11-10; supersedes T2 wago b:1.60.1.70862].
+- **Imbues and totems, 10 Nov:** weapon imbues and weapon totems work together, so Windfury Weapon and Windfury Totem can both trigger on one attack [T1 blizz-hotfix 2026-11-10].
+- **Windfury Totem, 13 to 16 Nov and 1 Dec:** every melee ability can trigger it, apart from off-hand strikes. Its attacks now respect armor and have an internal cooldown (length not stated), and they get the attack power bonus [T1 blizz-hotfix 2026-12-01].
+- **Fixes, 16 to 25 Nov:** one Maelstrom Weapon stack set can no longer speed up two casts; Thundering Strikes no longer needs a weapon equipped; Flurry no longer loses charges to Windfury Totem attacks; Chain Lightning uses up Clearcasting at 5 Maelstrom stacks [T1 blizz-hotfix 2026-11-25].
+- **Enhancement, 7 Dec:** Maelstrom Weapon also gives 1 / 3 / 5 / 7 / 9% spell hit, and Lightning Bolt does 3 / 6 / 9 / 12 / 15% more damage per stack [T1 blizz-hotfix 2026-12-07; supersedes T2 wago b:1.60.1.70862].
+- **Elemental, 7 Dec:** Call of Thunder also cuts the mana cost of Lightning Bolt and Chain Lightning by 50%. Lightning Mastery cooldown 2 min [T1 blizz-hotfix 2026-12-07; supersedes T2 wago b:1.60.1.70862].
+- **Restoration, 15 Dec:** Riptide 8 sec cooldown, 20% of spell power per tick, a first tick when cast, and +50% to Chain Heal on the target. Purification also cuts Healing Wave and Chain Heal cast time by 0.1 / 0.2 / 0.3 / 0.4 / 0.5 sec. Tidal Focus cuts healing spell mana by 2 / 4 / 6 / 8 / 10%. Mana Tide Totem gives 25% more mana at every rank [T1 blizz-hotfix 2026-12-15; supersedes T2 wago b:1.60.1.70862].
+- **Relic renamed:** Totem of the Storm is now Totem of the Maelstrom [T1 blizz-hotfix 2026-12-15].
 
 ### Elemental — datamined (16 talents, 46 points)
 
@@ -67,14 +78,14 @@ Provenance: [T3 cwf 2026-10-27 b:beta] applies to every talent line below unless
 
 **R5**
 - Elemental Reach [2] — Increases the range of your Lightning Bolt, Chain Lightning, and Fire Nova spells by 3/6 yards. `id 28999`
-- Call of Thunder [1] — Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by 5%. `id 16120`
+- Call of Thunder [1] — Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by 5%, and cuts their mana cost by 50% [T1 blizz-hotfix 2026-12-07; supersedes T2 wago b:1.60.1.70862]. `id 16120`
 - Lightning Overload [3] — Gives your Lightning Bolt and Chain Lightning spells a 10/20/30% chance to cast a second, similar spell on the same target at no additional cost that causes half damage and no threat. *(requires Elemental Alacrity)* `id 408438`
 
 **R6**
 - Elemental Fury [5] — Increases the critical strike damage bonus of your Searing and Magma Totems and your Fire, Frost, and Nature spells by 20/40/60/80/100%. *(requires Lightning Overload)* `id 16089`
 
 **R7**
-- Lightning Mastery [1] — 3 min CD. Gain mastery over Lightning, reducing the cast time of your Lightning Bolt spell by 0.5 sec, and removing the cooldown from your Chain Lightning spell. Lasts 15 sec. *(requires Call of Thunder)* `id 16166`
+- Lightning Mastery [1] — 2 min CD [T1 blizz-hotfix 2026-12-07; supersedes T2 wago b:1.60.1.70862] (was: 3 min [T2 wago 2026-11-07 b:1.60.1.70862]). Gain mastery over Lightning, reducing the cast time of your Lightning Bolt spell by 0.5 sec, and removing the cooldown from your Chain Lightning spell. Lasts 15 sec. *(requires Call of Thunder)* `id 16166`
 
 ### Enhancement — datamined (18 talents, 51 points)
 
@@ -85,7 +96,7 @@ Provenance: [T3 cwf 2026-10-27 b:beta] applies to every talent line below unless
 
 **R2**
 - Guardian Totems [2] — Increases the amount of damage reduced by your Stoneskin Totem and Windwall Totem by 10/20% and reduces the cooldown of your Grounding Totem by 1/2 sec. `id 16258`
-- Mental Dexterity [3] — Increases your Attack Power by an amount equal to 50/100/150% of your Intellect. `id 415140`
+- Mental Dexterity [3] — Increases your Attack Power by an amount equal to 33/66/100% of your Intellect [T1 blizz-hotfix 2026-11-10; supersedes T2 wago b:1.60.1.70862] (was: 50/100/150% [T2 wago 2026-11-07 b:1.60.1.70862]). `id 415140`
 - Improved Lightning Shield [3] — Increases the damage done by your Lightning Shield orbs by 5/10/15%. `id 16261`
 
 **R3**
@@ -96,7 +107,7 @@ Provenance: [T3 cwf 2026-10-27 b:beta] applies to every talent line below unless
 **R4**
 - Toughness [5] — Increases your Stamina by 2/4/6/8/10%. `id 16252`
 - Flurry [5] — Increases your attack speed by 6/12/18/24/30% for your next 3 swings after dealing a melee critical strike. *(requires Mental Dexterity)* `id 16256`
-- Stormstrike [1] — 8% of base mana, 5 yd, 6 sec CD. Instantly strike for 150% weapon damage and increase the damage you deal to the target with your next Lightning Bolt, Chain Lightning, or Earth Shock spell by 20% for 12 sec. `id 17364`
+- Stormstrike [1] — 8% of base mana, 5 yd, 8 sec CD. Instantly strike for 100% weapon damage and increase the damage you deal to the target with your next Lightning Bolt, Chain Lightning, or Earth Shock spell by 20% for 12 sec. Damage and cooldown [T1 blizz-hotfix 2026-11-10; supersedes T2 wago b:1.60.1.70862] (was: 150%, 6 sec [T2 wago 2026-11-07 b:1.60.1.70862]). `id 17364`
 - Improved Ghost Wolf [2] — Reduces the cast time of your Ghost Wolf spell by 1.0/3.0 sec, and Ghost Wolf may be used indoors. `id 16262`
 
 **R5**
@@ -105,7 +116,7 @@ Provenance: [T3 cwf 2026-10-27 b:beta] applies to every talent line below unless
 - Improved Stormstrike [2] — When you Stormstrike, you have a 50/100% chance to gain 50% mana regeneration while casting spells for 15 sec, and Stormstrike's cooldown has a 50/100% chance to reset each time you Dodge or Parry. *(requires Stormstrike)* `id 1223031`
 
 **R6**
-- Maelstrom Weapon [5] — When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 4/8/12/16/20%. Stacks up to 5 times. Lasts 30 sec. `id 408498`
+- Maelstrom Weapon [5] — When you deal damage with a melee attack, you have a chance to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% at every rank; triggers 6/7/8/9/10 times per minute [T1 blizz-hotfix 2026-11-10; supersedes T2 wago b:1.60.1.70862] (was: 4/8/12/16/20% [T2 wago 2026-11-07 b:1.60.1.70862]). Also +1/3/5/7/9% spell hit, and +3/6/9/12/15% Lightning Bolt damage per stack [T1 blizz-hotfix 2026-12-07; supersedes T2 wago b:1.60.1.70862]. Stacks up to 5 times. Lasts 30 sec. `id 408498`
 
 **R7**
 - Rage of the Farseer [1] — 3 min CD. Increases your attack speed by 30% for 25 sec. *(requires Mental Quickness)* `id 425336`
@@ -114,7 +125,7 @@ Provenance: [T3 cwf 2026-10-27 b:beta] applies to every talent line below unless
 
 **R1**
 - Improved Healing Wave [5] — Reduces the casting time of your Healing Wave spell by 0.1/0.2/0.3/0.4/0.5 sec. `id 16182`
-- Tidal Focus [5] — Reduces the Mana cost of your healing spells by 1/2/3/4/5% and improves your chance to hit by 1/2/3/4/5%. `id 16179`
+- Tidal Focus [5] — Reduces the Mana cost of your healing spells by 2/4/6/8/10% [T1 blizz-hotfix 2026-12-15; supersedes T2 wago b:1.60.1.70862] (was: 1/2/3/4/5% [T2 wago 2026-11-07 b:1.60.1.70862]) and improves your chance to hit by 1/2/3/4/5%. `id 16179`
 
 **R2**
 - Mindfulness [3] — Allows 17/33/50% of your Mana regeneration to continue while casting. `id 1223033`
@@ -130,17 +141,17 @@ Provenance: [T3 cwf 2026-10-27 b:beta] applies to every talent line below unless
 **R4**
 - Tidal Mastery [5] — Increases the critical effect chance of your healing spells by 1/2/3/4/5%. `id 16194`
 - Restorative Totems [5] — Increases the effect of your Mana Spring Totem by 5/10/15/20/25% and increases the effect of your Healing Stream Totem by 10/20/30/40/50%. `id 16187`
-- Mana Tide Totem [1] — 10 mana, 5 min CD. Summons a Mana Tide Totem with 5 health at the feet of the caster for 12 sec that restores 88 mana every 3 seconds to group members within 30 yards. `id 16190`
+- Mana Tide Totem [1] — 10 mana, 5 min CD. Summons a Mana Tide Totem with 5 health at the feet of the caster for 12 sec that restores 88 mana every 3 seconds to group members within 30 yards; all ranks 25% higher since 15 Dec [T1 blizz-hotfix 2026-12-15; supersedes T2 wago b:1.60.1.70862]. `id 16190`
 
 **R5**
 - Healing Way [3] — Increases the amount healed by your Healing Wave spell by 8/17/25%. `id 29206`
 - Nature's Swiftness [1] — 3 min CD. When activated, your next Nature spell with a casting time less than 10 sec. becomes an instant cast spell. `id 16188`
 
 **R6**
-- Purification [5] — Increases the effectiveness of your healing spells by 2/4/6/8/10%. `id 16178`
+- Purification [5] — Increases the effectiveness of your healing spells by 2/4/6/8/10%, and cuts Healing Wave and Chain Heal cast time by 0.1/0.2/0.3/0.4/0.5 sec [T1 blizz-hotfix 2026-12-15; supersedes T2 wago b:1.60.1.70862]. `id 16178`
 
 **R7**
-- Riptide [1] — 150 mana, 40 yd, 12 sec CD, spell power coeff 0.1; numbers are level 60 with 0 spell power. Heals a friendly target for 445 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%. *(requires Healing Way)* `id 408521`
+- Riptide [1] — 150 mana, 40 yd, 8 sec CD, spell power coeff 0.2 per tick plus a first tick on cast [T1 blizz-hotfix 2026-12-15; supersedes T2 wago b:1.60.1.70862] (was: 12 sec, 0.1 [T2 wago 2026-11-07 b:1.60.1.70862]); numbers are level 60 with 0 spell power. Heals a friendly target for 445 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 50%. *(requires Healing Way)* `id 408521`
 
 <!-- /overrides -->
 
