@@ -8,7 +8,7 @@ description: Structured method for WoW Forever race, class, spec, talent build, 
 ## Method
 1. **Restate the question in one line** with the assumed context: spec, role (raid heal / dungeon / leveling / PvP), phase (beta, launch, later raid tier).
 2. **Load the relevant knowledge files.** Always `racials.md` and the class's `talents-*.md`; add `systems-legacy-servers-dates.md` for anything touching hit/crit unification, Legacy perks, or Camping buffs. For gear, BiS, stat weights, upgrades or character reports, read `docs/bis-method.md` first.
-3. **List the mechanics that decide it.** For Resto Shaman today: Water Shield converts heal crits to mana (crit is a mana stat); hit is unified; Riptide buffs Chain Heal 50%; Healing Way is flat; Berserking/Blood Fury cooldowns unknown.
+3. **List the mechanics that decide it.** For Resto Shaman today: Water Shield converts heal crits to mana (crit is a mana stat); hit is unified; Riptide buffs Chain Heal 50%; Healing Way is flat; Berserking has a 3 min cooldown and Blood Fury 2 min, both lasting 15 sec (`racials.md`); whether Blood Fury raises healing is still untested.
 4. **Compare with explicit assumptions.** State which values are captured (demo), datamined, or official. Where a number is missing (cooldowns, higher ranks), say what range would flip the answer.
 5. **Give a ranking with a one-line reason each**, then a "what would change this" list.
 6. **Separate contexts** when they differ: raid healing, 5-man, solo leveling, PvP.
@@ -24,7 +24,7 @@ description: Structured method for WoW Forever race, class, spec, talent build, 
 Answer first, in one sentence. Short table only if 3+ options on 3+ criteria. End with "Unconfirmed:" bullets and a single trailing line naming the knowledge files used; do not scatter file paths through the prose.
 
 ## Numbers you may not state
-- Higher talent ranks: only rank 1 is captured. Say "rank 1 is X; ranks 2–N not captured." Do not extrapolate, even labelled as an estimate; an estimate in the answer becomes a fact in the next conversation.
+- Higher talent ranks from the generated tier 3 lines: those are the site's estimates. Every rank is in the Overrides block at the top of each `talents-<class>.md`, and newer hotfix notes there win over it. If a rank is in neither, say "not in the knowledge base". Do not extrapolate, even labelled as an estimate; an estimate in the answer becomes a fact in the next conversation.
 - Cooldowns, coefficients, and item stats that have no tag. Say "not in the knowledge base" and name the source that would supply it.
 - Prices and dates from living pages: state them "as of <tag date>". Say "today" only if the shop was fetched in this session.
 
