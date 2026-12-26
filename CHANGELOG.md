@@ -309,3 +309,8 @@ Sources: `session-2026-09-23-paladin-beta.md`, a file the maintainer had another
 - **`scripts/bis_check.py`.** `--ladder "<item>"` (repeatable) shows total hit and the gain after each planned step on top of the owned gear. A PDF that has its source `.md` beside it is checked through that file, and the PDF text is searched for every stat of every row.
 - **`docs/bis-method.md`, `CLAUDE.md`.** Step 14 and the tool list name the report builder.
 - **Checks.** Lint 0 errors. Self-test 29 of 29. Enhancement profile 0 errors.
+
+## 2026-12-26 — Auction House prices from a member's purchases
+- **`gear/shaman-enhancement-60.md`.** Ironfeather Leggings: "about 50g" became "about 50 to 80g", after a member paid about 80g on 26 Dec (US Normal, Horde) [T2 in-game 2026-12-26]. Forceful Rugged Armor Kit: 5g 92s the same day [T2 in-game 2026-12-26]. No stats or targets changed.
+- **Checks.** Lint 0 errors.
+

@@ -40,7 +40,7 @@ Machine-readable profile for `scripts/bis_check.py`: `data/bis/shaman-enhancemen
 | Wrist | Bands of The Five Thunders | +9 Str, +9 Int, +10 Sta, +9 spell damage | Tier 0.5 part 1 |
 | Hands | Fists of The Five Thunders | +9 Str, +10 Int, +10 Sta, +9 spell damage, 1% crit | Tier 0.5 part 2 |
 | Waist | Girdle of The Five Thunders | +10 Str, +11 Int, +11 Sta, +8 spell damage, 1% hit | Tier 0.5 part 2 |
-| Legs | Ironfeather Leggings | +18 Int, +38 spell damage, 1% crit | Leatherworking, BoE, about 50g |
+| Legs | Ironfeather Leggings | +18 Int, +38 spell damage, 1% crit | Leatherworking, BoE, about 50 to 80g |
 | Feet | Treads of The Five Thunders | +12 Str, +12 Int, +13 Sta, +13 spell damage, 4 mp5 | Tier 0.5 part 3 |
 | Ring | Don Julio's Band | +14 AP, +10 Sta, 1% hit, 1% crit | Frostwolf Clan Exalted, 75g 56s |
 | Ring | Channeler's Ring | +14 Int, +9 spell damage, 1% hit | 75 Reals |
@@ -49,6 +49,7 @@ Machine-readable profile for `scripts/bis_check.py`: `data/bis/shaman-enhancemen
 | Relic | Totem of the Maelstrom | Lightning Bolt can also trigger Maelstrom Weapon, at half the chance | 50 Reals |
 
 - Shoulders, chest, wrist, hands, waist and feet make six Five Thunders pieces, which completes the set bonuses, including +23 spell damage at 6 pieces. The smaller bonuses are not recorded here. The Face is not needed.
+- Auction House prices move. Ironfeather Leggings were listed at about 50g when this file was first written (24 to 26 Dec); a member paid about 80g on 26 Dec on US Normal, Horde [T2 in-game 2026-12-26]. A Forceful Rugged Armor Kit cost 5g 92s the same day [T2 in-game 2026-12-26].
 - Reals are Tarnished Undermine Reals, spent at Pix Xizzix in Booty Bay: one per level 55+ dungeon boss per day, hold up to 250.
 
 ## Whole-set check (26 Dec 2026, wargame drill 03)
