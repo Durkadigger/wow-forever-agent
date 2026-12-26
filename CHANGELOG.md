@@ -301,3 +301,11 @@ Sources: `session-2026-09-23-paladin-beta.md`, a file the maintainer had another
 - **`scripts/bis_check.py`.** `--consider "<item>"` shows what any pool item is worth today over the member's owned gear. A source tag anywhere on a row now counts. Equal scores list the target first.
 - **Checks.** Lint 0 errors, 8 warnings. Self-test 29 of 29. Enhancement profile 0 errors.
 
+## 2026-12-26 — enchants and armor kits confirmed from the client
+- **Source.** The live client's enchantment table (SpellItemEnchantment, fetched from wago for b:1.60.1.71619; not part of the regular snapshot) [T2 wago 2026-12-26 b:1.60.1.71619].
+- **`gear/shaman-enhancement-60.md`, Enchants.** The one-line list became a table, and every effect on it now matches the client: Crusader, Superior Strength (hands +15, wrist +9), Greater Stats +4, Greater Agility +7, cloak Agility +5, neck Strength +5, Arcanum of Rapidity 1% haste, Lesser Arcanum of Voracity +8 Str.
+- **New rows.** Forceful Rugged Armor Kit: +10 Attack Power and +40 armor on chest, legs, hands or feet, item level 35 and up. Mystic Rugged Armor Kit: +6 spell power and +40 armor. An item holds one enchant, so a kit and an Arcanum replace each other.
+- **`scripts/report_build.py` (new).** Builds a character report from a template: item stat lines are copied from the gear file by name, the debates table is pasted from the profile, and one template gives the personal version and the share copy (`--share`). `--pdf` renders landscape letter. Finished reports stay in `local/`.
+- **`scripts/bis_check.py`.** `--ladder "<item>"` (repeatable) shows total hit and the gain after each planned step on top of the owned gear. A PDF that has its source `.md` beside it is checked through that file, and the PDF text is searched for every stat of every row.
+- **`docs/bis-method.md`, `CLAUDE.md`.** Step 14 and the tool list name the report builder.
+- **Checks.** Lint 0 errors. Self-test 29 of 29. Enhancement profile 0 errors.

@@ -298,7 +298,7 @@ def best_set(by, build, prof, W, weapon):
     return best
 
 
-def check_math(pool, prof, out: Out, only_build=None, weapon_name=None, consider=()):
+def check_math(pool, prof, out: Out, only_build=None, weapon_name=None, consider=(), ladder=()):
     out.say(""); out.say("B. Scores and whole-set search")
     by = candidates(pool, prof)
     tie = prof.get("tie_ep", 10)
@@ -436,6 +436,23 @@ def check_math(pool, prof, out: Out, only_build=None, weapon_name=None, consider
                 note = "  (nothing on record in this slot, so the gain is overstated: confirm what is worn)" if unknown else ""
                 tag = "  NO GAIN TODAY" if gain <= 0 else "  tie band" if gain <= tie else ""
                 out.say(f"    {gain:+7.1f} EP  {name} ({slot}){'  <- asked about' if name in asked else ''}{tag}{note}")
+            if ladder:                                 # wear these in order on top of the owned gear: hit and gain after each
+                trial = {s: list(v) for s, v in owned.items()}
+                prev = now
+                out.say(f"  Ladder, build {bname}: each item added in this order to the owned gear. Start: {now['total_hit']:g}% hit.")
+                for want in ladder:
+                    t = pool.get(norm_name(want))
+                    if t is None or t["incomplete"] or t["slot"] in prof.get("no_weight_slots", []):
+                        out.err("B9", f"--ladder {want}: not in the item pool with full stats, or not scored with weights.")
+                        continue
+                    new_slot = t["slot"] not in trial
+                    trial.setdefault(t["slot"], []).append(t)
+                    r, pk, rg = best_set(trial, build, prof, W, weapon)
+                    worn = any(x is t for x in list(pk.values()) + list(rg))
+                    out.say(f"    + {t['name']} ({t['slot']}): {min(r['total_hit'], 99):g}% hit, {r['ep'] - prev['ep']:+.1f} EP, running total {r['ep'] - now['ep']:+.1f}"
+                            + ("" if worn else "  NOT WORN in the best set at this point")
+                            + ("  (slot had nothing on record: gain overstated)" if new_slot else ""))
+                    prev = r
             if any(g <= tie and not u and n not in extra for g, n, _, u in rows):
                 out.warn("B7", f"{bname}: at least one listed target is worth nothing or a tie over what the player owns today. "
                                f"Do not make it an early step in the plan, and do not spend currency on it without saying so.")
@@ -601,6 +618,30 @@ STAT_WORD = {"str": r"(?:Str\b|Strength)", "sta": r"(?:Sta\b|Stamina)", "int": r
 def check_report(path, pool, prof, out: Out, deny=()):
     out.say(""); out.say(f"D. Report: {path.name}")
     text = report_text(path)
+    source = path.with_suffix(".md")
+    if path.suffix.lower() == ".pdf" and source.exists():
+        # A PDF built by report_build.py: its rows are checked in the .md it was rendered from, table by table.
+        # Here only confirm that nothing was lost on the way to the PDF.
+        squash = lambda t: re.sub(r"[^a-z0-9%+.]+", "", t.lower())
+        try:                                  # cell by cell, so a wrapped line is not split by the next column
+            from pypdf import PdfReader
+            text = "\n".join(pg.extract_text() or "" for pg in PdfReader(str(path)).pages)
+        except Exception:
+            pass
+        pdf, lost = squash(text), []
+        for r in read_tables(source):
+            for piece in [r["name"]] + [c.strip() for c in TAG.sub("", r["raw"]).replace("**", "").split(",")]:
+                if squash(piece) and squash(piece) not in pdf:
+                    lost.append(f"{r['name']}: {piece.strip()}")
+        for miss in lost[:12]:
+            out.err("D2", f"{path.name}: in {source.name} but not found in the PDF text: {miss}.")
+        out.say(f"  Built from {source.name}: run the check on that file for the row-by-row comparison. "
+                f"{len(list(read_tables(source)))} item rows of the .md looked for in the PDF text, {len(lost)} missing.")
+        for word in deny:
+            if word and re.search(re.escape(word), text, re.I):
+                out.err("D7", f"Share copy contains a personal detail from the deny list ('{word[:2]}…').")
+        check_report_debates(text, prof, out, path.name)
+        return
     flat = re.sub(r"\*\*", "", text)
     names = sorted(pool.values(), key=lambda i: -len(i["name"]))
     found = 0
@@ -681,7 +722,7 @@ def run(args, out: Out):
             out.err("B5", f"The {label} were checked on {prof[key]}, before the last change on {limit}. Refresh them first.")
     pool = build_pool(files, out)
     check_pool(pool, prof, out)
-    check_math(pool, prof, out, args.build, args.weapon, getattr(args, "consider", None) or [])
+    check_math(pool, prof, out, args.build, args.weapon, getattr(args, "consider", None) or [], getattr(args, "ladder", None) or [])
     check_standard(pool, prof, out)
     check_debates(prof, out)
     for r in args.report or []:
@@ -697,6 +738,7 @@ def main():
     ap.add_argument("--profile"); ap.add_argument("--pool", action="append"); ap.add_argument("--report", action="append")
     ap.add_argument("--build"); ap.add_argument("--weapon"); ap.add_argument("--today")
     ap.add_argument("--consider", action="append", help="an item in the pool: show what it is worth today over the owned gear (repeatable)")
+    ap.add_argument("--ladder", action="append", help="items worn in this order on top of the owned gear: shows hit and gain after each (repeatable)")
     ap.add_argument("--debates-table", action="store_true", help="print the debated slots as a markdown table for a report, then exit")
     ap.add_argument("--deny", action="append", help="word that must not appear in a share copy (repeatable)")
     ap.add_argument("--selftest", action="store_true")

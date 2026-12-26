@@ -321,7 +321,11 @@ The checker prints what each missing target is worth **today**, added alone to w
 ```
 python scripts/bis_check.py --profile data/bis/<spec>.json --pool local/<member log>.md --build <talents> --weapon "<current weapon>"
 python scripts/bis_check.py --profile data/bis/<spec>.json --report <finished report .md, .txt or .pdf>
+python scripts/report_build.py --profile data/bis/<spec>.json --template <template.md> --pool local/<member log>.md --out <report.md> --pdf
 ```
+
+- **Build the report with `scripts/report_build.py`.** The template names each item (`{{stats:Item Name}}`) and the script copies the stat line from the gear file, so nothing is retyped. `{{debates}}` pastes the debates table. One template makes both versions: `--share` drops every `<!--personal-->` block and empties the tick boxes. `--pdf` renders landscape letter with the page number on every page. A PDF built this way is checked through the `.md` beside it.
+- `--consider "<item>"` shows what any item on file is worth today over the owned gear. `--ladder "<item>"` (repeatable, in plan order) shows total hit and the gain after each step: use it for the plan and the hit page, never mental arithmetic.
 
 - **Every ERROR is fixed before anything is sent.** Fix the data, not the checker.
 - **Every WARN becomes a sentence in the report**: a tie, a close call that depends on the weights, a slot we cannot rank, a home-made build.
@@ -385,6 +389,8 @@ Drop a page that doesn't apply. A healer has no hit page; use a mana page instea
 | Name | Character name | No name |
 | Owned off-spec gear, gold, respec notes | Yes | **Remove** |
 | Assumptions | Known | Spelled out: faction, talents, hit |
+
+Build both from one template with `scripts/report_build.py` (step 14), so the two copies cannot drift apart.
 
 **Privacy.** This repo is public. Character sheets, gold, plans and finished personal reports go in `local/` or `CLAUDE.local.md` (both git-ignored), never in `knowledge/` or `docs/`. Use only the details a member chose to give. Don't include real names, or put one member's gold or gear in another member's report.
 

@@ -171,7 +171,21 @@ Sim gains [T5 sim-sixtysim 2026-12-25]: Flask of Supreme Power 50 DPS, Juju Powe
 - Put one Shaman in each group. The Enhancement Shaman drops Windfury and Strength of Earth; the other drops Grace of Air.
 
 ## Enchants
-Crusader (weapon), Superior Strength (hands +15, wrist +9), Greater Stats (chest), Greater Agility +7 (feet), Agility +5 (back), Strength +5 (neck), Arcanum of Rapidity 1% haste or Lesser Arcanum of Voracity +8 Str (head and legs). Guides disagree on the weapon: some prefer Revelation or Spellblasting.
+Every effect below was read from the client's enchantment table [T2 wago 2026-12-26 b:1.60.1.71619]. Which enchant is best per slot is the guides' pick [T5 fan-conquestcapped 2026-12-26], not confirmed by a sim here. An item holds one enchant: armor kits and Arcanums replace each other.
+
+| Slot | Enchant | Effect | Note |
+|---|---|---|---|
+| Weapon | Crusader | Chance: +100 Str for 15 sec and a heal | Guides disagree: some prefer Revelation, or Spellblasting (+65 spell power on a two-hander) |
+| Head, legs | Arcanum of Rapidity | 1% haste | About 25 EP on this file's weights |
+| Head, legs | Lesser Arcanum of Voracity | +8 Str (also made as +8 Int or +8 Agi) | About 18 EP |
+| Chest, legs, hands, feet | Forceful Rugged Armor Kit | +10 AP, +40 armor | 10 EP. Leatherworking; item level 35 and up. The cheap choice for legs |
+| Chest, legs, hands, feet | Mystic Rugged Armor Kit | +6 spell power, +40 armor | 9 EP |
+| Chest | Greater Stats | +4 all stats | Cheaper: Stats, +3 |
+| Hands | Superior Strength | +15 Str | |
+| Wrist | Superior Strength | +9 Str | |
+| Feet | Greater Agility | +7 Agi | |
+| Back | Agility | +5 Agi | |
+| Neck | Strength | +5 Str | |
 
 ## Tier 0.5: The Five Thunders
 Starts with Mokvar, Orgrimmar (35.0, 38.3). Parts go in order. The Enhancement version of each piece has Strength on it.
