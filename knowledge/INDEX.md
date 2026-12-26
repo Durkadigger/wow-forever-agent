@@ -26,6 +26,7 @@ Built 15 Sept 2026 from classicwowforever.com (talent calculator data chunk, rac
 | `quests/wolfsbane-paladin.md` | The Wolfsbane weapon chain: confirmed steps, unverified tail, and the Classic quests ruled out of it. First file under `quests/` |
 
 Method for BiS lists and character reports: `docs/bis-method.md` (a procedure, so it lives outside `knowledge/`).
+Checker for BiS lists and reports: `scripts/bis_check.py` with a profile per spec in `data/bis/` (only Enhancement Shaman so far). Wargame drill 03 (26 Dec 2026), which led to it: `docs/wargame/drill-03-results.md`.
 
 ## Guild context
 *Provenance: guild choice, not game data. The Normal ruleset itself: [T1 blizz-news 2026-10-22] (article 24302070).*

@@ -1,0 +1,424 @@
+{
+  "_doc": "Machine-readable profile for scripts/bis_check.py. Weights and guide picks are tier 5 estimates; the tagged values live in the gear file named below. Change a number here and in the gear file together.",
+  "spec": "Shaman, Enhancement, level 60, two-hand, single-target raid damage, pre-raid",
+  "gear_file": "knowledge/gear/shaman-enhancement-60.md",
+  "checked_on": "2026-12-26",
+  "weights_checked": "2026-12-26",
+  "items_checked": "2026-12-26",
+  "last_spec_change": "2026-12-15",
+  "last_item_change": "2026-12-14",
+  "caps": {
+    "hit": 8,
+    "exp": 6.5
+  },
+  "tie_ep": 10,
+  "dps_per_ep": 0.2,
+  "weights": {
+    "default": {
+      "source": "wowsims for hit, Expertise, crit, haste, Str, Int; Agi and spell damage are the midpoint of SixtySim and wowhandbook",
+      "date": "2026-12-26",
+      "values": {
+        "ap": 1,
+        "str": 2.2,
+        "int": 2.2,
+        "agi": 1.6,
+        "sp": 1.5,
+        "crit": 40.7,
+        "hit": 77,
+        "exp": 50.2,
+        "haste": 25.2
+      }
+    },
+    "sixtysim": {
+      "source": "SixtySim, per-rating values converted at 14 crit and 10 haste rating per 1%; it gives no hit weight",
+      "date": "2026-12-25",
+      "values": {
+        "str": 2.2,
+        "int": 2.31,
+        "agi": 1.55,
+        "sp": 1.4,
+        "crit": 40.74,
+        "haste": 28.9
+      }
+    },
+    "wowhandbook": {
+      "source": "wowhandbook guide",
+      "date": "2026-12-26",
+      "values": {
+        "hit": 66,
+        "crit": 43,
+        "str": 2.2,
+        "int": 2.25,
+        "agi": 1.7,
+        "sp": 1.6
+      }
+    }
+  },
+  "unscored_stats": [
+    "sta",
+    "spi",
+    "mp5",
+    "dodge",
+    "heal",
+    "armor",
+    "res_fire",
+    "res_nature",
+    "res_frost",
+    "res_shadow",
+    "res_arcane"
+  ],
+  "no_weight_slots": [
+    "Weapon",
+    "Trinket",
+    "Relic"
+  ],
+  "sets": [
+    {
+      "name": "The Five Thunders",
+      "match": "of The Five Thunders",
+      "bonuses": [
+        {
+          "pieces": 6,
+          "stats": {
+            "sp": 23
+          }
+        }
+      ],
+      "note": "Only the 6-piece bonus is recorded. The smaller bonuses are not in the knowledge base, so a set with fewer than 6 pieces is under-scored."
+    }
+  ],
+  "targets_for": "12/34/5",
+  "builds": {
+    "12/34/5": {
+      "hit_from_talents": 5,
+      "standard": false,
+      "standard_build": "17/34/0 (Method, Timesaver) or 17/33/1 (Wowhead, classicwowforever.com)",
+      "changed_points": "5 points moved out of Elemental (Reverberation 3, Trial by Fire 2) into Restoration (Tidal Focus 5)",
+      "reason": "Tidal Focus 5/5 gives 5% hit, so only 3% is needed from gear while the player is short of hit. The guides back the direction, not this exact split: Wowhead's author says to move points into Tidal Focus below 8% hit, Method publishes 11/32/8 and Timesaver 17/26/8 with Tidal Focus 5/5 for low hit. RankedBoost is reported to show 12/34/5 itself, read through a summary only and not verified. Not simmed.",
+      "flips_back_when": "gear alone gives 8% hit, or a sim shows the 5 Elemental points are worth more than the hit they replace"
+    },
+    "17/34/0": {
+      "hit_from_talents": 0,
+      "standard": true,
+      "published_by": [
+        "Method (3 Dec 2026)",
+        "Timesaver (16 Dec 2026)"
+      ]
+    },
+    "17/33/1": {
+      "hit_from_talents": 1,
+      "standard": true,
+      "published_by": [
+        "Wowhead (16 Dec 2026)",
+        "classicwowforever.com (24 Dec 2026)"
+      ],
+      "note": "17/34/0 with one Improved Stormstrike point moved to Tidal Focus 1/5."
+    }
+  },
+  "published": {
+    "collected": "2026-12-26",
+    "must_read": [
+      "Icy Veins",
+      "Wowhead"
+    ],
+    "sources": [
+      {
+        "name": "Icy Veins",
+        "read": "not read: every page returned HTTP 403 on 26 Dec 2026",
+        "url": "https://www.icy-veins.com/wow-forever/enhancement-shaman-melee-dps-pve-gear-best-in-slot"
+      },
+      {
+        "name": "Wowhead",
+        "read": "direct",
+        "date": "2026-12-16",
+        "url": "https://www.wowhead.com/forever/guide/classes/shaman/enhancement/bis-gear",
+        "build": "17/33/1",
+        "note": "Pre-Raid BiS planner tab, set to Dwarf. The page calls the list a current best guess and says Horde will sit at 7% hit."
+      },
+      {
+        "name": "Method",
+        "read": "direct",
+        "date": "2026-12-03",
+        "url": "https://www.method.gg/wow-forever/class-guides/enhancement-shaman/bis-gear-and-stats",
+        "build": "17/34/0",
+        "note": "Dated before the 7 and 15 Dec class changes."
+      },
+      {
+        "name": "classicwowforever.com",
+        "read": "summary",
+        "date": "2026-12-24",
+        "url": "https://classicwowforever.com/bis-list/enhancement-shaman/",
+        "build": "17/33/1",
+        "note": "Simmed on a Dwarf; marked Beta. Item names came through a page summary, not checked on the page."
+      },
+      {
+        "name": "Timesaver",
+        "read": "summary, not used per slot",
+        "date": "2026-12-21",
+        "url": "https://timesaver.gg/tools/wow-forever/bis/shaman/enhancement",
+        "build": "17/34/0",
+        "note": "An Alliance stat-score list with no Tier 0.5 pieces, so it is not compared slot by slot. Feet: Bloodmail Boots; legs: Pristine Scorpid Leggings."
+      },
+      {
+        "name": "RankedBoost",
+        "read": "summary, not used per slot",
+        "date": "2026-12-19",
+        "url": "https://rankedboost.com/world-of-warcraft/forever/bis-list/shaman/enhancement/",
+        "build": "12/34/5",
+        "note": "Lowest confidence: read through a summary, page not fully read."
+      },
+      {
+        "name": "Warcraft Tavern",
+        "read": "summary, not used per slot",
+        "url": "https://www.warcrafttavern.com/forever/guides/enhancement-shaman/",
+        "build": "12/35/4",
+        "note": "No level 60 gear list yet; build read from a heading only."
+      },
+      {
+        "name": "ConquestCapped",
+        "read": "not read: HTTP 403 on 26 Dec 2026"
+      }
+    ],
+    "slots": {
+      "Head": [
+        {
+          "source": "Wowhead",
+          "pick": "Black Dragonscale Helm"
+        },
+        {
+          "source": "Method",
+          "pick": "Face of The Five Thunders"
+        },
+        {
+          "source": "classicwowforever.com",
+          "pick": "Face of The Five Thunders"
+        }
+      ],
+      "Neck": [
+        {
+          "source": "Wowhead",
+          "pick": "Nacreous Shell Necklace"
+        },
+        {
+          "source": "Method",
+          "pick": "Mark of Fordring"
+        },
+        {
+          "source": "classicwowforever.com",
+          "pick": "Mark of Fordring"
+        }
+      ],
+      "Shoulders": [
+        {
+          "source": "Wowhead",
+          "pick": "Spaulders of The Five Thunders"
+        },
+        {
+          "source": "Method",
+          "pick": "Spaulders of The Five Thunders"
+        },
+        {
+          "source": "classicwowforever.com",
+          "pick": "Pauldrons of The Five Thunders"
+        }
+      ],
+      "Back": [
+        {
+          "source": "Wowhead",
+          "pick": "Arcanoweave Cloak"
+        },
+        {
+          "source": "Method",
+          "pick": "Arcanoweave Cloak"
+        },
+        {
+          "source": "classicwowforever.com",
+          "pick": "Arcanoweave Cloak"
+        }
+      ],
+      "Chest": [
+        {
+          "source": "Wowhead",
+          "pick": "Chain of The Five Thunders"
+        },
+        {
+          "source": "Method",
+          "pick": "Chain of The Five Thunders"
+        },
+        {
+          "source": "classicwowforever.com",
+          "pick": "Chain of The Five Thunders"
+        }
+      ],
+      "Wrist": [
+        {
+          "source": "Wowhead",
+          "pick": "Bands of The Five Thunders"
+        },
+        {
+          "source": "Method",
+          "pick": "Bands of The Five Thunders"
+        },
+        {
+          "source": "classicwowforever.com",
+          "pick": "Bands of The Five Thunders"
+        }
+      ],
+      "Hands": [
+        {
+          "source": "Wowhead",
+          "pick": "Gauntlets of The Five Thunders"
+        },
+        {
+          "source": "Method",
+          "pick": "Fists of The Five Thunders"
+        },
+        {
+          "source": "classicwowforever.com",
+          "pick": "Fists of The Five Thunders"
+        }
+      ],
+      "Waist": [
+        {
+          "source": "Wowhead",
+          "pick": "Girdle of The Five Thunders"
+        },
+        {
+          "source": "Method",
+          "pick": "Girdle of The Five Thunders"
+        },
+        {
+          "source": "classicwowforever.com",
+          "pick": "Girdle of The Five Thunders"
+        }
+      ],
+      "Legs": [
+        {
+          "source": "Wowhead",
+          "pick": "Ironfeather Leggings"
+        },
+        {
+          "source": "Method",
+          "pick": "Pristine Scorpid Leggings"
+        },
+        {
+          "source": "classicwowforever.com",
+          "pick": "Ironfeather Leggings"
+        }
+      ],
+      "Feet": [
+        {
+          "source": "Wowhead",
+          "pick": "Treads of The Five Thunders"
+        },
+        {
+          "source": "Method",
+          "pick": "Bloodmail Boots"
+        },
+        {
+          "source": "classicwowforever.com",
+          "pick": "Bloodmail Boots"
+        }
+      ],
+      "Ring": [
+        {
+          "source": "Wowhead",
+          "pick": [
+            "Channeler's Ring",
+            "Don Julio's Band"
+          ]
+        },
+        {
+          "source": "Method",
+          "pick": [
+            "Channeler's Ring",
+            "Don Julio's Band"
+          ]
+        },
+        {
+          "source": "classicwowforever.com",
+          "pick": [
+            "Don Julio's Band",
+            "Channeler's Ring"
+          ]
+        }
+      ],
+      "Trinket": [
+        {
+          "source": "Wowhead",
+          "pick": [
+            "Heart of Wyrmthalak",
+            "Blackhand's Breadth"
+          ]
+        },
+        {
+          "source": "Method",
+          "pick": [
+            "Heart of Wyrmthalak",
+            "Hand of Justice"
+          ]
+        },
+        {
+          "source": "classicwowforever.com",
+          "pick": [
+            "Blackhand's Breadth",
+            "Heart of Wyrmthalak"
+          ]
+        }
+      ],
+      "Weapon": [
+        {
+          "source": "Wowhead",
+          "pick": "The Unstoppable Force"
+        },
+        {
+          "source": "Method",
+          "pick": "The Unstoppable Force"
+        },
+        {
+          "source": "classicwowforever.com",
+          "pick": "The Unstoppable Force"
+        }
+      ],
+      "Relic": [
+        {
+          "source": "Wowhead",
+          "pick": "Totem of the Maelstrom"
+        },
+        {
+          "source": "Method",
+          "pick": "Totem of Rage"
+        },
+        {
+          "source": "classicwowforever.com",
+          "pick": "Totem of Rage"
+        }
+      ]
+    }
+  },
+  "deviations": [
+    {
+      "slot": "Head",
+      "reason": "classicwowforever.com's own sim puts Black Dragonscale Helm 0.9 DPS behind the Face, a tie, and it is Wowhead's pick. In our scoring it is 23.6 EP ahead at 12/34/5 because the six-piece bonus is already complete without the Face.",
+      "flips_back_when": "Windreaver Greaves or Bloodmail Boots replace Treads (the Face is then the sixth set piece), or a sim on the current build shows more than a tie."
+    },
+    {
+      "slot": "Feet",
+      "reason": "Treads is Wowhead's pick and the sixth Five Thunders piece. Bloodmail Boots have no stats on file here, so they cannot be scored; SixtySim puts them about 12 DPS ahead only in a build with less Tidal Focus.",
+      "flips_back_when": "Bloodmail Boots' tooltip is read and the whole-set check puts them ahead at the member's build, or the member moves to 17/34/0 or 17/33/1."
+    },
+    {
+      "slot": "Relic",
+      "reason": "Totem of the Maelstrom is Wowhead's pick, and classicwowforever.com's own sim has it 5.7 DPS above the Totem of Rage it lists.",
+      "flips_back_when": "a sim on the current build puts Totem of Rage ahead."
+    }
+  ],
+  "accepted": [
+    {
+      "code": "B3",
+      "build": "12/34/5",
+      "reason": "The target table is the published pre-raid list. Wowhead, Method and classicwowforever.com all list Channeler's Ring with Don Julio's Band, for builds with 0 or 1% hit from talents. At 12/34/5, once Cloak, Girdle, Don Julio's Band and Channeler's Ring are all worn, 1% hit is over the cap and Painweaver Band scores 8.4 EP higher, which is inside the tie band. The published ring stays because the gap is a tie, it is a real upgrade until the other three hit pieces are worn, and it is needed at the published builds.",
+      "revisit_when": "a sim or a guide for a 5/5 Tidal Focus build names a different second ring, or the gap grows past the tie band."
+    }
+  ]
+}

@@ -4,7 +4,8 @@ Data as of: 2026-12-26 b:1.60.1.71619
 Provenance: [T5 fan-itemdb 2026-12-26 b:1.60.1.71619] for item stats, drop chances and prices unless a line carries its own tag. Sims and guide picks are tier 5 estimates, not confirmed facts. Verify an item against a member's own tooltip (tier 2) before spending a lot of gold on it.
 Source: Item databases, sims and guides listed in `sources.md`, read 24-26 Dec 2026. Method: `docs/bis-method.md`.
 
-Default assumptions: Horde, single raid boss, two-hand weapon, 12/34/5 talents. **At 17/34/0 every point of hit must come from gear, so the neck, boots and rings change.**
+Default assumptions: Horde, single raid boss, two-hand weapon, 12/34/5 talents. **12/34/5 is a low-hit variation of the published 17/34/0 and 17/33/1 and has not been simmed** (see Talents). **At the published builds almost every point of hit must come from gear, so the head, neck, legs and boots change, and pre-raid gear tops out at 7% hit** (see Whole-set check).
+Machine-readable profile for `scripts/bis_check.py`: `data/bis/shaman-enhancement-60.json`. Change a weight, cap or build there and here together.
 
 ## How the spec decides the gear
 - Mental Dexterity turns Intellect into Attack Power and Mental Quickness turns it into spell damage, so Intellect is a real damage stat (`knowledge/talents-shaman.md`).
@@ -47,8 +48,36 @@ Default assumptions: Horde, single raid boss, two-hand weapon, 12/34/5 talents. 
 | Trinket | Heart of Wyrmthalak | +13 Fire Resistance. Chance: 112-168 Fire damage, triple against Orcs | Overlord Wyrmthalak, about 15% |
 | Relic | Totem of the Maelstrom | Lightning Bolt can also trigger Maelstrom Weapon, at half the chance | 50 Reals |
 
-- Shoulders, chest, wrist, hands, waist and feet make six Five Thunders pieces, which completes the set bonuses. The Face is not needed.
+- Shoulders, chest, wrist, hands, waist and feet make six Five Thunders pieces, which completes the set bonuses, including +23 spell damage at 6 pieces. The smaller bonuses are not recorded here. The Face is not needed.
 - Reals are Tarnished Undermine Reals, spent at Pix Xizzix in Booty Bay: one per level 55+ dungeon boss per day, hold up to 250.
+
+## Whole-set check (26 Dec 2026, wargame drill 03)
+Worked out by `scripts/bis_check.py` from the tables in this file and the default weights. Scores are estimates [T5 sim-wowsims 2026-12-26]; 1 EP is about 0.2 DPS.
+
+- **The target table is the published pre-raid list** (see Published guides below). It was built for 17/34/0 and 17/33/1, where talents give 0 or 1% hit.
+- **12/34/5: the targets total 9% hit, 1% over the cap.** Tidal Focus 5%, Arcanoweave Cloak 1%, Girdle 1%, Don Julio's Band 1%, Channeler's Ring 1%. Once all four are worn, Channeler's Ring scores 44.3 against Painweaver Band's 52.7, under all three weight sets. The gap is 8.4 EP, about 1.7 DPS: a tie. The published ring stays as the target because the gap is a tie, it is a full upgrade until the other three hit pieces are worn, and it is needed at the published builds. Do not farm or buy one to replace the other.
+- **17/34/0: 8% hit is not reachable before raids.** The targets give 4%. The best set in this file's pool gives 7%: Face of The Five Thunders, Nacreous Shell Necklace, Blademaster Leggings and Windreaver Greaves replace the helm, Mark of Fordring, Ironfeather Leggings and Treads. Wowhead's guide says the same: Horde sits at 7% [T5 fan-wowheadguide 2026-12-16]. Blackmaw Chopper's 1.5% hit (a Barrow Deeps drop) brings it to 8.5%.
+- **17/33/1: the same best set reaches exactly 8%** with the one Tidal Focus point.
+- At 17/34/0 and 17/33/1 the legs are a tie (Blademaster Leggings by 4.4 EP; Ironfeather Leggings win under wowhandbook's weights) and the helm is close (Face by 10.9 EP, because it keeps the 6-piece bonus when Windreaver Greaves replace Treads).
+- **Second and third choices:** only the ring slot has more than two items with stats here. For every other slot this file supports a first choice and at most one runner-up. Bloodmail Boots, Pristine Scorpid Leggings, Totem of Rage, Cord of The Five Thunders, Gnomish Battle Chicken and the Five Thunders legs are named by guides or sims but have no stats recorded, so they are not ranked.
+
+## Published guides (read 26 Dec 2026)
+What the guides list, so every target can be compared with the accepted standard. Machine-readable copy: `data/bis/shaman-enhancement-60.json`.
+
+- **Icy Veins was not read.** Every page returned HTTP 403 on 26 Dec 2026. Nothing here is checked against it.
+- **Wowhead** (Yebb, updated 16 Dec, read on the page) [T5 fan-wowheadguide 2026-12-16]: raid build 17/33/1. Pre-raid: Black Dragonscale Helm, Nacreous Shell Necklace, Spaulders, Arcanoweave Cloak, Chain, Bands, Gauntlets of The Five Thunders, Girdle, Ironfeather Leggings, Treads, Channeler's Ring, Don Julio's Band, Heart of Wyrmthalak, Blackhand's Breadth, The Unstoppable Force, Totem of the Maelstrom. Its author says to move points into Tidal Focus below 8% hit.
+- **Method** (Finduz, updated 3 Dec, before the 7 and 15 Dec class changes, read on the page) [T5 fan-method 2026-12-03]: raid build 17/34/0, or 11/32/8 for extra hit and mana. Pre-raid differs from Wowhead at: Face of The Five Thunders, Mark of Fordring, Fists of The Five Thunders, Pristine Scorpid Leggings, Bloodmail Boots, Hand of Justice (second trinket), Totem of Rage.
+- **classicwowforever.com** (updated 24 Dec, marked Beta, simmed on a Dwarf; read through a page summary, item names not checked on the page) [T5 fan-cwfbis 2026-12-24]: raid build 17/33/1. Pre-raid differs from Wowhead at: Face of The Five Thunders (Black Dragonscale Helm 0.9 DPS behind), Mark of Fordring, Pauldrons of The Five Thunders, Fists of The Five Thunders, Bloodmail Boots (Windreaver Greaves 0.8 DPS behind), Totem of Rage (its own sim puts Totem of the Maelstrom 5.7 DPS higher).
+- **Timesaver** (21 Dec, page summary) [T5 fan-timesaver 2026-12-21]: raid build 17/34/0, or 17/26/8 with Tidal Focus 5/5 while hit is low. Its gear list is an Alliance stat-score list with no Tier 0.5 pieces, so it is not compared slot by slot.
+- **RankedBoost** (19 Dec, page summary, lowest confidence) [T5 fan-rankedboost 2026-12-19]: reported to show 12/34/5 as its build. Not verified on the page.
+
+**How this file's targets compare.** All sixteen targets are the pick of at least one of Wowhead, Method and classicwowforever.com. Thirteen are the pick of two or three. Three follow Wowhead alone:
+
+| Slot | This file | The other two guides | Why it stays, and what would change it |
+|---|---|---|---|
+| Head | Black Dragonscale Helm | Face of The Five Thunders | A tie: 0.9 DPS apart in classicwowforever.com's sim. The helm keeps +38 Int and the six-piece bonus is complete without the Face. Changes if the boots stop being a set piece. |
+| Feet | Treads of The Five Thunders | Bloodmail Boots | Bloodmail Boots have no stats on file here, so this is not settled. SixtySim has them about 12 DPS ahead in a build with less Tidal Focus. Read the tooltip, then re-run the check. |
+| Relic | Totem of the Maelstrom | Totem of Rage | classicwowforever.com's own sim puts Totem of the Maelstrom 5.7 DPS above the totem it lists. |
 
 **Where sims disagree** [T5 sim-sixtysim 2026-12-25]
 - Neck: Nacreous Shell Necklace wins below 8% hit, Mark of Fordring at 8%.
@@ -59,10 +88,11 @@ Default assumptions: Horde, single raid boss, two-hand weapon, 12/34/5 talents. 
 | Slot | Item | Stats | Where |
 |---|---|---|---|
 | Weapon | Taran Icebreaker (2H mace) | 49.7 DPS, 3.80 speed, +14 Sta. Chance: Fire damage | Blackrock Depths trash, or Auction House about 95g |
+| Head | Face of The Five Thunders | +16 Str, +17 Int, +17 Sta, +14 spell damage, 1% crit, 2 mp5 | Tier 0.5 part 4 |
 | Neck | Nacreous Shell Necklace | +8 Int, +7 Sta, +9 spell damage, 1% hit | Cannon Master Willey, about 18% |
 | Legs | Blademaster Leggings | +24 AP, 1% hit, 1% crit, 2% dodge | The Beast, about 19% |
 | Feet | Windreaver Greaves | +20 Agi, +4 Int, 1% hit | Kirtonos the Herald, about 18% |
-| Ring | Painweaver Band | +12 AP, +9 Sta, 1% crit | General Drakkisath, about 23% |
+| Ring | Painweaver Band | +12 AP, +9 Sta, 1% crit | General Drakkisath, about 23%. Equal to Channeler's Ring at 12/34/5 once Cloak, Girdle and Don Julio's Band are worn (see Whole-set check) |
 | Ring | Blackstone Ring | +20 AP, +6 Sta, 1% hit | Princess Theradras, about 43% |
 | Ring | Signet of Ferocity | +20 AP, +10 Sta, 1% hit | The Watchers, Friendly, 8 Enchanted Thorium Bars |
 | Relic | Totem of Rage | Shocks deal 2% more damage | Magmus, about 18% |
@@ -82,8 +112,8 @@ Default assumptions: Horde, single raid boss, two-hand weapon, 12/34/5 talents. 
 - Best BoE: Forest Defender's Axe, 61.5 DPS, 3.30 speed, +18 Str, +27 Sta, +28 spell damage, about 470g on US Normal Horde on 26 Dec.
 
 ## Talents
-- **12/34/5** while gear gives less than 8% hit: Concussion 5, Elemental Devastation 3, Call of Flame 3, Elemental Focus 1; Thundering Strikes 5, Ancestral Knowledge 3, Mental Dexterity 3, Elemental Weapons 3, Shamanistic Focus 1, Flurry 5, Stormstrike 1, Improved Ghost Wolf 2, Spirit Weapons 1, Mental Quickness 2, Improved Stormstrike 2, Maelstrom Weapon 5, Rage of the Farseer 1; Tidal Focus 5. This is an adaptation of the published build and has not been simmed.
-- **17/34/0** once gear alone gives 8% hit: the Tidal Focus points become Reverberation 3 and Trial by Fire 2. This is the build most guides list.
+- **12/34/5** (a low-hit variation, not the guides' raid build) while gear gives less than 8% hit: Concussion 5, Elemental Devastation 3, Call of Flame 3, Elemental Focus 1; Thundering Strikes 5, Ancestral Knowledge 3, Mental Dexterity 3, Elemental Weapons 3, Shamanistic Focus 1, Flurry 5, Stormstrike 1, Improved Ghost Wolf 2, Spirit Weapons 1, Mental Quickness 2, Improved Stormstrike 2, Maelstrom Weapon 5, Rage of the Farseer 1; Tidal Focus 5. **What changed from the published 17/34/0:** 5 Elemental points (Reverberation 3, Trial by Fire 2) moved to Tidal Focus 5 in Restoration. **How far from the guides:** the direction is published, the exact split is not confirmed. Wowhead's author says to move points into Tidal Focus below 8% hit; Method lists 11/32/8 and Timesaver 17/26/8 with Tidal Focus 5/5 for low hit; RankedBoost is reported to show 12/34/5 itself, unverified (see Published guides). **Why:** Tidal Focus gives 5% hit, worth about 385 EP at 77 per 1% while the player is below the cap, and pre-raid gear alone cannot reach 8%. **What it gives up:** shorter Shock cooldowns and stronger Fire Nova and Magma Totem; no sim in this file prices that. **Go back to 17/34/0 when** gear alone gives 8% hit or a sim shows the Elemental points are worth more. It has not been simmed.
+- **17/34/0** once gear alone gives 8% hit, which needs a raid weapon with hit (see Whole-set check): the Tidal Focus points become Reverberation 3 and Trial by Fire 2. Method and Timesaver list 17/34/0; Wowhead and classicwowforever.com list 17/33/1, the same build with one Improved Stormstrike point moved to Tidal Focus (see Published guides). Icy Veins was not read.
 - **8/32/11** if mana runs out in boss fights: keeps Water Shield, Mindfulness 3 and Totemic Focus 2, and drops Improved Ghost Wolf and most of the Elemental points.
 
 ## Raid rotation

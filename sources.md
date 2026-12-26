@@ -75,6 +75,11 @@ Wago product slug for Forever: **`wowf`** from 13 Oct 2026 (probe of 1.60.1.7063
 | `fan-wowhandbook` | wowhandbook.com: stat priorities and hit caps, https://wowhandbook.com/classes/shaman/stat-priority/ |
 | `fan-swingtimer` | swingtimer.com: stat weights, https://swingtimer.com/wow-forever/stat-weights/ |
 | `fan-conquestcapped` | conquestcapped.com: gear, enchant, raid buff and Tier 0.5 guides. Its item tables leave out some stats |
+| `fan-wowheadguide` | Wowhead Forever class guides (player-written, not the database): https://www.wowhead.com/forever/guide/classes/shaman/enhancement/bis-gear |
+| `fan-method` | method.gg Forever class guides: https://www.method.gg/wow-forever/class-guides/enhancement-shaman/bis-gear-and-stats |
+| `fan-cwfbis` | classicwowforever.com BiS lists and class guides (simmed, marked Beta; separate from its tier 3 tooltip captures): https://classicwowforever.com/bis-list/enhancement-shaman/ |
+| `fan-timesaver` | timesaver.gg guides and BiS tool: https://timesaver.gg/guides/wow-forever/shaman/enhancement |
+| `fan-rankedboost` | rankedboost.com build and BiS pages. Lowest confidence; leads only |
 | `addon-leatrix` | leatrix.com — Leatrix Plus documentation (addon behaviour, not game data) |
 
 ## Deliberately not used

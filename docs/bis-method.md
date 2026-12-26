@@ -1,6 +1,6 @@
 # WoW Forever — BiS Method and Report Format
 
-Data as of: 2026-12-26 (live client 1.60.1, hotfixes through 2026-12-23)
+Data as of: 2026-12-26 (live client 1.60.1, hotfixes through 2026-12-23; checker and standard-guide rule added after wargame drill 03)
 Source: the process used to build an Enhancement Shaman pre-raid report, Dec 24-26, 2026, including the mistakes found along the way. Example numbers come from `knowledge/gear/shaman-enhancement-60.md`, which carries the tags.
 
 This is a procedure, not game data. `docs/sop-provenance.md` still decides which value wins: tier 1-2 beats tier 3-5. Sims and guide lists are tier 5, so call their results estimates.
@@ -21,9 +21,16 @@ This is a procedure, not game data. `docs/sop-provenance.md` still decides which
 8. **Score** each item, counting hit only up to the cap.
 9. Check the **whole set together**: set bonuses, total hit, procs.
 10. **Settle conflicts** and say where sources disagree.
-11. Add **where it comes from**, the odds, the cost and stand-ins.
-12. Compare with what the player **is wearing now** and put the steps in order.
-13. **Audit**, then write the report.
+11. **Compare with the published guides.** Stay with the standard unless the numbers say otherwise, and explain every departure.
+12. Add **where it comes from**, the odds, the cost and stand-ins.
+13. Compare with what the player **is wearing now** and put the steps in order.
+14. **Run the checker** (`scripts/bis_check.py`), fix every error, then write the report and run it again on the finished report.
+
+**Three rules that came out of drill 03:**
+
+- **One copy of every item.** Stats are typed once, into the gear file's tables. Scores and reports are produced from that copy. Never retype a stat line from memory or from a guide table.
+- **A script does the arithmetic.** Scores, hit totals and rankings come from `scripts/bis_check.py`, not from adding in your head.
+- **Published guides are the default.** A home-made pick or build is allowed only with its reasons written down (step 11).
 
 ---
 
@@ -180,7 +187,12 @@ Level 60 mobs need only about 5% melee hit, so farming and dungeon lists can dif
 
 ### Step 6. List the candidates
 
-For each slot, take the picks from **at least three lists**, plus the runners-up. Count how often each appears. Add:
+For each slot, take the picks from **at least three lists**, plus the runners-up. Icy Veins and Wowhead are always two of them. Count how often each appears.
+
+- **Write each guide's pick into the profile** (`data/bis/<spec>.json`, under `published`), with the guide's name and date. Step 11 and the checker need it.
+- **Put the runners-up in the gear file with full stats.** A second or third choice can only be printed for a slot that has at least three items with stats in the pool. An item named without stats is "not ranked", never "second".
+
+Add:
 
 - What the player already owns, bank included
 - Tier pieces, in **every version** for the spec
@@ -209,8 +221,12 @@ def score(item, hit_elsewhere, cap=8, weights=W):
     room = max(0, cap - hit_elsewhere)
     s = dict(item)
     s["hit"] = min(s.get("hit", 0), room)
-    return sum(weights[k] * v for k, v in s.items())
+    return sum(weights.get(k, 0) * v for k, v in s.items())   # a stat with no weight scores 0; it stays on the item
 ```
+
+**Never delete a stat to make the scoring work.** Stamina, mp5, dodge and resistances have no damage weight. They score 0 and still appear in the report. List them in the profile under `unscored_stats` so the checker knows the 0 is on purpose. The first version of this function crashed on those stats, which is how they came to be dropped from item lines.
+
+This function is for one item. **The real answer comes from the whole set** (step 9), which `scripts/bis_check.py` works out by trying every combination in the pool.
 
 Do **not** score these with weights:
 
@@ -220,9 +236,9 @@ Do **not** score these with weights:
 
 ### Step 9. Check the whole set
 
-The best items one by one are not always the best set.
+The best items one by one are not always the best set. **Do this once for every talent build the report mentions**, because the hit that talents give changes the answer.
 
-1. Add up total hit. Over the cap? Swap a hit piece for a stronger one.
+1. Add up total hit. Over the cap? Swap a hit piece for a stronger one. Under the cap with nothing left to add? Say so, and say what covers the gap.
 2. Count set pieces. Does one swap gain or lose a bonus?
 3. Try the likely combinations and compare **totals**, not single slots.
 4. Check for unique-equipped clashes and one-only quest rewards.
@@ -235,6 +251,10 @@ The best items one by one are not always the best set.
 | Face of The Five Thunders (134) + Windreaver Greaves (41) | 175 |
 
 The second pair was on the list first, because each slot was looked at alone.
+
+**Found by drill 03:** the Enhancement target table had four hit pieces. At 12/34/5 that is 9% hit, 1% wasted, and the second hit ring scored lower than a ring the player already owned. At 17/34/0 the same table reached 4% of the 8% needed, and no combination of pre-raid items in the pool passed 7%. Both had been printed in reports. Neither is visible one slot at a time.
+
+**Two rings and two trinkets are one decision.** Rank them as pairs.
 
 ### Step 10. Settle conflicts
 
@@ -249,7 +269,25 @@ The second pair was on the list first, because each slot was looked at alone.
 
 **Always tell the player about a real disagreement** and what would change the answer. If you think the guides missed something, show the math.
 
-### Step 11. Add how to get it
+### Step 11. Compare with the published guides
+
+The standard accepted build and list are the default. This step exists because a home-made answer can be internally consistent and still wrong.
+
+1. **Talent build.** Name the build the guides publish and who publishes it. If the report uses anything else, it is **our own variation** and must say, on the page where it appears:
+   - the standard build it started from,
+   - exactly which points moved, from which talent to which,
+   - why, with the numbers,
+   - whether it has been simmed,
+   - what would make the player go back to the standard.
+2. **Each slot.** Compare the target with what Icy Veins, Wowhead and at least one other guide pick.
+   - Same as the guides: nothing to add.
+   - Different, or the pick of only a minority of the guides: write a deviation in the profile with the reason and what would flip it back, and print both the standard pick and ours in the report. If the gap is inside the tie band, **use the standard pick**.
+   - A guide list is written for that guide's build. If the member runs a different build, the published list can waste a stat there (hit over the cap). Keep the published pick when the cost is a tie, record it under `accepted` in the profile with the reason, and say it in the report.
+3. **How far is too far.** One or two slots that differ for a stated reason (the player's exact hit, an item they own) is normal. If more than about a quarter of the slots or more than 5 talent points differ from every published list, stop and recheck the weights and tooltips before going further. Step 10 already says it: when your score disagrees with everyone, assume a mistake.
+4. **No guide data, no claim.** If the guides' picks were not recorded, the report cannot call anything "standard" or "BiS by consensus". Say "our estimate". If a guide could not be opened (Icy Veins returned HTTP 403 on 26 Dec 2026), name it as not read and ask the member to paste the page. Do not work around a site's block.
+5. **Record how each guide was read**: on the page, or through a summary. A summary can garble an item name; check it before relying on it.
+
+### Step 12. Add how to get it
 
 For every target record: source, boss or NPC, location, drop chance, cost, reputation needed, and the quest chain from its first step.
 
@@ -258,7 +296,7 @@ For every target record: source, boss or NPC, location, drop chance, cost, reput
 - Prices need the date, region, ruleset and faction.
 - Give **one or two stand-ins** for anything rare, slow or expensive.
 
-### Step 12. Make it personal
+### Step 13. Make it personal
 
 1. Compare each target with what the player **wears now**. Show the gain.
 2. Tick off what they own.
@@ -275,9 +313,19 @@ For every target record: source, boss or NPC, location, drop chance, cost, reput
 
 Don't enchant stand-ins with expensive enchants. Don't send someone to farm an item that is only a tie.
 
-### Step 13. Audit
+The checker prints what each missing target is worth **today**, added alone to what the player owns. Use that order for the plan. A slot with nothing on record shows an overstated gain: confirm what is worn first.
 
-Run section 9 before sending anything.
+### Step 14. Run the checker and audit
+
+```
+python scripts/bis_check.py --profile data/bis/<spec>.json --pool local/<member log>.md --build <talents> --weapon "<current weapon>"
+python scripts/bis_check.py --profile data/bis/<spec>.json --report <finished report .md, .txt or .pdf>
+```
+
+- **Every ERROR is fixed before anything is sent.** Fix the data, not the checker.
+- **Every WARN becomes a sentence in the report**: a tie, a close call that depends on the weights, a slot we cannot rank, a home-made build.
+- Run it twice: once on the list before layout, once on the finished report. A share copy also gets `--deny <name>` for each personal detail that must not appear.
+- Then run section 9 for what a script cannot see.
 
 ---
 
@@ -383,9 +431,49 @@ open_questions: []
 
 Keep one filled-in block per character, for example `local/characters/<name>.md` (git-ignored). Update it when gear changes, then rebuild the report from it.
 
+**Where each fact lives, so there is only one copy:**
+
+| Fact | File |
+|---|---|
+| Item stats, sources, chances (shared game facts, tagged) | the tables in `knowledge/gear/<spec>.md` |
+| Weights, caps, builds, set bonuses, guide picks, deviations | `data/bis/<spec>.json` |
+| What the member owns and wears | their log in `local/`, in a table whose heading contains "owns" or with `[x]` in a Done column |
+
+The checker reads all three. A report is a view of them; if a report and the gear file disagree, the report is wrong.
+
 ---
 
 ## 9. Audit checklist
+
+### 9.1 What the checker enforces
+
+`python scripts/bis_check.py --selftest` plants each of these mistakes in a clean list and confirms the checker catches it. Run it after changing the script.
+
+| Code | Catches | Stops |
+|---|---|---|
+| A1 | An item with no slot, no stats, or stats marked "not recorded" | Ranking an item nobody has read |
+| A2 | An item with far fewer stat points than others in its slot | A stat left off at the source (the helm without +38 Int) |
+| A3 | Proc or use text with no **Use** or **Chance** label | Effects shown as always on |
+| A4 | The same item with different stats in two places | Copies drifting apart; one source dropping a stat |
+| A5, A6 | Text that is not a stat; a stat with no weight | Anything being silently ignored |
+| A7 | Items resting only on a fan database | Spending gold before checking the in-game tooltip |
+| B2 | A better whole set exists in our own pool | Wrong best-in-slot |
+| B3 | Hit over the cap, or short of it, for each build. Over the cap is an error until the reason is recorded under `accepted` | Hit counted twice; a build that cannot be reached |
+| B4 | The winner changes under another sim's weights | Calling a close call "best" |
+| B5 | Weights or item stats older than the last change | Stale numbers |
+| B6 | Fewer than three ranked candidates in a slot | A made-up second or third choice |
+| B7 | A target that is worth nothing, or a tie, over what is owned | Farming or buying for no gain |
+| B8 | The targets change at another build the profile lists | One list printed for two builds |
+| C0 | No guide picks recorded; Icy Veins or Wowhead not read | Calling something standard without checking |
+| C1 | A home-made build without its reasons; a "standard" build with no guide named | Unexplained theorycraft |
+| C2 | A target none of the guides pick, with no reason recorded | Drifting from the accepted list |
+| C3 | A target only a minority of the guides pick | Presenting one guide's choice as the consensus |
+| D1 to D6 | Report rows against the pool: unknown item, missing stat, missing slot, missing label, two versions of one item, a target that differs from the gear file | Stats left off reports; pages that disagree |
+| D7 | A personal detail in a share copy | Privacy slips |
+
+**What it cannot check:** whether the tooltip in the gear file is itself right (only a second source or the in-game tooltip can), weapons, trinkets and procs (they need a sim), the value of talent points, and whether the weights are right. Its scores are estimates.
+
+### 9.2 By hand
 
 **Items**
 
@@ -411,6 +499,11 @@ Keep one filled-in block per character, for example `local/characters/<name>.md`
 
 **Report**
 
+- [ ] `scripts/bis_check.py` shows 0 errors on the list and on the finished report
+- [ ] Every checker warning has a sentence in the report
+- [ ] The talent build is labelled "published by ..." or "our own variation of ...", with the points that moved
+- [ ] Every slot that differs from Icy Veins, Wowhead and the other guides shows the standard pick, ours, and the reason
+- [ ] No second or third choice is printed for a slot the pool cannot rank
 - [ ] The pages agree with each other: page 1, the plan and the stand-ins
 - [ ] Disagreements between sources are stated
 - [ ] Prices and chances have dates or "about"
@@ -430,17 +523,25 @@ If something was wrong in an earlier version, say what changed and why.
 | Boots were chosen without counting total hit | Steps 8 and 9 |
 | The 6-piece bonus was missed when the helm changed | Step 9 |
 | The first weights came from one sim and overrated Int | Step 5: two sims |
-| A Hammer was the first step in the plan, though the player's own weapon was nearly as good | Step 12 |
+| A Hammer was the first step in the plan, though the player's own weapon was nearly as good | Step 13 |
 | A new helm was compared with an old one he no longer wore | Section 3: current gear |
 | Farming advice about skipping Flame Shock could have been used in raids | Always say which content the advice is for |
 | Targets changed between reports with no explanation | Section 9, last line |
+| The target table held four hit pieces: 9% hit at 12/34/5. In the finished set the second hit ring is a tie with a ring already owned, and no report said so (drill 03) | Step 9 for every build; checker B2, B3, B7 |
+| During drill 03 the second ring was changed to the higher-scoring one, then changed back the same day when the guides were read: all three list the original ring and the gap is a tie | Step 11 before step 9's result is acted on; checker `accepted` |
+| The plan said "go 17/34/0 once gear gives 8% hit", but the pre-raid pool tops out at 7% (drill 03) | Step 9; checker B3 |
+| Second and third choices were given for slots where only the winner had stats on file (drill 03) | Step 6; checker B6 |
+| Stats with no weight were deleted so the score function would run, then never came back (drill 03) | Step 8; checker A6, D2 |
+| One item was typed in several places and the copies drifted (drill 03) | One copy of every item; checker A4, D5 |
+| 12/34/5 was used as "the raid build" without saying it is an unsimmed variation of the published 17/34/0 and 17/33/1 (26 Dec 2026) | Step 11; checker C1 |
+| No guide's pick was recorded per slot, so nothing could be shown to be standard (drill 03) | Steps 6 and 11; checker C0, C2 |
 
 ---
 
 ## 11. Example requests
 
 - "Make a pre-raid report for my Hunter. Here's my talent screenshot and gear."
-- "Is this ring an upgrade for me?" Use steps 7, 8 and 9 only.
+- "Is this ring an upgrade for me?" Use steps 7, 8 and 9, then run the checker with the member's log as `--pool`: the "worth today" list answers it.
 - "Make a share copy for a guild Fury Warrior, no character details."
 - "The new patch is out. Which of our reports are out of date?" Use step 2 on each file.
 - "Compare raid BiS and pre-raid BiS for my Shaman."
