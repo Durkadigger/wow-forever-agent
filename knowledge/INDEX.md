@@ -65,7 +65,7 @@ Only a T1 or T2 source resolves a question (docs/sop-provenance.md §3). T3–T5
 "Use these files as the baseline for WoW Forever questions. Prefer Blizzard official recaps > classicwowforever.com captured tooltips > creator videos > secondhand articles. Flag any value that predates the current beta build. Frame racial and talent advice for the member's class and spec (CLAUDE.local.md); Horde, Normal ruleset. Always link products when recommending them."
 
 ## Refresh plan
-Beta-day steps and deferred wargames: `docs/beta-day-checklist.md` (run from 17 Sept 2026).
+Beta-day checklist: `docs/beta-day-checklist.md`, closed 26 Dec 2026. Four tooling drills and the scheduled refresh are carried forward at the bottom of that file.
 Procedure: `.claude/skills/forever-refresh/SKILL.md`. Provenance and precedence: `docs/sop-provenance.md`. Sources and ids: `sources.md`. Builds: `data/builds.json`.
 
 Re-scrape the talent chunk after: (a) 17 Sept Q&A, (b) first beta datamine (Wowhead/Warcraft Tavern), (c) launch build. The chunk URL pattern is `classicwowforever.com/_next/static/chunks/forever-talents-*.js`; the hash changes each deploy. Claude Sonnet 5 in Claude Code is the cost-effective model for the re-scrape; use Fable 5.1 for the analysis pass.

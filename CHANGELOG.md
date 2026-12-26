@@ -267,3 +267,7 @@ Sources: `session-2026-09-23-paladin-beta.md`, a file the maintainer had another
 - **Checks.** `python scripts/lint_knowledge.py`: 0 errors, 8 warnings (all are tier 1 or 2 tags on lines that still say unconfirmed, which is intended). `python scripts/coverage_check.py`: no uncited class or racial staff posts.
 - **Impact for an Enhancement Shaman.** Talent numbers are unchanged from the 26 Dec Shaman entry and now confirmed by the client. Barrow Deeps is much easier than at opening; raid drops were improved on 14 Dec; 30-minute stat elixirs last 1 hour; herbs are twice as plentiful.
 - **Still open.** Blood Fury and healing; Improved Mind Flay's value; whether low weapon skill affects miss chance; contents and date of Patch 1.60.2; whether the PvP gear update went live.
+
+## 2026-12-26 — beta-day checklist closed
+- `docs/beta-day-checklist.md` retitled "closed 26 Dec 2026". Each item now says how it ended: done (forum scan, wago client, first snapshot, talents, full refresh, public repo), closed and not done (the 17 Sept Q&A VOD review, the re-run of drill 01, EU forums), or carried forward (the stale-data, precedence, conflict and injection drills, to run as drill 03, and the scheduled refresh).
+- `knowledge/INDEX.md` refresh-plan pointer updated. No game values changed.

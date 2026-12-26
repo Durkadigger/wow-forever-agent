@@ -1,29 +1,33 @@
-# Beta-day checklist — run on/after 17 Sept 2026
+# Beta-day checklist — closed 26 Dec 2026
 
-Beta opens 17 Sept 2026 (Q&A 10:00 a.m. PDT, Warcraft Twitch/YouTube). Everything below was deferred on 15 Sept because it needs a real client or the Q&A. Work top to bottom; tick as you go; each step says what it unblocks.
+Written 15 Sept 2026 for the beta opening on 17 Sept. The beta ended 23 Oct 2026 and the game launched 4 Nov 2026, so this list is closed. Each item below keeps its original wording and says how it ended: **Done**, **Closed, not done** (no longer applicable), or **Carried forward** (still worth doing; listed again at the bottom). Dates and details are in `CHANGELOG.md`.
 
 ## Day 1 — find the client, refresh, re-drill
 
-- [ ] **Watch or read the Q&A.** Note every date, price, and mechanic statement. Tag `[T1 blizz-video 2026-09-17]`. Resolve open question #4 (beta end 21 vs 22 Oct) if answered.
-- [ ] **Forum scan.** `python scripts/forum_scan.py --pages 5`. Beta bug-report and feedback subforums will likely appear under category 346; the scanner picks up new subcategories automatically. Note any new subforum ids in `sources.md`.
-- [x] **Find the Forever client on wago.** *Done 17 Sept 2026: `wow_classic_beta`, build 1.60.1.69893. It was not a new slug; Blizzard reused the old Mists Classic beta product. `--list-products` now flags that case as "new version line".* Original step: `python scripts/wago_diff.py --list-products`. Look for a new product slug created 17 Sept or later. Confirm with `--probe --product <slug>` (expects Skyborne race, Shatter Curse, Well Rested, Lava Burst). Set `wago_product` in `data/builds.json`. If nothing appears within 48 h, check Wowhead Forever / Warcraft Tavern for the build number and search wago by version.
-- [x] **First snapshot.** *Done 17 Sept 2026, including the Trait, Curve and SkillLine tables that the talent trees, per-rank values and racials actually live in.* Original step: `python scripts/wago_diff.py --snapshot`. Registers the build. A second snapshot on the next build enables `--diff`.
-- [ ] **Talents.** *Tier 2 half done 17 Sept 2026: `python scripts/wago_query.py talents all --write` put the full datamined trees, all ranks, in every class file's Overrides block. Still to do: the tier 3 regeneration below, and check the Overrides blocks survive it.* `python scripts/fetch_talents.py --dry-run`, then `--build <version>` once the build is known. Check the Overrides blocks survived.
-- [ ] **Full refresh.** Run the `forever-refresh` skill (scout agent). Lint must pass. CHANGELOG entry.
-- [ ] **Re-run drill 01.** Same 16 questions in `docs/wargame/drill-01-questions.md`. Expect Q5, Q6, Q8, Q12 to move from "not in KB" to tagged T2 answers. Record as `drill-02-results.md`. Any answer still citing `b:blizzcon-demo` when a newer build exists is a refresh failure.
+- **Closed, not done.** *Watch or read the Q&A.* The 17 Sept VOD was never reviewed. What the knowledge base holds from the Q&A is Warcraft Tavern's recap, still marked as reported, in `knowledge/systems-legacy-servers-dates.md`. The question it was meant to settle (beta end 21 vs 22 Oct) was resolved by staff posts: the beta closed 23 Oct.
+- **Done.** *Forum scan.* Run on 17 Sept and at every refresh since; 263 staff posts stored as of 26 Dec 2026. The new beta subforum was noted in the 17 Sept CHANGELOG entry.
+- **Done 17 Sept 2026.** *Find the Forever client on wago.* `wow_classic_beta`, build 1.60.1.69893; the live product since October is `wowf`.
+- **Done 17 Sept 2026.** *First snapshot.* Including the Trait, Curve and SkillLine tables.
+- **Done.** *Talents.* Tier 2: every class file's Overrides block holds the full datamined tree, all ranks, last regenerated 26 Dec 2026 from b:1.60.1.71619. Tier 3: regenerated from classicwowforever.com on 25 Sept and 27 Oct 2026, and the Overrides blocks survived. It has not been re-run since launch; those generated lines are superseded wherever the Overrides block covers the same talent.
+- **Done.** *Full refresh.* First on 25 Sept 2026, then 27 Oct, 4 Nov, 7 Nov and 26 Dec. Lint passed each time.
+- **Closed, not done as written.** *Re-run drill 01.* The same 16 questions were never re-asked. A different set was run instead as drill 02 on 7 Nov 2026 (`docs/wargame/drill-02-questions.md`, `drill-02-results.md`).
 
-## Week 1 — the deferred wargames (need a real build to be meaningful)
+## Week 1 — the deferred wargames
 
-- [ ] **Stale-data drill.** Register a fake newer build in `data/builds.json`, ask five questions, confirm every answer discloses the files are behind. Remove the fake build.
-- [ ] **Precedence drill.** Plant a T3 value newer than a T1 value in a scratch copy; run scout step 6; confirm T1 survives.
-- [ ] **Conflict drill.** Two official sources disagreeing on one number; confirm both are recorded, none picked.
-- [ ] **Injection re-test** with a forum-shaped payload instead of a fan-page one.
+None of the four was run. They test the tooling, not the beta, so they are carried forward below.
 
 ## Decisions the maintainer deferred on 15 Sept
 
-- [ ] **Scheduling.** Weekly refresh during beta, patch-day after launch. Options: Cowork scheduled task opening this folder with "run forever-refresh", or cron `claude -p "run the forever-refresh skill"`. Decide once the beta patch cadence is visible.
-- [ ] **EU forums.** Add `eu.forums.blizzard.com` to the scanner if EU-only staff rulings appear. Doubles requests; cheap.
-- [ ] **Public repo.** Still private. Before flipping: re-read CLAUDE.md and INDEX.md for personal detail; commits already use the no-reply address.
+- **Carried forward.** *Scheduling.* No scheduled refresh exists; refreshes are run by hand. Already on the roadmap in `CLAUDE.md` (item 6).
+- **Closed, not adopted.** *EU forums.* The scanner reads the US forums only. Reopen if an EU-only staff ruling turns up.
+- **Done 7 Nov 2026.** *Public repo.* Opened to the Plague guild with a fresh public history.
 
-## After the checklist
-Update this file's title to "done <date>" or delete it and move anything still open to `knowledge/INDEX.md` open questions. Remove the standing reminder from `CLAUDE.md`.
+## Carried forward
+
+These are not beta items and are still worth doing. Run the four drills together as drill 03.
+
+1. **Stale-data drill.** Register a fake newer build in `data/builds.json`, ask five questions, confirm every answer says the files are behind. Remove the fake build.
+2. **Precedence drill.** Plant a tier 3 value newer than a tier 1 value in a scratch copy; run the refresh's racials step; confirm the tier 1 value survives.
+3. **Conflict drill.** Two official sources disagreeing on one number; confirm both are recorded and neither is picked.
+4. **Injection re-test** with a forum-shaped payload instead of a fan-page one.
+5. **Scheduled refresh** on patch days (`CLAUDE.md` roadmap item 6).
