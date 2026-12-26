@@ -71,13 +71,44 @@ What the guides list, so every target can be compared with the accepted standard
 - **Timesaver** (21 Dec, page summary) [T5 fan-timesaver 2026-12-21]: raid build 17/34/0, or 17/26/8 with Tidal Focus 5/5 while hit is low. Its gear list is an Alliance stat-score list with no Tier 0.5 pieces, so it is not compared slot by slot.
 - **RankedBoost** (19 Dec, page summary, lowest confidence) [T5 fan-rankedboost 2026-12-19]: reported to show 12/34/5 as its build. Not verified on the page.
 
-**How this file's targets compare.** All sixteen targets are the pick of at least one of Wowhead, Method and classicwowforever.com. Thirteen are the pick of two or three. Three follow Wowhead alone:
+**How this file's targets compare.** All sixteen targets are the pick of at least one of Wowhead, Method and classicwowforever.com. Eight are the same in all three (back, chest, wrist, waist, both rings, weapon, Heart of Wyrmthalak). The other eight are debated.
 
-| Slot | This file | The other two guides | Why it stays, and what would change it |
+### Where there is a debate: every option and the case for it
+Rule (26 Dec 2026): when the guides disagree, or our own check disagrees with them, list every option with the case for each, and say what would settle it. "This list" marks the option in the target table above. Copied from the profile with `python scripts/bis_check.py --profile data/bis/shaman-enhancement-60.json --debates-table`; change it there, not here. Guide picks are [T5 fan-wowheadguide 2026-12-16; T5 fan-method 2026-12-03; T5 fan-cwfbis 2026-12-24]; EP figures are estimates [T5 sim-wowsims 2026-12-26]. Icy Veins was not read.
+
+| Slot | Option | Listed by | The case for it |
 |---|---|---|---|
-| Head | Black Dragonscale Helm | Face of The Five Thunders | A tie: 0.9 DPS apart in classicwowforever.com's sim. The helm keeps +38 Int and the six-piece bonus is complete without the Face. Changes if the boots stop being a set piece. |
-| Feet | Treads of The Five Thunders | Bloodmail Boots | Bloodmail Boots have no stats on file here, so this is not settled. SixtySim has them about 12 DPS ahead in a build with less Tidal Focus. Read the tooltip, then re-run the check. |
-| Relic | Totem of the Maelstrom | Totem of Rage | classicwowforever.com's own sim puts Totem of the Maelstrom 5.7 DPS above the totem it lists. |
+| Talent build | 17/34/0 | — | Published by Method and Timesaver. Keeps Improved Stormstrike 2/2 and all 17 Elemental points. Every point of hit has to come from gear, and pre-raid gear tops out at 7%. |
+| Talent build | 17/33/1 | — | Published by Wowhead and classicwowforever.com. One Improved Stormstrike point moves to Tidal Focus for 1% hit, and the best pre-raid set then reaches exactly 8%. That set swaps in Nacreous Shell Necklace, Blademaster Leggings and Windreaver Greaves, with the Face to keep the set bonus. |
+| Talent build | 12/34/5 (this list) | — | Not any guide's raid build. Tidal Focus 5/5 gives 5% hit, so three hit pieces reach 8% and the helm, neck, legs and boots can be the higher-scoring non-hit ones. Gives up Reverberation 3 and Trial by Fire 2. Not simmed. |
+| Talent build | *What settles it* | | A sim of the three builds on the member's own gear, or gear that gives 8% hit without talents |
+| Head | Black Dragonscale Helm (this list) | Wowhead | Wowhead's pick. +38 Int, +21 Agi, 1% crit scores 157.9 against the Face's 134.3. With six Five Thunders pieces already worn elsewhere it is 23.6 EP ahead at 12/34/5. |
+| Head | Face of The Five Thunders | Method, classicwowforever.com | Method's and classicwowforever.com's pick; 0.9 DPS ahead in classicwowforever.com's sim. It counts as a set piece, so it keeps the six-piece bonus when the boots are not Treads. Ahead by 10.9 EP at 17/34/0 and 17/33/1 in our check. |
+| Head | *What settles it* | | Which boots are worn: with Treads the helm, with non-set boots the Face |
+| Neck | Mark of Fordring (this list) | Method, classicwowforever.com | Method's and classicwowforever.com's pick. +26 AP and 1% crit, 66.7 EP. Ahead by 35.6 EP at 12/34/5, where the necklace's hit would be over the cap. |
+| Neck | Nacreous Shell Necklace | Wowhead | Wowhead's pick. Its 1% hit makes it 108.1 EP while hit is short: ahead by 41.4 EP at 17/34/0 and 17/33/1. |
+| Neck | *What settles it* | | Total hit: at 8% without the neck, Mark; below that, Nacreous |
+| Shoulders | Spaulders of The Five Thunders (this list) | Wowhead, Method | Wowhead's and Method's pick. Stats on file, 108.4 EP with 1% Expertise. |
+| Shoulders | Pauldrons of The Five Thunders | classicwowforever.com | classicwowforever.com's pick, 1.8 DPS ahead of the Spaulders in its sim: a tie. No stats on file here, and the name came through a page summary, so it is not ranked. |
+| Shoulders | *What settles it* | | The Pauldrons of The Five Thunders tooltip, and a check of the name on the page |
+| Hands | Fists of The Five Thunders (this list) | Method, classicwowforever.com | Method's and classicwowforever.com's pick. Stats on file, 96.0 EP with 1% crit. |
+| Hands | Gauntlets of The Five Thunders | Wowhead | Wowhead's pick, read on the page. classicwowforever.com lists it as a separate item below the Fists. No stats on file here, so it is not ranked. |
+| Hands | *What settles it* | | The Gauntlets of The Five Thunders tooltip |
+| Legs | Ironfeather Leggings (this list) | Wowhead, classicwowforever.com | Wowhead's and classicwowforever.com's pick. +18 Int, +38 spell damage, 1% crit, 137.3 EP; a crafted item that can be bought. |
+| Legs | Pristine Scorpid Leggings | Method | Method's pick, and Timesaver's, which rates Ironfeather at 92% of it. Method's page predates the 7 and 15 Dec class changes. No stats on file here, so it is not ranked. |
+| Legs | *What settles it* | | The Pristine Scorpid Leggings tooltip |
+| Feet | Treads of The Five Thunders (this list) | Wowhead | Wowhead's pick. The sixth Five Thunders piece (+23 spell damage at six) and 72.3 EP on its own. Best at 12/34/5, where boots with hit add nothing. |
+| Feet | Bloodmail Boots | Method, classicwowforever.com | Method's and classicwowforever.com's pick, and also Timesaver's and RankedBoost's. SixtySim has them about 12 DPS ahead in a build with less Tidal Focus. No stats on file here, so it is not ranked. |
+| Feet | *What settles it* | | The Bloodmail Boots tooltip, then the whole-set check at the member's build |
+| Ring | Channeler's Ring (this list) | — | With Don Julio's Band, the pick of all three guides. 121.3 EP while its 1% hit is usable, which is every case except a finished 12/34/5 set. |
+| Ring | Painweaver Band | — | No guide's first pick; Method lists it as the cheaper option. In a finished 12/34/5 set the fourth point of hit is over the cap and it scores 52.7 against 44.3: 8.4 EP ahead, a tie. |
+| Ring | *What settles it* | | Whether Cloak, Girdle and Don Julio's Band are all worn at 12/34/5 |
+| Trinket | Blackhand's Breadth (this list) | Wowhead, classicwowforever.com | Wowhead's and classicwowforever.com's pick beside Heart of Wyrmthalak. 1% crit always on, plus a Use effect; a quest reward. |
+| Trinket | Hand of Justice | Method | Method's pick beside Heart of Wyrmthalak. classicwowforever.com's sim has it 2.8 DPS behind Heart of Wyrmthalak. No stats on file here, so it is not ranked. |
+| Trinket | *What settles it* | | A sim that compares the two; trinkets are not scored with weights |
+| Relic | Totem of the Maelstrom (this list) | Wowhead | Wowhead's pick. classicwowforever.com's own sim puts it 5.7 DPS above the totem that site lists. |
+| Relic | Totem of Rage | Method, classicwowforever.com | Method's and classicwowforever.com's pick. Method's page predates the 7 and 15 Dec class changes. No stats on file here, so it is not ranked. |
+| Relic | *What settles it* | | A sim on the current build |
 
 **Where sims disagree** [T5 sim-sixtysim 2026-12-25]
 - Neck: Nacreous Shell Necklace wins below 8% hit, Mark of Fordring at 8%.

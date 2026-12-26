@@ -284,8 +284,9 @@ The standard accepted build and list are the default. This step exists because a
    - Different, or the pick of only a minority of the guides: write a deviation in the profile with the reason and what would flip it back, and print both the standard pick and ours in the report. If the gap is inside the tie band, **use the standard pick**.
    - A guide list is written for that guide's build. If the member runs a different build, the published list can waste a stat there (hit over the cap). Keep the published pick when the cost is a tie, record it under `accepted` in the profile with the reason, and say it in the report.
 3. **How far is too far.** One or two slots that differ for a stated reason (the player's exact hit, an item they own) is normal. If more than about a quarter of the slots or more than 5 talent points differ from every published list, stop and recheck the weights and tooltips before going further. Step 10 already says it: when your score disagrees with everyone, assume a mistake.
-4. **No guide data, no claim.** If the guides' picks were not recorded, the report cannot call anything "standard" or "BiS by consensus". Say "our estimate". If a guide could not be opened (Icy Veins returned HTTP 403 on 26 Dec 2026), name it as not read and ask the member to paste the page. Do not work around a site's block.
-5. **Record how each guide was read**: on the page, or through a summary. A summary can garble an item name; check it before relying on it.
+4. **Where there is a debate, list every option and the case for each.** A slot or build is debated when the guides read do not all name the same thing, or when our own whole-set check disagrees with them. For each one the report shows every option, who lists it, the case for it with numbers, which one this list uses, and what would settle it. Write the cases once, under `debates` in the profile; print them with `--debates-table` and paste that table, never a retyped one. An option with no stats on file is still listed, marked "not ranked". (Member's rule, 26 Dec 2026.)
+5. **No guide data, no claim.** If the guides' picks were not recorded, the report cannot call anything "standard" or "BiS by consensus". Say "our estimate". If a guide could not be opened (Icy Veins returned HTTP 403 on 26 Dec 2026), name it as not read and ask the member to paste the page. Do not work around a site's block.
+6. **Record how each guide was read**: on the page, or through a summary. A summary can garble an item name; check it before relying on it.
 
 ### Step 12. Add how to get it
 
@@ -361,6 +362,7 @@ Use the same order every time so guild members can compare reports.
 | 7 | **Best weapons** | Top 6 with source, plus the best one to buy |
 | 8 | **Talents** | Every talent, points, and what it does in plain words |
 | 9 | **Caps and playstyle** | Hit math for this player, when to change builds, mana or farming notes |
+| 9b | **Where the guides disagree** | Every debated slot and the talent build: each option, who lists it, the case for it, which one this report uses, what would settle it. From `--debates-table` |
 | 10 | **Raid sheet** (optional) | Rotation, consumables, group setup |
 
 Drop a page that doesn't apply. A healer has no hit page; use a mana page instead.
@@ -468,8 +470,10 @@ The checker reads all three. A report is a view of them; if a report and the gea
 | C1 | A home-made build without its reasons; a "standard" build with no guide named | Unexplained theorycraft |
 | C2 | A target none of the guides pick, with no reason recorded | Drifting from the accepted list |
 | C3 | A target only a minority of the guides pick | Presenting one guide's choice as the consensus |
+| C4 | A debated slot or build with no written case for every option | One side of a debate shown as the answer |
 | D1 to D6 | Report rows against the pool: unknown item, missing stat, missing slot, missing label, two versions of one item, a target that differs from the gear file | Stats left off reports; pages that disagree |
 | D7 | A personal detail in a share copy | Privacy slips |
+| D8 | A report that does not name every option of a debated slot or build | The other side left off the page |
 
 **What it cannot check:** whether the tooltip in the gear file is itself right (only a second source or the in-game tooltip can), weapons, trinkets and procs (they need a sim), the value of talent points, and whether the weights are right. Its scores are estimates.
 
@@ -503,6 +507,7 @@ The checker reads all three. A report is a view of them; if a report and the gea
 - [ ] Every checker warning has a sentence in the report
 - [ ] The talent build is labelled "published by ..." or "our own variation of ...", with the points that moved
 - [ ] Every slot that differs from Icy Veins, Wowhead and the other guides shows the standard pick, ours, and the reason
+- [ ] Every debated slot and the talent build list all options with a case for each and what would settle it
 - [ ] No second or third choice is printed for a slot the pool cannot rank
 - [ ] The pages agree with each other: page 1, the plan and the stand-ins
 - [ ] Disagreements between sources are stated

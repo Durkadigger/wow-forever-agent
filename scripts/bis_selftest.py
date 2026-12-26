@@ -101,6 +101,9 @@ def selftest():
     p_min = copy.deepcopy(PROFILE)
     p_min["published"]["slots"]["Feet"] = [{"source": "Guide A", "pick": "Treads of The Five Thunders"},
                                            {"source": "Guide B", "pick": "Bloodmail Boots"}, {"source": "Guide C", "pick": "Bloodmail Boots"}]
+    p_deb = copy.deepcopy(p_min)
+    p_deb["debates"] = [{"slot": "Feet", "ours": "Treads of The Five Thunders", "settle": "the Bloodmail Boots tooltip",
+                         "cases": {"Treads of The Five Thunders": "Sixth set piece.", "Bloodmail Boots": "Two of three guides list them."}}]
     p_unread = copy.deepcopy(PROFILE)
     p_unread["published"]["sources"] = [{"name": "Wowhead", "read": "direct", "date": "2026-12-16"}, {"name": "Icy Veins", "read": "not read: HTTP 403"}]
     p_acc = copy.deepcopy(PROFILE)
@@ -131,6 +134,9 @@ def selftest():
         ("home-made build with no stated reason", "C1", "12/34/5", dict(profile=p_build)),
         ("our pick is what only a minority of the guides list", "C3", "Bloodmail Boots", dict(profile=p_min)),
         ("a guide that must be read was not read", "C0", "Icy Veins", dict(profile=p_unread)),
+        ("the guides disagree on a slot and no case is written for each side", "C4", "Bloodmail Boots", dict(profile=p_min)),
+        ("a debated slot with a case for each side, both named in the report, is allowed", None, "", dict(profile=p_deb, report=GEAR + "\nFeet is debated: Treads of The Five Thunders or Bloodmail Boots.\n")),
+        ("report leaves out the other side of a debated slot", "D8", "Bloodmail Boots", dict(profile=p_deb, report=GEAR)),
         ("a second build the listed targets do not fit", "B8", "17/34/0", dict(profile=p_two)),
         ("a second build that cannot reach the hit cap", "B3", "short", dict(profile=p_two)),
     ]

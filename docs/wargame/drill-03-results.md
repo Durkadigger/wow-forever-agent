@@ -68,6 +68,7 @@ So the fix is not more instructions. It is three things the agent cannot skip:
 - `docs/bis-method.md`: three rules at the top, step 6 (record guide picks, runners-up with stats), step 8 (never delete a stat), step 9 (every build), new step 11 (compare with the published guides), step 14 (run the checker), section 9.1 (what each check catches), seven new rows in section 10.
 - `knowledge/gear/shaman-enhancement-60.md`: findings F1 to F4 written in (the targets themselves are unchanged); a Published guides section with each guide's list and the three slots that follow Wowhead alone; Face of The Five Thunders and the 6-piece bonus added so the head slot can be ranked.
 - `CLAUDE.md`: the checker is part of every BiS answer.
+- **Added after the drill, at the member's request:** a debated slot or build lists every option with the case for each. Eight slots, the second ring at 12/34/5 and the talent build have their cases written in the profile; checks C4 and D8 enforce it.
 
 ## Still open
 

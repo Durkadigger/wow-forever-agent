@@ -430,6 +430,57 @@ def check_math(pool, prof, out: Out, only_build=None, weapon_name=None):
     return results
 
 
+def debated_slots(prof):
+    """Slots where the guides read do not all name the same item: {slot: {item: [guides]}}."""
+    res = {}
+    for slot, picks in prof.get("published", {}).get("slots", {}).items():
+        by, srcs = {}, {p["source"] for p in picks}
+        for p in picks:
+            for nm in (p["pick"] if isinstance(p["pick"], list) else [p["pick"]]):
+                by.setdefault(nm, []).append(p["source"])
+        contested = {nm: v for nm, v in by.items() if set(v) != srcs}
+        if contested:
+            res[slot] = contested
+    return res
+
+
+def check_debates(prof, out: Out):
+    """A debated slot or build must carry a written case for every option, so the report can list them all."""
+    deb = debated_slots(prof)
+    rec = {d["slot"]: d for d in prof.get("debates", [])}
+    for slot in list(deb) + [x for x in rec if x not in deb]:
+        d = rec.get(slot, {})
+        cases = {norm_name(k): (k, v) for k, v in d.get("cases", {}).items() if v}
+        options = deb.get(slot, {})
+        missing = [nm for nm in options if norm_name(nm) not in cases]
+        if missing or len(cases) < 2:
+            who = "; ".join(f"{nm}: {', '.join(v)}" for nm, v in options.items()) or "our own check against the guides"
+            out.err("C4", f"{slot}: this is debated ({who}) and no case is on file for {', '.join(missing) or 'at least two options'}. "
+                          f"Record a case for each option under 'debates' in the profile. The report lists every option with its case.")
+            continue
+        parts = []
+        for key, (name, case) in cases.items():
+            by = next((v for nm, v in options.items() if norm_name(nm) == key), None)
+            parts.append(f"{name}" + (f" [{', '.join(by)}]" if by else "") + (" (ours)" if norm_name(d.get("ours", "")) == key else "") + f": {case}")
+        out.warn("C4", f"{slot}: debated. List every option in the report with its case. " + " | ".join(parts)
+                       + (f" | Settled by: {d['settle']}" if d.get("settle") else ""))
+
+
+def debates_table(prof) -> str:
+    """The debated slots as a markdown table, so reports copy it instead of retyping it."""
+    deb = debated_slots(prof)
+    rows = ["| Slot | Option | Listed by | The case for it |", "|---|---|---|---|"]
+    for d in prof.get("debates", []):
+        options = deb.get(d["slot"], {})
+        for name, case in d.get("cases", {}).items():
+            by = next((v for nm, v in options.items() if norm_name(nm) == norm_name(name)), None)
+            mark = " (this list)" if norm_name(d.get("ours", "")) == norm_name(name) else ""
+            rows.append(f"| {d['slot']} | {name}{mark} | {', '.join(by) if by else '—'} | {case} |")
+        if d.get("settle"):
+            rows.append(f"| {d['slot']} | *What settles it* | | {d['settle'][0].upper() + d['settle'][1:]} |")
+    return "\n".join(rows)
+
+
 def check_standard(pool, prof, out: Out):
     out.say(""); out.say("C. Against the published guides")
     pub = prof.get("published", {})
@@ -483,6 +534,7 @@ def check_standard(pool, prof, out: Out):
                     out.warn("C3", f"{slot}: {o} is the pick of {len(mine_src)} of {len(picks)} guides read ({', '.join(sorted(mine_src))}). "
                                    f"The others: {alt}. Name both in the report."
                                    + (f" Reason on file: {d['reason']} Would flip when: {d['flips_back_when']}" if d and d.get("reason") else
+                                      " The case for each is under C4 below." if any(x.get("slot") == slot for x in prof.get("debates", [])) else
                                       " No reason is on file for staying with the minority pick."))
         else:
             std = "; ".join(f"{p['source']}: {p['pick'] if isinstance(p['pick'], str) else ' / '.join(p['pick'])}" for p in picks)
@@ -493,6 +545,15 @@ def check_standard(pool, prof, out: Out):
             else:
                 out.err("C2", f"{slot}: {', '.join(odd)} is not what the guides pick ({std}) and no reason is recorded. "
                               f"Either use the standard pick or add a deviation with the reason and what would flip it back.")
+
+
+def check_report_debates(text, prof, out: Out, name):
+    flat = " " + re.sub(r"[^a-z0-9]+", " ", text.lower()) + " "
+    for d in prof.get("debates", []):
+        for option in d.get("cases", {}):
+            if f" {norm_name(option)} " not in flat:
+                out.err("D8", f"{name}: {d['slot']} is debated and the report does not name {option}. "
+                              f"List every option for a debated slot or build, with the case for each.")
 
 
 def report_text(path: pathlib.Path) -> str:
@@ -588,6 +649,8 @@ def check_report(path, pool, prof, out: Out, deny=()):
         if word and re.search(re.escape(word), text, re.I):
             out.err("D7", f"Share copy contains a personal detail from the deny list ('{word[:2]}…').")
     out.say(f"  {found} item rows compared with the pool.")
+    check_report_debates(text, prof, out, path.name)
+
 
 
 def run(args, out: Out):
@@ -604,6 +667,7 @@ def run(args, out: Out):
     check_pool(pool, prof, out)
     check_math(pool, prof, out, args.build, args.weapon)
     check_standard(pool, prof, out)
+    check_debates(prof, out)
     for r in args.report or []:
         check_report(pathlib.Path(r), pool, prof, out, deny=args.deny or [])
     return pool, prof
@@ -616,6 +680,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--profile"); ap.add_argument("--pool", action="append"); ap.add_argument("--report", action="append")
     ap.add_argument("--build"); ap.add_argument("--weapon"); ap.add_argument("--today")
+    ap.add_argument("--debates-table", action="store_true", help="print the debated slots as a markdown table for a report, then exit")
     ap.add_argument("--deny", action="append", help="word that must not appear in a share copy (repeatable)")
     ap.add_argument("--selftest", action="store_true")
     args = ap.parse_args()
@@ -624,6 +689,9 @@ def main():
         sys.exit(selftest())
     if not args.profile:
         ap.error("--profile is required")
+    if args.debates_table:
+        print(debates_table(json.loads(pathlib.Path(args.profile).read_text(encoding="utf-8"))))
+        return
     out = Out()
     run(args, out)
     print("\n".join(out.lines))

@@ -282,3 +282,12 @@ Sources: `session-2026-09-23-paladin-beta.md`, a file the maintainer had another
 - **`CLAUDE.md`, `knowledge/INDEX.md`.** The checker and the stay-with-the-published-standard rule are part of every BiS answer.
 - **Checks.** `python scripts/lint_knowledge.py`: 0 errors, 8 warnings. Fresh-agent drill: 54 of 54 on the scored cells; it found the 9% hit and the ring independently.
 - **Still open.** Icy Veins not compared; stats for Bloodmail Boots (feet pick of two of three guides), Pristine Scorpid Leggings, Totem of Rage, Gnomish Battle Chicken and the Five Thunders legs; the smaller Five Thunders bonuses; no sim compares 12/34/5 with 17/34/0; only Enhancement Shaman has a profile.
+
+## 2026-12-26 — debated slots list every option with a case for each
+- **Rule (member's request).** When the guides disagree on a slot or a build, or our own whole-set check disagrees with them, the list shows every option, who lists it, the case for it, which one we use and what would settle it.
+- **`data/bis/shaman-enhancement-60.json`.** New `debates` block with a written case for each option: talent build (17/34/0, 17/33/1, 12/34/5), head, neck, shoulders, hands, legs, feet, second ring, second trinket, relic. The three one-line deviations were folded into it.
+- **`gear/shaman-enhancement-60.md`.** The three-row comparison became the full table, copied from the profile [T5 fan-wowheadguide 2026-12-16; T5 fan-method 2026-12-03; T5 fan-cwfbis 2026-12-24]. No target changed. Options with no stats on file (Bloodmail Boots, Pristine Scorpid Leggings, Gauntlets and Pauldrons of The Five Thunders, Hand of Justice, Totem of Rage) are listed and marked not ranked.
+- **`scripts/bis_check.py`.** C4: a debated slot or build with no case for every option is an error. D8: a report that leaves out an option of a debated slot is an error. `--debates-table` prints the table for a report. `--selftest`: 29 of 29.
+- **`docs/bis-method.md`, `CLAUDE.md`.** Step 11 and the report format (page 9b) require the table.
+- **Checks.** `python scripts/lint_knowledge.py`: 0 errors, 8 warnings. Enhancement profile: 0 errors.
+
