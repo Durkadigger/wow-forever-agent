@@ -1,6 +1,6 @@
 # WoW Forever Knowledge Base — Plague guild
-Data as of: 2026-11-07 b:1.60.1.70862 (newest client, product `wowf`, datamined) for talents, racials, Legacy and Camping. Dates, rulesets and world content: refreshed 2026-11-07 from Blizzard posts (6 Nov hotfixes, 10 Nov tuning notice). Editions, Camping, combat rules: 2026-09-15 b:blizzcon-demo. The beta closed 23 Oct 2026; launch is 4 Nov 2026.
-Newest live client: b:1.60.1.71619 (22 Dec 2026), registered but **not datamined here**. Only the Shaman notes and the two level-60 gear files were refreshed on 2026-12-26. Every other class, racial and system value predates the 10 Nov, 7 Dec and 15 Dec hotfixes: run `forever-refresh` before relying on them.
+Data as of: 2026-12-26 b:1.60.1.71619 (live client of 22 Dec, product `wowf`, datamined on 26 Dec) for talents, racials, Legacy and Camping. Class notes, mechanics and post-launch systems: Blizzard staff posts read through 21 Dec 2026. Editions, Camping perks, combat rules: 2026-09-15 b:blizzcon-demo. Launch was 4 Nov 2026; the raids opened 9 Dec 2026.
+Newest live client: b:1.60.1.71619 (22 Dec 2026), snapshotted and diffed on 26 Dec; it contains the hotfixes through 22 Dec. A Patch 1.60.2 PTR build (1.60.2.71567, 19 Dec) exists under `wow_classic_beta` and is NOT the live game; nothing here is read from it.
 Provenance tags: `[T<tier> <source-id> <date> b:<build>]`, see docs/sop-provenance.md and sources.md. Build labels in data/builds.json.
 
 Built 15 Sept 2026 from classicwowforever.com (talent calculator data chunk, racials, Legacy, Deep Dive recap), Warcraft Tavern hands-on racials, and Blizzard's official recaps. Everything is **pre-release demo data**; beta opens 17 Sept 2026 and values will shift. Treat "captured" as "seen in a BlizzCon demo tooltip," not "final."
@@ -18,8 +18,8 @@ Built 15 Sept 2026 from classicwowforever.com (talent calculator data chunk, rac
 | `talents-priest.md` | Discipline / Holy / Shadow Magic |
 | `talents-paladin.md` | Holy / Protection / Retribution |
 | `talents-druid.md` | Balance / Feral Combat / Restoration |
-| `mechanics.md` | Cross-class combat rules: hit/crit unification, weapon skill, Rage, threat, pets. Player-measured formulas allowed at T5 with the unconfirmed flag |
-| `systems-legacy-servers-dates.md` | Dates, editions, realmless rulesets, Legacy tree, Camping, combat rules, new zones/dungeons, quest log and vendor rules |
+| `mechanics.md` | Cross-class combat rules: hit/crit unification, weapon skill, health and Stamina, Rage, threat, pets, procs and Windfury Totem, world buffs. Player-measured formulas allowed at T5 with the unconfirmed flag |
+| `systems-legacy-servers-dates.md` | Dates, editions, realmless rulesets, Legacy tree, Camping, combat rules, new zones/dungeons, quest log and vendor rules, and the post-launch changes of 8 Nov to 21 Dec (dungeon experience, gold, raid tuning, raid loot, consumables, PvP, PTR) |
 | `gear/paladin-ret-20.md` | Retribution gear at the beta cap: weapon rule, two-hand targets, Blacksmithing. First file under `gear/` |
 | `gear/shaman-enhancement-60.md` | Enhancement Shaman at 60: stat weights, pre-raid targets, stand-ins, best weapons, talents, rotation, consumables, Tier 0.5 |
 | `gear/stat-priorities-60.md` | Hit and Expertise caps, and stat order for the specs researched so far |
@@ -39,6 +39,7 @@ Only a T1 or T2 source resolves a question (docs/sop-provenance.md §3). T3–T5
    - 27 Oct 2026: still unchanged in b:1.60.1.70634 (same three auras 166/167/317); the cooldown is now 3 min (2 min announced for launch) and no post addresses healing. The beta is closed, so an in-game test has to wait for launch. [T2 wago 2026-10-27 b:1.60.1.70634; T1 blizz-forum 2026-10-27]
    - 4 Nov 2026 (launch day): still unchanged in b:1.60.1.70790 (same three auras 166/167/317, no healing-done aura); the cooldown is now 2 min as announced, and the 2 Nov development notes say nothing about healing. Can only be settled by an in-game test on the live game. [T2 wago 2026-11-04 b:1.60.1.70790; T1 blizz-forum 2026-11-03]
    - 25 Sept 2026: still unchanged in b:1.60.1.70009 (same three auras 166/167/317). The 24 Sept blue post (WoW Forever Beta Development Notes) touched many spells but named no Shaman racial. [T2 wago 2026-09-25 b:1.60.1.70009; T1 blizz-forum 2026-09-24]
+   - 26 Dec 2026: unchanged in b:1.60.1.71619; no staff post from 8 Nov to 21 Dec mentions it. Still needs an in-game test. [T2 wago 2026-12-26 b:1.60.1.71619]
 3. Can one account have Horde and Alliance in the same ruleset (esp. PvP)?
    - Partly answered by Blizzard: on the PvP ruleset each account can create characters for only one faction. Normal and Roleplaying are not stated, so the question stays open for them. [T1 blizz-news 2026-10-22] (article 24302070)
 6. Skyborne druid form names; whether Skyborne unlocks without purchase later.
@@ -46,7 +47,14 @@ Only a T1 or T2 source resolves a question (docs/sop-provenance.md §3). T3–T5
 9. Forsaken Greataxe and Corpse Chopper tooltips, and Wolfsbane's real secondary stats. No Forever item data is datamined into this repo, and 7 Nov 2026 showed why: wago's `ItemSparse` for `wowf` holds 19,307 rows and none of the levelling items checked (Classic-line clients keep item data server-side) [T2 wago 2026-11-07 b:1.60.1.70862]. Every item value we hold is tier 2 in-game (a member's tooltip screenshot) or tier 5. A member's screenshot of a tooltip is the way to close this per item.
 10. The Wolfsbane steps after the Lumina escort. One tier-5 gold-seller source only (`knowledge/quests/wolfsbane-paladin.md`).
 
+11. Improved Mind Flay (Priest): Blizzard's 7 Dec note says 18 / 25% per tick, the 22 Dec client says 18 / 35%. The client is the working value; a later note or build should settle it (`talents-priest.md`). [T1 blizz-forum 2026-12-08; T2 wago 2026-12-26 b:1.60.1.71619]
+12. Does low weapon skill raise miss and glancing-blow chance as in Classic? Weapon skill itself exists (see Resolved); its effect is not stated anywhere (`mechanics.md`).
+13. Which raid holds the optional boss Umbrinoth, and what Patch 1.60.2 contains beyond the Hardcore ruleset. Blizzard has said neither. [T1 blizz-forum 2026-12-16]
+14. Whether the PvP gear item-level update announced on 14 Dec went live. No staff post in the store confirms it. [T1 blizz-forum 2026-12-15]
+
 ## Resolved
+- (26 Dec) Weapon skill exists and rises with use: hotfix notes mention Sap raising weapon skill and an item granting +1 Fist/Unarmed weapon skill. [T1 blizz-forum 2026-12-01; T1 blizz-forum 2026-11-12]
+- (26 Dec) Hunter-pet and Voidwalker tuning announced on 6 Nov, and the Enhancement Strength change, are live and in the client. [T1 blizz-forum 2026-11-11; T2 wago 2026-12-26 b:1.60.1.71619]
 - (was #4) Beta end date: the beta closed Fri 23 Oct 2026 at 10:00 a.m. PDT, not 21 or 22 Oct. A stress test ran on 21 Oct and the beta reopened until 23 Oct. [T1 blizz-forum 2026-10-22; T1 blizz-forum 2026-10-23]
 - (was #7) Level cap 20 → 30: raised in the beta build of 1–2 Oct 2026. [T1 blizz-forum 2026-10-01] The cap was 20 for the first two weeks of the beta.
 - (was #2) Racial cooldown lengths: all known. Blood Fury 2 min, Shatter Curse 3 min, Berserking 3 min, Rapid Regeneration 3 min, War Stomp 2 min, Will of the Forsaken 2 min, Cannibalize 2 min; full list in `racials.md`. [T2 wago 2026-09-17 b:1.60.1.69893] Changed since: Blood Fury 3 min on 16 Oct and back to 2 min in the launch client [T2 wago 2026-11-04 b:1.60.1.70790], War Stomp 90 sec, Walk on Air 90 sec, Cultivation 15 min; see `racials.md`. [T2 wago 2026-10-27 b:1.60.1.70634]

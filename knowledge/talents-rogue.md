@@ -1,11 +1,11 @@
 # WoW Forever — Rogue Talents
-Data as of: 2026-11-07 b:1.60.1.70862 (Overrides block: datamined, tier 2). Generated lines below the block: 2026-10-27 b:beta, tier 3, superseded wherever the block covers the same talent.
+Data as of: 2026-12-26 b:1.60.1.71619 (Overrides block: datamined, tier 2). Generated lines below the block: 2026-10-27 b:beta, tier 3, superseded wherever the block covers the same talent.
 Source: classicwowforever.com talent calculator chunk. Rank-1 captured tooltips; higher ranks are the site's estimates. Values change with each build.
 Provenance: [T3 cwf 2026-10-27 b:beta] applies to every talent line below unless an Overrides entry says otherwise. The tag date is the date this script fetched the site; the site's own capture may be earlier. Provenance tags: `[T<tier> <source-id> <date> b:<build>]`, see docs/sop-provenance.md and sources.md. Build labels in data/builds.json.
 
 <!-- overrides -->
 ## Overrides (tier 1–2 values that outrank the generated lines)
-*Full datamined tree, TraitTree 1111. [T2 wago 2026-11-07 b:1.60.1.70862] applies to every line in this block. Values written a/b/c are ranks 1/2/3, each read from the client's per-rank curves (TraitDefinitionEffectPoints), not extrapolated.*
+*Full datamined tree, TraitTree 1111. [T2 wago 2026-12-26 b:1.60.1.71619] applies to every line in this block. Values written a/b/c are ranks 1/2/3, each read from the client's per-rank curves (TraitDefinitionEffectPoints), not extrapolated.*
 
 ### 24 Sept 2026 blue-post class changes (not talent-rank values)
 *[T1 blizz-forum 2026-09-24] (Kaivax, WoW Forever Beta Development Notes – Updated September 24, https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-updated-september-24/2360696)*
@@ -23,6 +23,17 @@ Provenance: [T3 cwf 2026-10-27 b:beta] applies to every talent line below unless
 ### Coverage note (7 Nov 2026)
 *[T1 blizz-forum 2026-11-03]*
 - The 2 Nov development notes carry a Rogue section that this file has not summarised line by line [T1 blizz-forum 2026-11-03] (Kaivax, WoW Forever Beta Development Notes, updated 2 Nov (topic 2360696, post 9, https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-november-2/2360696/9)); the datamined tree below (b:1.60.1.70790, unchanged in b:1.60.1.70862) already reflects its talent changes, but non-talent lines (tooltips, cooldowns, spell changes) are only in the post. Read it before answering a Rogue question about launch changes.
+
+### 9 Nov to 22 Dec 2026 hotfixes, checked against b:1.60.1.71619 (live; supersede the blocks above wherever they overlap)
+*Source: Blizzard's running hotfix thread (Kaivax, topic 2403040, opened 6 Nov [T1 blizz-forum 2026-11-06], https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-18-2026/2403040), posts 5 to 29, plus the tuning posts named on each line; all read in full from `data/forum/staff-posts.json` on 26 Dec 2026. Every line carries its own tag. Tag dates are forum post dates (UTC); the day the hotfix went live is in the text. A line that also carries [T2 wago 2026-12-26 b:1.60.1.71619] was found in the client snapshot of 26 Dec, and the tree below already shows it. Lines with only a staff tag are behaviour fixes or values the snapshot's spell tables were not checked for.*
+- **Fixes, 16 Nov:** poison ranks can no longer go above the maximum rank; Shank on a target without your combo points no longer removes combo points on other targets [T1 blizz-forum 2026-11-17].
+- **Windfury Totem, 13 and 16 Nov:** off-hand strikes such as Mutilate's cannot trigger Windfury Totem, the main-hand strike still can [T1 blizz-forum 2026-11-14]; Mutilate no longer gets an extra attempt to trigger it [T1 blizz-forum 2026-11-17].
+- **Combat, 20 Nov:** Blade Flurry makes Shank hit an additional target. Stormshroud Armor's 3-piece bonus is a 3% chance (was 4%) on melee attacks to restore 18 Energy (was 30) [T1 blizz-forum 2026-11-21].
+- **Fixes, 25 Nov:** all Rogue poisons and Blinding Powder are bind-on-pickup for now, while a bug is fixed; Poised is removed when the Rogue casts Sap or Distract in Stealth [T1 blizz-forum 2026-11-25].
+- **Fixes, 1 Dec:** Hack and Slash reapplies after resurrecting in a battleground. Sap can no longer raise weapon skill, because Sap does not break Stealth here as it does in Classic Era [T1 blizz-forum 2026-12-01].
+- **Fixes, 3 Dec:** Relentless Strikes was being treated as always 5/5; Shank's cooldown is now reset by Preparation [T1 blizz-forum 2026-12-04].
+- **Damage increases, announced 4 Dec, live 7 Dec** (Kaivax, "Class Tuning Incoming – December 4, 7" [T1 blizz-forum 2026-12-04]): Eviscerate up 11%, Deadly Poison up 35%, Instant Poison up 20%, Garrote up 18%, Rupture up 18%. Death Mark's cap on stored damage up 50% [T1 blizz-forum 2026-12-08]. Assassination: Mutilate deals 100% weapon damage (was 90%) and 50% more to Poisoned targets (was 20%). Combat: Aggression raises Eviscerate and Sinister Strike damage by 10 / 20 / 30% (was 5 / 10 / 15%). Subtlety: Hemorrhage deals 145% weapon damage (was 100%), 210% with a dagger (was 145%), and raises the Rogue's Rupture and Garrote damage on the target by 40% (was 15%); Boot Knife also takes 10 Energy off your next Finishing Move when it triggers [T1 blizz-forum 2026-12-08; T2 wago 2026-12-26 b:1.60.1.71619]. Client: Mutilate's flat bonus is 44 per weapon (was 39.6); Eviscerate rank bases 68 to 75 and 96 to 107 [T2 wago 2026-12-26 b:1.60.1.71619].
+- **Client only, no staff post names it:** Dual Wield Specialization now raises off-hand damage by 50 / 100% (was 25 / 50%). The Tier 1 Rogue 5-piece bonus now reads "Eviscerate and Death Mark" (was "Envenom and Eviscerate") [T2 wago 2026-12-26 b:1.60.1.71619].
 
 ### Assassination — datamined (17 talents, 46 points)
 
@@ -55,7 +66,7 @@ Provenance: [T3 cwf 2026-10-27 b:beta] applies to every talent line below unless
 - Seal Fate [3] — Your critical strikes from abilities that add Combo Points have a 33/66/100% chance to add an additional Combo Point. `id 14186`
 
 **R7**
-- Mutilate [1] — 60 energy, 5 yd. Instantly attacks with both weapons for 90% weapon damage plus an additional 39.6 with each weapon. Damage increased by 20% against Poisoned targets. Awards 2 Combo $LPoint:Points;. *(requires Venom)* `id 399956`
+- Mutilate [1] — 60 energy, 5 yd. Instantly attacks with both weapons for 100% weapon damage plus an additional 44 with each weapon. Damage increased by 50% against Poisoned targets. Awards 2 Combo $LPoint:Points;. *(requires Venom)* `id 399956`
 
 ### Combat — datamined (19 talents, 48 points)
 
@@ -79,10 +90,10 @@ Provenance: [T3 cwf 2026-10-27 b:beta] applies to every talent line below unless
 - Improved Kick [2] — Gives your Kick ability a 50/100% chance to Silence the target for 2 sec. `id 13754`
 - Flawless Execution [1] — Reduces the Energy cost of your Eviscerate ability by 15. `id 1310711`
 - Weapon Expertise [2] — Reduces the chance for your attacks to be Dodged or Parried by 1/2%. *(requires Precision)* `id 30919`
-- Aggression [3] — Increases the damage of your Sinister Strike and Eviscerate abilities by 5/10/15%. `id 18427`
+- Aggression [3] — Increases the damage of your Sinister Strike and Eviscerate abilities by 10/20/30%. `id 18427`
 
 **R5**
-- Dual Wield Specialization [2] — Increases the damage done by your off-hand weapon by 25/50%. `id 13715`
+- Dual Wield Specialization [2] — Increases the damage done by your off-hand weapon by 50/100%. `id 13715`
 - Blade Flurry [1] — 25 energy, 2 min CD. Increases your melee attack speed by 20% and your melee attacks strike an additional nearby opponent. Lasts 15 sec. `id 13877`
 - Hack and Slash [5] — Gives your melee weapon attacks a benefit depending on the weapon. |CFFFFFFFFAxe/Sword:|R Your successful melee attacks have a 1/2/3/4/5% chance to trigger an extra attack on the target. |CFFFFFFFFDagger/Fist:|R Increases your critical strike chance by 1/2/3/4/5%. |CFFFFFFFFMace:|R Your attacks ignore 3/6/9/12/15% of your target's armor. `id 13960`
 
@@ -118,10 +129,10 @@ Provenance: [T3 cwf 2026-10-27 b:beta] applies to every talent line below unless
 **R5**
 - Heightened Senses [2] — Increases your Stealth detection as if you were 1/3 levels higher and reduces your chance to be hit by spells and ranged attacks by 2/4%. `id 30894`
 - Preparation [1] — 10 min CD. When activated, this ability immediately finishes the cooldown on your other Rogue abilities. `id 14185`
-- Hemorrhage [1] — 35 energy, 5 yd. An instant strike that deals 100% weapon damage (145% if a Dagger is equipped) and causes the target to take 15% increased Rupture and Garrote damage from the Rogue. Lasts 15 sec. Awards 1 Combo Points. *(requires Serrated Blades)* `id 16511`
+- Hemorrhage [1] — 35 energy, 5 yd. An instant strike that deals 145% weapon damage (210% if a Dagger is equipped) and causes the target to take 40% increased Rupture and Garrote damage from the Rogue. Lasts 15 sec. Awards 1 Combo Points. *(requires Serrated Blades)* `id 16511`
 
 **R6**
-- Boot Knife [5] — Grants your Shank ability a 20/40/60/80/100% chance to add 2 Combo Points to the target. `id 1329286`
+- Boot Knife [5] — Grants your Shank ability a 20/40/60/80/100% chance to add 2 Combo Points to the target and cause your next Finishing Move to cost 10 less Energy. `id 1329286`
 
 **R7**
 - Death Mark [1] — 25 energy, 20 yd, 10 sec CD. Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance: 1 point : ${1*$<ratio>}% stored, ${((63+(1*102)+1*$<maxAP>*$apm)*($mcrit/100+1))*$<coup>} damage cap 2 points: ${2*$<ratio>}% stored, ${((63+(2*102)+2*$<maxAP>*$apm)*($mcrit/100+1))*$<coup>} damage cap 3 points: ${3*$<ratio>}% stored, ${((63+(3*102)+3*$<maxAP>*$apm)*($mcrit/100+1))*$<coup>} damage cap 4 points: ${4*$<ratio>}% stored, ${((63+(4*102)+4*$<maxAP>*$apm)*($mcrit/100+1))*$<coup>} damage cap 5 points: ${5*$<ratio>}% stored, ${((63+(5*102)+5*$<maxAP>*$apm)*($mcrit/100+1))*$<coup>} damage cap *(requires Preparation)* `id 1316709`

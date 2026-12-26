@@ -1,5 +1,5 @@
 # WoW Forever — Legacy, Servers, Camping, Dates
-Data as of: 2026-11-07 b:1.60.1.70862 for the Legacy and Camping sections (datamined; the Legacy tree is identical to b:1.60.1.70634, every rank value unchanged since b:1.60.1.69913). Key dates, Realmless servers and World content refreshed 2026-11-04 from Blizzard posts and news. All other sections: 2026-09-15 b:blizzcon-demo (12 Sept 2026 captures).
+Data as of: 2026-12-26 b:1.60.1.71619 for the Legacy and Camping sections (datamined; `wago_query.py legacy` prints the same tree for b:1.60.1.71619 as for b:1.60.1.70862). Post-launch changes section: Blizzard staff posts of 8 Nov to 21 Dec 2026, read 26 Dec. Key dates, Realmless servers and World content refreshed 2026-11-04 from Blizzard posts and news, with the raid, PTR and Hardcore lines updated 26 Dec. All other sections: 2026-09-15 b:blizzcon-demo (12 Sept 2026 captures).
 Provenance tags: `[T<tier> <source-id> <date> b:<build>]`, see docs/sop-provenance.md and sources.md. Build labels in data/builds.json.
 
 ## Key dates (Blizzard official)
@@ -23,7 +23,9 @@ Provenance tags: `[T<tier> <source-id> <date> b:<build>]`, see docs/sop-provenan
 - Launch: Wed 4 Nov 2026, 3:00 p.m. PST [T1 bnet-shop 2026-09-15]. The October Blizzard posts and news pages say "November 4" with no clock time [T1 blizz-forum 2026-10-23; T1 blizz-news 2026-10-22]; the shop page needs a login and could not be re-fetched on 27 Oct, so the time of day is not re-verified.
 - Invite-A-Friend launch window: 4–11 Nov 2026 (no sub needed)
 - New raids unlock: 9 Dec 2026 [T1 blizz-news 2026-10-20] (article 24303009): The Barrow Deeps (level 60, 10 players), Hyjal Summit (level 60, 20 players), Onyxia's Lair (level 60, 40 players; Drakefire Amulet attunement: Horde start with Warlord Goretooth in the Badlands, Alliance with Helendis Riverhorn in the Burning Steppes).
-- Hardcore ruleset: after launch (date TBD). Roleplay-PvP ruleset added for launch on 4 Nov [T1 blizz-forum 2026-10-22] (Aggrend); four rulesets at launch: Normal, PvP, Roleplaying, Roleplay-PvP.
+- The raids opened on 9 Dec 2026 as planned: Blizzard's 10 Dec post speaks of opening Barrow Deeps, Hyjal Summit and Onyxia's Lair "yesterday" [T1 blizz-forum 2026-12-10]. The news article "World of Warcraft: Forever Raids Now Live!" (24320506) carries a forum timestamp of 3 Dec [T1 blizz-forum 2026-12-03]; the two dates differ and both are recorded.
+- **Patch 1.60.2 Public Test Realm** opened 15 Dec 2026 PST (forum post dated 16 Dec UTC): install it from the Battle.net launcher by changing the game version to "PTR (WoW: Forever)". Blizzard gave no content list and no live date [T1 blizz-forum 2026-12-16]. A 1.60.2.71567 build of 19 Dec is on wago under the old beta slug `wow_classic_beta` and passes the Forever probe [T2 wago 2026-12-26] (probe only; no table of that build was read, see `ptr_builds` in `data/builds.json`).
+- Hardcore ruleset: enabled on the 1.60.2 PTR on 16 Dec 2026 "for initial testing", in an early playtesting state; still no live date [T1 blizz-forum 2026-12-16]. Earlier wording: after launch (date TBD). Roleplay-PvP ruleset added for launch on 4 Nov [T1 blizz-forum 2026-10-22] (Aggrend); four rulesets at launch: Normal, PvP, Roleplaying, Roleplay-PvP.
 - Roadmap: more raids, dungeons, PvP, world content, a revamped iconic raid, 2027 updates
 
 ## Editions
@@ -95,7 +97,7 @@ Superseded on 17 Sept 2026: the demo capture had rank-1 values only, with higher
 - Up to 3 nearby players each add one object. Professions learn first campsite objects at skill 20; dungeon-boss Blueprints unlock advanced objects.
 - Cooking can upgrade camps to 5 or 10 objects. 600+ new recipes; crafted food with XP or stat benefits.
 - Campsites offer vendors, repairs, crafting stations, and one-hour buffs (secondary reporting).
-- **Adventurer's Tent reworked in client build 1.60.1.70862** [T2 wago 2026-11-07 b:1.60.1.70862]: 10 sec cast, 1 hour cooldown, 8 yd; builds a tent that raises Rested experience for you and party members sitting nearby to 20% of a level (no effect if already above that); requires a Campfire nearby (was: a cosmetic summon that changed the look of Camp Tents [T2 wago 2026-11-04 b:1.60.1.70790]). No staff post describes the change.
+- **Adventurer's Tent reworked in client build 1.60.1.70862** [T2 wago 2026-11-07 b:1.60.1.70862]: 10 sec cast, 1 hour cooldown, 8 yd; builds a tent that raises Rested experience for you and party members sitting nearby to 20% of a level (no effect if already above that); requires a Campfire nearby. No staff post describes the change.
 - The Quick and the Dead Legacy talent sometimes did not work; fixed [T1 blizz-forum 2026-11-06] (Kaivax, "WoW: Forever Hotfixes - November 6, 2026", https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-6-2026/2403040/4).
 
 ## Combat and itemization rules (Deep Dive)
@@ -126,3 +128,59 @@ Superseded on 17 Sept 2026: the demo capture had rank-1 values only, with higher
 - Dungeon ranges, second official wording: the 20 Oct dungeon article repeats the table above [T1 blizz-news 2026-10-20] (article 24301455), but the 1 Oct beta notes list Excavation Site: Wetlands as (26–31) [T1 blizz-forum 2026-10-01]. Two official sources disagree on Excavation Site (24–29 vs 26–31); both recorded. Razorfen Downs is listed as 25+ and Uldaman as 30+ [T1 blizz-forum 2026-10-01].
 - PvP numbers in the beta: Honor cap raised from 15,000 to 25,000 and most PvP gear and token costs up about 50% [T1 blizz-forum 2026-10-01]; critical strikes in PvP no longer have reduced efficacy [T1 blizz-forum 2026-10-08]; Marks of Honor stack to 30 (was 20) [T1 blizz-forum 2026-10-16]. Horde characters are attacked on sight in Dalaran city; the Horde sewer-key questline no longer gives open-world access [T1 blizz-forum 2026-10-16].
 - Battlegrounds: WSG, AB, AV, plus Darkspear Islands (15v15, control points, AB-style flags).
+
+## Post-launch changes, 8 Nov to 21 Dec 2026
+*Provenance: [T1 blizz-forum 2026-12-21] Blizzard staff posts (Kaivax) in `data/forum/staff-posts.json`, read in full on 26 Dec 2026: the running hotfix thread (topic 2403040, posts 5 to 29) and the separate announcement threads. Each line carries the forum post date (UTC) of the post it comes from. Class changes are in the `talents-<class>.md` files, cross-class combat rules in `mechanics.md`.*
+
+### Leveling and dungeons
+- Dungeon kill experience up 50% on 8 Nov [T1 blizz-forum 2026-11-08]; in Blizzard's words that took it from 40% to 60% of Classic Era values [T1 blizz-forum 2026-11-10].
+- Since 13 Nov, dungeon kills give no experience to anyone in the party when the enemy is trivial to a party member; since 14 Nov that applies only when the high-level player is more than 12 levels above the enemies [T1 blizz-forum 2026-11-14] [T1 blizz-forum 2026-11-15].
+- Each dungeon can be reset and entered at most 5 times per hour (was 10) [T1 blizz-forum 2026-11-21].
+- Bind-on-Pickup boss loot goes only to players who were present for the kill, including the Dire Maul Tribute chest [T1 blizz-forum 2026-12-08].
+- Upper Blackrock Spire's enemy health and damage had been far too low and were corrected on 17 Nov; Blizzard says it again needs a full, careful group [T1 blizz-forum 2026-11-18]. Rend Blackhand, Pyroguard Emberseer and Lord Valthalak are classified Elite [T1 blizz-forum 2026-12-11].
+- Shaper's Terrace bosses Snowtalon, Cinder, Bolt and Vitrix drop Tarnished Undermine Reals since 15 Dec [T1 blizz-forum 2026-12-15].
+- Player density per zone was lowered on 9 Nov, more so on the PvP ruleset [T1 blizz-forum 2026-11-10].
+
+### Gold and economy
+- Quests completed at level 60 do not convert experience into gold. Blizzard removed that on purpose so nobody holds finished quests until 60 [T1 blizz-forum 2026-11-10]. To make up for it, most quests of level 48 and higher reward extra gold since 10 Nov, except repeatable quests, trivial ones and those that already give valuable items [T1 blizz-forum 2026-11-11].
+- Blackmaw Hold: a large group of non-elite enemies dropped the full loot of an elite. Hotfixed; a couple hundred players worldwide who farmed it on purpose had that gold removed, and significant abusers were suspended. Players who simply ran the dungeon did nothing wrong [T1 blizz-forum 2026-11-17].
+- All racial vendor mounts are Bind-on-Pickup [T1 blizz-forum 2026-11-11]. Lockbox behaviour was changed on 22 Nov as a temporary measure; a proper fix that restores peeking and partial looting was being worked on [T1 blizz-forum 2026-11-23].
+- Craftsman's Writs are one-time quests since 8 Dec (were daily) and give more reputation and gold: Journeyman 175 reputation and up to 1 gold, Expert 225 and up to 2 gold 50 silver (level 20), Artisan 300 and up to 6 gold (level 35). Two new one-time quests from Dokimi and Marcy Baker: "You're Hired!" (3 stocked Waylaid Crates; 3000 reputation, 25 Merchant's Favor) and "Special Deliveries" (3 writs; 4000 reputation, 30 Merchant's Favor). Many reputation recipes cost far less to craft [T1 blizz-forum 2026-12-09].
+
+### Raids
+- Blizzard's verdict on 15 Dec PST: Hyjal Summit and Barrow Deeps launched too hard and too expensive in consumables; it tunes high on purpose because raids are not publicly tested [T1 blizz-forum 2026-12-16]. Three rounds of reductions followed the opening, on 10, 15 and 16 Dec.
+- **Barrow Deeps, round 1 (10 Dec):** all enemies' melee damage down 25%. Chillhowl health down 20%, Blizzard down 10%. Khalith the Dreadspinner and Broodweaver Arrax health down 10%, Ruinous Blight's initial hit down 10%. Amethrax Geode Pulse down 10%. Elder Tangleclaw health down 20%, all four totems' health down 20%, Crushing Waters health down 20%. Well of Sorrow health down 20%, Corrupted Tears health down 20%, Power Overwhelming damage down 20% per stack [T1 blizz-forum 2026-12-11].
+- **Barrow Deeps, round 2 (15 Dec):** non-boss enemies' health down 15%. Chillhowl Stalagmite Upheaval down 10%. Khalith Ruinous Blight down 10% on impact and 15% over time. Elder Tangleclaw Flame Nova down 9%, and a bug that could reset the fight is fixed. Power Overwhelming periodic damage down 10% [T1 blizz-forum 2026-12-15].
+- **Barrow Deeps, round 3 (16 Dec):** non-boss enemies' health down a further 15% and melee damage 10%. Chillhowl health down 14%, melee 10%, Stalagmite Upheaval 10%, Blizzard 20%. Khalith and Arrax health down 10%, Arrax melee down 30%, Ruinous Blight down 15% on impact and 25% over time. Amethrax health and melee down 20%, Geode Pulse down 25%. Elder Tangleclaw health down 10%, melee and Chain Lightning down 20%, totems' health down 20%, Crushing Waters health down 20% and damage 25%, Raging Rumblers' melee down 20%. Well of Sorrow enrage timer 60 sec longer, Corrupted Tears health down 10%, Merciless Flood and Power Overwhelming down 25%. Ravus and Darlissa health and melee down 40%. Del'lynar Songwood health and melee down 20%, Runic Tempest and Arcane Orb down 33%. Sonya Darkhallow health down 20% and melee 15%; her Avatar of Vengeance health down 20% and melee 25% [T1 blizz-forum 2026-12-17].
+- **Barrow Deeps, other:** players who die inside can talk to a ghostly Fallen Warden at the Winterspring entrance to move their spirit to the Mount Hyjal entrance. Credit for Conqueror of the Deeps (spelled "Conquerer" in the note) comes from killing Del'lynar Songwood and Sonya Darkhallow; a bug withheld it, and affected players get the Legacy Point on their next full clear [T1 blizz-forum 2026-12-18]. The Cache of the Wardens is lootable by everyone in the encounter [T1 blizz-forum 2026-12-19]. Power Overwhelming can no longer be carried out of the raid [T1 blizz-forum 2026-12-15].
+- **Hyjal Summit:** the same three rounds [T1 blizz-forum 2026-12-11] [T1 blizz-forum 2026-12-15] [T1 blizz-forum 2026-12-17]. Round 3 was the largest: for example Vaelorian, Basaltus and Astraea of the Time-Lost Battalion each lost 40% health, and the Wild King lost 40% health (the notes first said 60%, corrected the next day) and 30% melee damage [T1 blizz-forum 2026-12-17] [T1 blizz-forum 2026-12-18]. Bosses named in the notes: Bandalar, the Time-Lost Battalion, Old Gloomlurker, Kathris the Haunted, Elder Minderel, the Council of Thorns, Ancient of Decay, Sylvestris Dusksong, Gharalis, Anara Chillwind, Nythus and the Wild King. The quest "The Wild King Must Die" had no reward at first; collect it from Rix Xizzix in Booty Bay if you finished it early [T1 blizz-forum 2026-12-15].
+- **Onyxia's Lair:** Onyxia's health down 33%; Onyxian Lair Guards and Whelps health down 30% [T1 blizz-forum 2026-12-17].
+- **Umbrinoth** is a recently found optional boss that Blizzard will not make easier; the post does not say which raid it is in [T1 blizz-forum 2026-12-16].
+- A Group Finder display bug showed last week's lockouts for some players [T1 blizz-forum 2026-12-16].
+
+### Raid loot and PvP gear
+- Most gear from Barrow Deeps, Hyjal Summit and Onyxia's Lair was improved on 14 Dec: more useful stats on drops from the first half of each raid, and modest item-level increases as well in the second half [T1 blizz-forum 2026-12-12] [T1 blizz-forum 2026-12-14] [T1 blizz-forum 2026-12-15]. Any raid item stat recorded before 14 Dec is out of date.
+- PvP gear: epic PvP armor to item level 68, epic chests and legs to 70, Rank 14 weapons to 68 with more Stamina. Announced 14 Dec PST as coming "probably tomorrow" [T1 blizz-forum 2026-12-15]; no later staff post in the store confirms it went live.
+
+### Consumables and professions
+- Since 11 Dec every stat Elixir that lasted 30 minutes lasts 1 hour; Winterfall Firewater and Distilled Firewater last 30 minutes (was 20) [T1 blizz-forum 2026-12-12].
+- Flasks need 20 of the main herb (was 30) and 6 of the second material (was 10): Titans (Gromsblood, Stonescale Oil), Distilled Wisdom (Dreamfoil, Icecap), Supreme Power (Dreamfoil, Mountain Silversage), Chromatic Resistance (Icecap, Mountain Silversage). Most raid elixirs and potions need one herb fewer, for example Major Mana Potion 2 Dreamfoil and 1 Icecap, Mighty Rage Potion 2 Gromsblood, Greater Arcane Elixir 2 Dreamfoil [T1 blizz-forum 2026-12-12].
+- Damaged Undermine Supply Crates give more raid herbs and can contain Dark Rune and Death Lotus [T1 blizz-forum 2026-12-12].
+- Since 17 Dec herb nodes give twice as many herbs on average (not scarce or quest herbs), high-level herbs have a 1 to 3% chance of a bonus Black Lotus, and enemies drop mana potions twice as often [T1 blizz-forum 2026-12-18].
+- Swiftstrike Shot and Swiftfeather Arrow (Engineering) are not Bind-on-Pickup [T1 blizz-forum 2026-11-11]. Tailoring bags changed size and cost on 11 Nov, e.g. Red Mageweave Bag 14 slots [T1 blizz-forum 2026-11-12].
+
+### PvP
+- On PvP rulesets, creating characters on the larger faction in a region is restricted to pull the split toward 50/50; on 9 Nov PST that meant Horde in North America and Alliance on EU Roleplay-PvP [T1 blizz-forum 2026-11-10]. This does not touch the Normal ruleset.
+- Alterac Valley, 25 Nov: rewards now favour taking objectives over rushing the enemy General; Blizzard's stated intent is about the same Honor and more reputation per match. The long-match reputation bonus starts at 20 minutes (was 60), and enemy creatures have more damage and health [T1 blizz-forum 2026-11-25]. The Alterac Valley quests need level 58 [T1 blizz-forum 2026-11-18].
+- Warsong Gulch flag capture gives 180 Honor (was 80) [T1 blizz-forum 2026-12-11].
+
+### Legacy
+- Fixes only; the trees did not change. Reagent Economy no longer stops working at random [T1 blizz-forum 2026-11-18]. Reinforce reduces durability loss by 8 / 16 / 24 / 32 / 40%; The Quick and the Dead makes Shadowform, Moonkin Form, Travel Form and Trueshot Aura free and cuts Divine Spirit's cost; PvP Legacy achievements give credit after Exalted [T1 blizz-forum 2026-11-25] [T1 blizz-forum 2026-11-14].
+
+### Camping
+- The Fishing Rack sometimes failed to give lures to eligible players, fixed; Blizzard says other Fishing Rack issues remain [T1 blizz-forum 2026-11-11]. The Cozy Sleeping Bag can be placed like a trap, shows a Resting aura, and cannot be used mounted [T1 blizz-forum 2026-11-18]. The Seed Hybridizer is back with adjusted values and a chance to fail, and does not take Scarce Herb Seeds [T1 blizz-forum 2026-11-20]. The Pouch of Violet Dust gives its extra hour of Camp Benefits [T1 blizz-forum 2026-11-10].
+- Camping buffs pause under a similar buff and resume afterwards since 18 Dec [T1 blizz-forum 2026-12-19]; Leader of the Pack and Moonkin Aura no longer stack with the Camp Chair buff [T1 blizz-forum 2026-12-18].
+
+### What Blizzard says is next
+- "The magnitude and frequency of changes over the past month will not be the norm going forward"; plans for content and systems will be discussed in the new year [T1 blizz-forum 2026-12-19].
+- More class changes are expected in January [T1 blizz-forum 2026-12-21]. The January episode of the WoW: Forever Podcast is to cover raid tuning and consumables [T1 blizz-forum 2026-12-16].

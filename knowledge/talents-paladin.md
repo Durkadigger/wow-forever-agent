@@ -1,11 +1,11 @@
 # WoW Forever — Paladin Talents
-Data as of: 2026-11-07 b:1.60.1.70862 (Overrides block: datamined, tier 2). Generated lines below the block: 2026-10-27 b:beta, tier 3, superseded wherever the block covers the same talent.
+Data as of: 2026-12-26 b:1.60.1.71619 (Overrides block: datamined, tier 2). Generated lines below the block: 2026-10-27 b:beta, tier 3, superseded wherever the block covers the same talent.
 Source: classicwowforever.com talent calculator chunk. Rank-1 captured tooltips; higher ranks are the site's estimates. Values change with each build.
 Provenance: [T3 cwf 2026-10-27 b:beta] applies to every talent line below unless an Overrides entry says otherwise. The tag date is the date this script fetched the site; the site's own capture may be earlier. Provenance tags: `[T<tier> <source-id> <date> b:<build>]`, see docs/sop-provenance.md and sources.md. Build labels in data/builds.json.
 
 <!-- overrides -->
 ## Overrides (tier 1–2 values that outrank the generated lines)
-*Full datamined tree, TraitTree 1100. [T2 wago 2026-11-07 b:1.60.1.70862] applies to every line in this block. Values written a/b/c are ranks 1/2/3, each read from the client's per-rank curves (TraitDefinitionEffectPoints), not extrapolated.*
+*Full datamined tree, TraitTree 1100. [T2 wago 2026-12-26 b:1.60.1.71619] applies to every line in this block. Values written a/b/c are ranks 1/2/3, each read from the client's per-rank curves (TraitDefinitionEffectPoints), not extrapolated.*
 
 ### 24 Sept 2026 blue-post class changes (not talent-rank values)
 *[T1 blizz-forum 2026-09-24] (Kaivax, WoW Forever Beta Development Notes – Updated September 24, https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-updated-september-24/2360696)*
@@ -36,12 +36,28 @@ Provenance: [T3 cwf 2026-10-27 b:beta] applies to every talent line below unless
 
 ### 2 Nov 2026 development notes, checked against b:1.60.1.70790 (launch client; supersedes the 1-27 Oct block above wherever they overlap)
 *[T2 wago 2026-11-04 b:1.60.1.70790; T1 blizz-forum 2026-11-03] unless a line carries its own tag. Source: Kaivax, WoW Forever Beta Development Notes, updated 2 Nov (topic 2360696, post 9, https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-november-2/2360696/9). Per-rank talent numbers are in the datamined tree below.*
-- **Retribution, Champion of the Light:** now 5 ranks, spell damage 12 / 24 / 36 / 48 / 60% of Intellect, and it reduces Hammer of Wrath cast time by 0.2 / 0.4 / 0.6 / 0.8 / 1.0 sec [T2 wago 2026-11-04 b:1.60.1.70790; T1 blizz-forum 2026-11-03] (was: 3 ranks, 20 / 40 / 60% [T2 wago 2026-10-27 b:1.60.1.70634]). The 20 / 40 / 60% vs 10 / 20 / 30% conflict in the 1-27 Oct block is over: the maximum is 60% in both b:1.60.1.70634 and b:1.60.1.70790, now reached over 5 ranks.
+- **Retribution, Champion of the Light:** now 5 ranks, spell damage 12 / 24 / 36 / 48 / 60% of Intellect, and it reduces Hammer of Wrath cast time by 0.2 / 0.4 / 0.6 / 0.8 / 1.0 sec [T2 wago 2026-11-04 b:1.60.1.70790; T1 blizz-forum 2026-11-03]. The 20 / 40 / 60% vs 10 / 20 / 30% conflict in the 1-27 Oct block is over: the maximum is 60% in both b:1.60.1.70634 and b:1.60.1.70790, now reached over 5 ranks.
 - **Retribution, other talents:** Conviction is 3 ranks, +2 / 4 / 6% crit with all spells and attacks (was 5 ranks, 1-5% melee only). Vindication no longer gives Attack Power (only the target Attack Power reduction remains). Two-Handed Weapon Specialization is +2 / 4 / 6% Physical and Holy damage and reduces threat 7 / 14 / 20% while a two-handed weapon is equipped. Vengeance stacks to 5 (was 3) and requires Seal of Command. Instrument of Law and Twist of Light removed. **Unsealed Wrath** is the new 31-point talent (stores a copy of your Seal for 15 sec, up to 3 stacks; requires Repentance). Turn Evil added in row 5. Unyielding Faith moved here from Holy. Holy Conduit moved to Holy [T2 wago 2026-11-04 b:1.60.1.70790; T1 blizz-forum 2026-11-03].
 - **All specs:** Righteous Fury trainable at level 10 (was 16); it gives +33% to all threat and an extra +90% threat from Holy damage. Salvation, Mass Salvation, Revoke and Blessing of Light are removed (the spells are gone from the client). Judgement of Fury lasts 3 sec (was 4) [T2 wago 2026-11-04 b:1.60.1.70790; T1 blizz-forum 2026-11-03].
 - **Holy:** new Oath of Light (8% base mana, 40 yd, 5 min; Holy Light +400, Flash of Light +115, Holy Shock +230 at level 60) and Boundless Light (+15 / 30% Holy Shock crit on allies without your Oath). Holy Power is now +10 / 20 / 30 / 40 / 50% crit healing bonus on Holy spells. Voice of Truth removed. Light's Vigil is friendly-only. Divine Precision 2 ranks, 4 / 8% hit [T1 blizz-forum 2026-11-03].
 - **Protection:** Improved Seal of Fury and One-Handed Weapon Specialization removed; Templar's Bulwark is dispellable; Swift Judgement now unleashes the active Seal without sharing Judgement's cooldown; new Stoicism and Shieldsworn [T1 blizz-forum 2026-11-03].
 - **Not changed:** Seal of Command's proc rate is not in the diff or the notes (INDEX open question 8 stays open) [T2 wago 2026-11-04 b:1.60.1.70790; T1 blizz-forum 2026-11-03].
+
+### 9 Nov to 22 Dec 2026 hotfixes, checked against b:1.60.1.71619 (live; supersede the blocks above wherever they overlap)
+*Source: Blizzard's running hotfix thread (Kaivax, topic 2403040, opened 6 Nov [T1 blizz-forum 2026-11-06], https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-18-2026/2403040), posts 5 to 29, plus the tuning posts named on each line; all read in full from `data/forum/staff-posts.json` on 26 Dec 2026. Every line carries its own tag. Tag dates are forum post dates (UTC); the day the hotfix went live is in the text. A line that also carries [T2 wago 2026-12-26 b:1.60.1.71619] was found in the client snapshot of 26 Dec, and the tree below already shows it. Lines with only a staff tag are behaviour fixes or values the snapshot's spell tables were not checked for.*
+- **Fixes, 9 and 10 Nov:** Consecration no longer stops dealing its increased damage after targets inside it despawn; the Cooldown Manager shows Seals correctly [T1 blizz-forum 2026-11-10]. Redoubt can be tracked in the Cooldown Manager [T1 blizz-forum 2026-11-11].
+- **Judgement is a Ranged attack, 11 Nov:** it no longer counts as a melee attack for item and effect procs and uses the Paladin's ranged hit chance [T1 blizz-forum 2026-11-12]. **Judgement of Command is the exception, 13 Nov:** it triggers on-hit effects and counts as a melee attack; every other Judgement stays Ranged (they were Spells in Classic) [T1 blizz-forum 2026-11-14].
+- **Retribution and Windfury Totem, 11 Nov:** Windfury Totem had been triggering from Holy Strike; with that fixed, Unsealed Fury no longer generates echoes from Windfury Totem attacks [T1 blizz-forum 2026-11-12]. Shieldworn-empowered Holy Strikes can no longer try to trigger Windfury Totem [T1 blizz-forum 2026-11-17].
+- **Tank set, 17 Nov:** Soulforge Armor (the upgraded dungeon set for tanks) now has Spell Power instead of Strength. Blizzard: Paladin tanks are meant to favour Spell Power as their main damage stat [T1 blizz-forum 2026-11-18].
+- **Retribution, 19 Nov:** Two-Handed Weapon Specialization now raises all Holy damage while a two-handed weapon is equipped [T1 blizz-forum 2026-11-20].
+- **Fixes, 25 Nov:** Judgements on enemies refresh from attacks even below 20 sec remaining; Exorcism can critically strike; Libram of Law affects Judgement of Command. Holy: Oath of Light lasts 60 minutes [T1 blizz-forum 2026-11-25; T2 wago 2026-12-26 b:1.60.1.71619].
+- **Riding, 25 Nov to 18 Dec:** the class mount quests grant riding skill. "Justice and Retribution" (Forsaken Paladins) grants Journeyman Riding; if you finished it earlier, Danitha Morr in Bandarion Keep teaches it free [T1 blizz-forum 2026-11-25]. Paladins who never got Apprentice Riding with the level 40 mount get it by using the class mount [T1 blizz-forum 2026-12-09], or free from Danitha Morr [T1 blizz-forum 2026-12-19].
+- **Retribution fixes, 3 Dec:** Eye for an Eye hits the attacker, not your current target, and no longer triggers when a heal-over-time effect crits you; Sanctified Judgements no longer restores too much mana with Benediction [T1 blizz-forum 2026-12-04].
+- **Tank and Holy tuning, announced 4 Dec, live 7 Dec** (Kaivax, "Class Tuning Incoming – December 4, 7" [T1 blizz-forum 2026-12-04]): Righteous Fury raises all threat by 80% (was 33%). Seal of Fury, Judgement of Fury and Holy Shield damage down about 18%. Improved Righteous Fury reduces damage taken by 4 / 8 / 12% (was 3 / 6 / 9%) [T1 blizz-forum 2026-12-08; T2 wago 2026-12-26 b:1.60.1.71619]. Seal of Fury turns 100% of its damage into an absorb (was 50%). Holy Shock base healing up 20%; Oath of Light's benefits up about 50% [T1 blizz-forum 2026-12-08]. Client: Holy Shield rank 1 deals 62 per block (was 75) [T2 wago 2026-12-26 b:1.60.1.71619].
+- **Revelation enchant, 8 Dec:** no longer used up by the first cast of Holy Shock or Light's Vigil; it now makes both the Holy Shock on a Light's Vigil target and the Light's Vigil crit [T1 blizz-forum 2026-12-09].
+- **Quest items, 8 and 9 Dec:** Danitha Morr replaces a lost Symbol of Life ("A Lesson in Divinity"); Ott in Tarren Mill sells a replacement Moonsilver Blade ("Old Fire-Eye"); Bartender Lillian in Theramore sells "The Bloody Missive" [T1 blizz-forum 2026-12-09].
+- **Holy healing, announced 12 Dec, live 15 Dec** (Kaivax, "WoW Forever Class Tuning Incoming - December 15", https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984/1 [T1 blizz-forum 2026-12-12]): Holy Shock base healing up 100%. Oath of Light's bonus to Holy Shock up 74%, to 600 at max level (was 345); its bonus to Flash of Light up 100%, to 350 (was 175); Oath of Light has no mana cost. Infusion of Light has no charges and cuts Holy Light's cast time by 1 sec for the full 15 sec. Illumination refunds 70% of base mana cost (was 50%). Light's Vigil costs 20% less mana at every rank [T1 blizz-forum 2026-12-15; T2 wago 2026-12-26 b:1.60.1.71619]. Client: Holy Shock rank 1 heals 264–284 (was 110–118); Oath of Light adds up to 600 to Holy Light, 350 to Flash of Light and 600 to Holy Shock, lasts 1 hour and has no cost row; Light's Vigil rank 1 585 mana (was 730) [T2 wago 2026-12-26 b:1.60.1.71619].
+- **Camping, 18 Dec:** a Blessing of Wisdom of any rank sets an active Mana Well camping buff to 0 until the blessing ends; the camping buff is no longer removed [T1 blizz-forum 2026-12-19].
 
 ### Holy — datamined (17 talents, 46 points)
 
@@ -57,24 +73,24 @@ Provenance: [T3 cwf 2026-10-27 b:beta] applies to every talent line below unless
 
 **R3**
 - Divine Favor [1] — 4% of base mana, 2 min CD. When activated, gives your next Flash of Light, Holy Light, or Holy Shock spell a 100% critical effect chance. `id 20216`
-- Illumination [5] — After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 20/40/60/80/100% chance to gain Mana equal to 50% of the base cost of the spell. *(requires Reverence)* `id 20210`
+- Illumination [5] — After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 20/40/60/80/100% chance to gain Mana equal to 70% of the base cost of the spell. *(requires Reverence)* `id 20210`
 - Holy Conduit [2] — Reduces the mana cost of your Consecration, Holy Wrath, Exorcism, and Hammer of Wrath spells by 20/40%. `id 1237268`
 
 **R4**
 - Divine Precision [2] — Improves your chance to hit with Holy spells by 4/8%, and reduces the duration of Silence effects on you by 10/20%. `id 1310904`
-- Infusion of Light [2] — Your Holy Shock and Flash of Light critical hits reduce the cast time of your next Holy Light cast within 15 sec by 0.5/1.0 sec. `id 426065`
-- Oath of Light [1] — 8% of base mana, 40 yd. Swear an Oath to protect target ally for 5 min, increasing the healing of your Holy Light on them by up to 400, your Flash of Light by up to 115, and your Holy Shock by up to 230. Only one Oath of Light may be sworn by the Paladin at any one time. `id 1328548`
+- Infusion of Light [2] — Your Holy Shock and Flash of Light critical hits reduce the cast time of your Holy Light by 0.5/1.0 sec for 15 sec. `id 426065`
+- Oath of Light [1] — 40 yd. Swear an Oath to protect target ally for 1 hr, increasing the healing of your Holy Light on them by up to 600, your Flash of Light by up to 350, and your Holy Shock by up to 600. Only one Oath of Light may be sworn by the Paladin at any one time. `id 1328548`
 
 **R5**
 - Consecrated Ground [2] — Gives your Holy spells 5/10% increased damage against the first 4 enemies that enter your Consecration. `id 1310905`
-- Holy Shock [1] — 160 mana, 20 yd, 10 sec CD. Blasts the target with Holy energy, causing 129–139 Holy damage to an enemy, or 110–118 healing to an ally. `id 1311606`
+- Holy Shock [1] — 160 mana, 20 yd, 10 sec CD. Blasts the target with Holy energy, causing 129–139 Holy damage to an enemy, or 264–284 healing to an ally. `id 1311606`
 - Boundless Light [2] — Increases the critical strike chance of your Holy Shock spell by 15/30% when cast on allies not affected by your Oath of Light. *(requires Holy Shock)* `id 1328550`
 
 **R6**
 - Holy Power [5] — Increases the critical strike healing bonus of your Holy spells by 10/20/30/40/50%. `id 5923`
 
 **R7**
-- Light's Vigil [1] — 730 mana, 40 yd, 1.5 sec cast, 6 sec CD. Applies Light's Vigil to a friendly target for 30 sec. The caster's next Holy Shock on the target incurs no cooldown and heals the target and their party for 325–344. Only one Vigil per Paladin may be active in each party. *(requires Holy Shock)* `id 1310911`
+- Light's Vigil [1] — 585 mana, 40 yd, 1.5 sec cast, 6 sec CD. Applies Light's Vigil to a friendly target for 30 sec. The caster's next Holy Shock on the target incurs no cooldown and heals the target and their party for 325–344. Only one Vigil per Paladin may be active in each party. *(requires Holy Shock)* `id 1310911`
 
 ### Protection — datamined (17 talents, 49 points)
 
@@ -95,12 +111,12 @@ Provenance: [T3 cwf 2026-10-27 b:beta] applies to every talent line below unless
 
 **R4**
 - Swift Judgement [1] — 10 yd, 1 min CD. Unleash the energy of a Seal spell upon an enemy. Does not consume the Seal. Refer to individual Seals for Judgement effect. Does not share a cooldown with your Judgement ability. *(requires Templar's Bulwark)* `id 1310994`
-- Improved Righteous Fury [3] — While Righteous Fury is active, all damage taken is reduced by 3/6/9%. `id 20468`
+- Improved Righteous Fury [3] — While Righteous Fury is active, all damage taken is reduced by 4/8/12%. `id 20468`
 - Anticipation [5] — Increases your Defense Skill by 4/8/12/16/20. `id 20096`
 
 **R5**
 - Stoicism [2] — Reduces the duration of Stun and Charm effects on you by 10/20%. `id 1328546`
-- Holy Shield [1] — 100 mana, 10 sec CD. Increases chance to block by 30% for 10 sec, and deals 75 Holy damage for each attack blocked while active. Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. 4 charges. `id 20925`
+- Holy Shield [1] — 100 mana, 10 sec CD. Increases chance to block by 30% for 10 sec, and deals 62 Holy damage for each attack blocked while active. Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. 4 charges. `id 20925`
 - Reckoning [5] — Gives you a 8/16/24/32/40% chance after Blocking and a 20/40/60/80/100% chance after receiving a non-periodic critical strike to gain an extra attack. Stores up to 4 extra attacks. Cannot occur from Blocks more than once every ${$proccooldown}.1 sec. `id 20177`
 
 **R6**

@@ -125,3 +125,11 @@ Starts with Mokvar, Orgrimmar (35.0, 38.3). Parts go in order. The Enhancement v
 ## Quest rewards
 - **Mark of Fordring:** Tirion Fordring, Eastern Plaguelands (5.2, 35.6): Demon Dogs, Blood Tinged Skies, Carrion Grubbage, Redemption, Of Forgotten Memories, Of Lost Honor, Of Love and Family (Stratholme, group). Then Myranda the Hag, Western Plaguelands (50.8, 77.8): Scarlet Subterfuge. Then In Dreams from Taelan Fordring, Hearthglen (42.0, 14.8). Only one reward can be chosen; Fordring's Seal is the healing ring.
 - **Blackhand's Breadth:** Warlord Goretooth, Kargath (5.8, 47.5): Blood and Thunder, then Warlord's Command. In Lower Blackrock Spire kill Omokk, Voone and Wyrmthalak and find the Important Blackrock Documents. Then Eitrigg's Wisdom, then For The Horde! from Thrall (31.7, 37.8). Kill Warchief Rend Blackhand.
+
+## Staff-post notes that touch this file (added 26 Dec 2026)
+- Taran Icebreaker was behaving as a one-handed mace and now behaves as the two-handed mace it is (13 Nov hotfix) [T1 blizz-forum 2026-11-14].
+- Most raid drops were improved on 14 Dec [T1 blizz-forum 2026-12-15]. The raid item stats in this file were fetched on 25 and 26 Dec, after that change; anything copied from an older source is not.
+- Rage of the Storm, the Shaman quest reward, now has 16 Strength (was 16 Intellect) and 3.6 speed (was 3.2) [T1 blizz-forum 2026-11-11]. Its damage is not in the knowledge base.
+- Consumables: 30-minute stat Elixirs now last 1 hour and Flask of Supreme Power needs 20 Dreamfoil and 6 Mountain Silversage [T1 blizz-forum 2026-12-12]; herb nodes give twice as many herbs [T1 blizz-forum 2026-12-18]. World buffs still drop when you enter a raid [T1 blizz-forum 2026-11-24]. Details: `systems-legacy-servers-dates.md` and `mechanics.md`.
+- Barrow Deeps was made much easier between 10 and 16 Dec; Elder Tangleclaw, who drops Blackmaw Chopper, lost 20% and then 10% of his health [T1 blizz-forum 2026-12-11] [T1 blizz-forum 2026-12-17].
+- Every Enhancement talent number used in this file matches the client build of 22 Dec [T2 wago 2026-12-26 b:1.60.1.71619] (`talents-shaman.md`).

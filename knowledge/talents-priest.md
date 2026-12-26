@@ -1,11 +1,11 @@
 # WoW Forever — Priest Talents
-Data as of: 2026-11-07 b:1.60.1.70862 (Overrides block: datamined, tier 2). Generated lines below the block: 2026-10-27 b:beta, tier 3, superseded wherever the block covers the same talent.
+Data as of: 2026-12-26 b:1.60.1.71619 (Overrides block: datamined, tier 2). Generated lines below the block: 2026-10-27 b:beta, tier 3, superseded wherever the block covers the same talent.
 Source: classicwowforever.com talent calculator chunk. Rank-1 captured tooltips; higher ranks are the site's estimates. Values change with each build.
 Provenance: [T3 cwf 2026-10-27 b:beta] applies to every talent line below unless an Overrides entry says otherwise. The tag date is the date this script fetched the site; the site's own capture may be earlier. Provenance tags: `[T<tier> <source-id> <date> b:<build>]`, see docs/sop-provenance.md and sources.md. Build labels in data/builds.json.
 
 <!-- overrides -->
 ## Overrides (tier 1–2 values that outrank the generated lines)
-*Full datamined tree, TraitTree 1114. [T2 wago 2026-11-07 b:1.60.1.70862] applies to every line in this block. Values written a/b/c are ranks 1/2/3, each read from the client's per-rank curves (TraitDefinitionEffectPoints), not extrapolated.*
+*Full datamined tree, TraitTree 1114. [T2 wago 2026-12-26 b:1.60.1.71619] applies to every line in this block. Values written a/b/c are ranks 1/2/3, each read from the client's per-rank curves (TraitDefinitionEffectPoints), not extrapolated.*
 
 ### 24 Sept 2026 blue-post class changes (not talent-rank values)
 *[T1 blizz-forum 2026-09-24] (Kaivax, WoW Forever Beta Development Notes – Updated September 24, https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-updated-september-24/2360696)*
@@ -21,6 +21,20 @@ Provenance: [T3 cwf 2026-10-27 b:beta] applies to every talent line below unless
 ### Coverage note (7 Nov 2026)
 *[T1 blizz-forum 2026-11-03]*
 - The 2 Nov development notes carry a Priest section that this file has not summarised line by line [T1 blizz-forum 2026-11-03] (Kaivax, WoW Forever Beta Development Notes, updated 2 Nov (topic 2360696, post 9, https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-november-2/2360696/9)); the datamined tree below (b:1.60.1.70790, unchanged in b:1.60.1.70862) already reflects its talent changes, but non-talent lines (tooltips, cooldowns, spell changes) are only in the post. Read it before answering a Priest question about launch changes.
+
+### 9 Nov to 22 Dec 2026 hotfixes, checked against b:1.60.1.71619 (live; supersede the blocks above wherever they overlap)
+*Source: Blizzard's running hotfix thread (Kaivax, topic 2403040, opened 6 Nov [T1 blizz-forum 2026-11-06], https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-18-2026/2403040), posts 5 to 29, plus the tuning posts named on each line; all read in full from `data/forum/staff-posts.json` on 26 Dec 2026. Every line carries its own tag. Tag dates are forum post dates (UTC); the day the hotfix went live is in the text. A line that also carries [T2 wago 2026-12-26 b:1.60.1.71619] was found in the client snapshot of 26 Dec, and the tree below already shows it. Lines with only a staff tag are behaviour fixes or values the snapshot's spell tables were not checked for.*
+- **Fixes, 9 to 11 Nov:** Shadowform no longer breaks when casting Fear Ward; Power Infusion persists when used on allies [T1 blizz-forum 2026-11-10]. The Revelation enchant is no longer triggered by Vampiric Embrace healing; Holy Nova is unlearned when its talent point is removed [T1 blizz-forum 2026-11-11]. Confounding Flash (Gnome) can be used in Shadowform; Twilight Focus works in Shadowform [T1 blizz-forum 2026-11-12].
+- **Legacy:** The Quick and the Dead now reduces the mana cost of Divine Spirit [T1 blizz-forum 2026-11-14] and makes Shadowform free [T1 blizz-forum 2026-11-25].
+- **Shadow, 16 Nov:** Dark Inspiration no longer stacks when several Shadow Priests are in one party. Vampiric Embrace heals for 10% of the Priest's Shadow damage (was 20%), and the casting Priest gets 100% more healing from it, so solo play is unchanged; this part went live with the 17 Nov maintenance [T1 blizz-forum 2026-11-17; T2 wago 2026-12-26 b:1.60.1.71619].
+- **Item, 17 Nov:** Shadow Priests can hold a Night Watchman's Torch [T1 blizz-forum 2026-11-18].
+- **Fixes, 23 Nov:** Mind Vision no longer procs effects; Dark Inspiration gives the correct Spirit increase when Mind Flay triggers it; Chastise is usable in Shadowform [T1 blizz-forum 2026-11-24].
+- **Fixes, 1 Dec:** a Soulstone now works after Spirit of Redemption ends; Shadow Focus raises the chance that Mana Burn lands; the Magician's Cord (Undermine Reals) can be bought by Priests [T1 blizz-forum 2026-12-01].
+- **Shadow tuning, announced 4 Dec, live 7 Dec** (Kaivax, "Class Tuning Incoming – December 4, 7" [T1 blizz-forum 2026-12-04]): Shadow Weaving raises the Priest's Shadow damage on the target by 3% per stack (was 2%) [T1 blizz-forum 2026-12-08; T2 wago 2026-12-26 b:1.60.1.71619].
+- **Improved Mind Flay, 7 Dec, two values:** Blizzard's note says each later tick does 18 / 25% more (was 10 / 20%) [T1 blizz-forum 2026-12-08]. The 22 Dec client tooltip says 18 / 35% [T2 wago 2026-12-26 b:1.60.1.71619]. The client build is newer, so 18 / 35% is the working value (SOP rule 2); the note may contain a typo.
+- **Early-development talents removed, 7 Dec:** some Priest talents left over from early development were reachable by mistake; points were refunded [T1 blizz-forum 2026-12-08]. The post does not name them. In the client, Holy Specialization is gone from row 8 of the Shadow tab; Shadow is now 17 talents and 49 points [T2 wago 2026-12-26 b:1.60.1.71619].
+- **Low-rank Power Word: Shield, 11 Dec:** ranks 1 to 6 absorb 30% more, rank 7 20%, rank 8 15%, rank 9 7%; rank 10 unchanged [T1 blizz-forum 2026-12-12].
+- **Discipline healing, announced 12 Dec, live 15 Dec** (Kaivax, "WoW Forever Class Tuning Incoming - December 15" [T1 blizz-forum 2026-12-12]): Soul Warding cuts Power Word: Shield's mana cost by 60% (was 15%). Penance base healing up 100%. Power Infusion always applies to the Priest as well as the target. Power Word: Shield now benefits from Power Infusion [T1 blizz-forum 2026-12-15; T2 wago 2026-12-26 b:1.60.1.71619]. Client: Penance rank 1 heals 260 per tick (was 134) [T2 wago 2026-12-26 b:1.60.1.71619].
 
 ### Discipline — datamined (18 talents, 51 points)
 
@@ -44,17 +58,17 @@ Provenance: [T3 cwf 2026-10-27 b:beta] applies to every talent line below unless
 **R4**
 - Improved Inner Fire [3] — Increases the Armor bonus of your Inner Fire spell by 15/30/45% and increases its total charges by 4/8/12. `id 14747`
 - Improved Mana Burn [2] — Reduces the casting time of your Mana Burn spell by 0.5/1.0 sec. `id 14750`
-- Soul Warding [1] — Reduces the cooldown on your Power Word: Shield spell by 4 sec and reduces its mana cost by 15%. *(requires Improved Power Word: Shield)* `id 402000`
+- Soul Warding [1] — Reduces the cooldown on your Power Word: Shield spell by 4 sec and reduces its mana cost by 60%. *(requires Improved Power Word: Shield)* `id 402000`
 
 **R5**
-- Penance [1] — 150 mana, 36 yd, 12 sec CD. Launches a volley of holy light at the target, causing 45 Holy damage to an enemy, or 134 healing to an ally, instantly and every 1 sec for 2 sec. `id 402174`
+- Penance [1] — 150 mana, 36 yd, 12 sec CD. Launches a volley of holy light at the target, causing 45 Holy damage to an enemy, or 260 healing to an ally, instantly and every 1 sec for 2 sec. `id 402174`
 - Renewed Hope [5] — Your heals from Flash Heal, Lesser Heal, Heal, Greater Heal, and Penance gain 2/4/6/8/10% increased critical strike chance when cast on targets with Weakened Soul, and reduce the remaining duration of Weakened Soul on their target by 1/2/3/4/5 sec. *(requires Soul Warding)* `id 425280`
 
 **R6**
 - Divine Aegis [3] — Your non-periodic critical heals create a protective shield on the target, absorbing 5/10/15% of the amount healed. Shields up to ${20*$pl} damage and lasts 12 sec. `id 431622`
 
 **R7**
-- Power Infusion [1] — 20% of base mana, 30 yd, 3 min CD. Infuses the target with power, increasing their spell damage and healing done by 20% for 15 sec. *(requires Penance)* `id 10060`
+- Power Infusion [1] — 20% of base mana, 30 yd, 3 min CD. Infuses the Priest and their target with power, increasing their spell damage and healing done by 20% for 15 sec. *(requires Penance)* `id 10060`
 
 ### Holy — datamined (17 talents, 48 points)
 
@@ -89,7 +103,7 @@ Provenance: [T3 cwf 2026-10-27 b:beta] applies to every talent line below unless
 **R7**
 - Prayer of Mending [1] — 210 mana, 40 yd, 10 sec CD. Places a spell on the target that heals them for ${(172+($bh*$bc))*$<mult>} the next time they take damage or receive non-periodic healing. When the heal occurs, Prayer of Mending jumps to a party or raid member within 20 yards. Jumps up to 5 times and lasts 30 sec after each jump. This spell can only be placed on one target at a time per caster. *(requires Spirit of Redemption)* `id 401859`
 
-### Shadow — datamined (18 talents, 54 points)
+### Shadow — datamined (17 talents, 49 points)
 
 **R1**
 - Shadow Focus [5] — Improves your chance to hit with Shadow spells by 1/2/3/4/5%. `id 15260`
@@ -104,12 +118,12 @@ Provenance: [T3 cwf 2026-10-27 b:beta] applies to every talent line below unless
 **R3**
 - Improved Psychic Scream [2] — Reduces the cooldown of your Psychic Scream spell by 2/4 sec. *(requires Blackout)* `id 15392`
 - Mind Flay [1] — 45 mana, 20 yd, spell power coeff 0.167; numbers are level 60 with 0 spell power. Assault the target's mind with Shadow energy, causing 63 Shadow damage over 3 sec and slowing their movement speed by 50%. `id 15407`
-- Improved Mind Flay [2] — Each instance of damage of Mind Flay deals 10/20% more damage than its previous instance of damage. *(requires Mind Flay)* `id 1225139`
+- Improved Mind Flay [2] — Each instance of damage of Mind Flay deals 18/35% more damage than its previous instance of damage. *(requires Mind Flay)* `id 1225139`
 
 **R4**
 - Dark Inspiration [5] — Your Mind Blast and fully channeled Mind Flay causes Dark Inspiration, increasing yours and your party's Spirit by 3/6/9/12/15% for 10 sec. `id 1326159`
-- Vampiric Embrace [1] — 40 mana, 30 yd, 30 sec CD. Afflicts your target with Shadow energy that causes all party members to be healed for 20% of any Shadow spell damage you deal for 30 sec. `id 15286`
-- Shadow Weaving [3] — Your Shadow damage spells have a 33/67/100% chance to increase the Shadow damage the target takes from you by 2% for 15 sec, stacking up to 5 times. `id 15257`
+- Vampiric Embrace [1] — 40 mana, 30 yd, 30 sec CD. Afflicts your target with Shadow energy that causes all party members to be healed for 10% of any Shadow spell damage you deal for 30 sec. You receive 100% increased healing on yourself from this effect. `id 15286`
+- Shadow Weaving [3] — Your Shadow damage spells have a 33/67/100% chance to increase the Shadow damage the target takes from you by 3% for 15 sec, stacking up to 5 times. `id 15257`
 
 **R5**
 - Silence [1] — 225 mana, 20 yd, 45 sec CD. Silences the target, preventing them from casting spells for 5 sec and interrupting their spellcasts for 3 sec. `id 15487`
@@ -121,9 +135,6 @@ Provenance: [T3 cwf 2026-10-27 b:beta] applies to every talent line below unless
 
 **R7**
 - Shadowform [1] — 40% of base mana, 1.5 sec CD. Assume Shadowform, increasing your Shadow damage by 10%, reducing the Mana cost of all Shadow spells by 50%, increasing the critical strike damage bonus of your Shadow spells by 100%, and reducing Physical damage taken by you by 15%. However, you may not cast healing spells while in this form. *(requires Vampiric Embrace)* `id 15473`
-
-**R8**
-- Holy Specialization [5] — Increases the critical effect chance of your Holy spells by 1/2/3/4/5%. `id 14889`
 
 <!-- /overrides -->
 

@@ -108,12 +108,34 @@
       "product": null,
       "version": "1.60.1.71619",
       "date": "2026-12-22",
-      "note": "Newest live build on 2026-12-26, seen on metaforge.app's build list. Entered by hand, NOT snapshotted: no wago tables were read. product is null so scripts/wago_diff.py --snapshot can still add its own entry. Builds 70840, 70888, 70938, 70959, 71037, 71091, 71139, 71309, 71346, 71427 and 71542 were skipped.",
+      "note": "Live build of 22 Dec 2026. First entered by hand on 26 Dec from metaforge.app's build list; snapshotted from wago the same day (see the wago-1.60.1.71619 entry), so tags written as b:1.60.1.71619 now rest on client tables. Builds 70840, 70888, 70938, 70959, 71037, 71091, 71139, 71309, 71346, 71427 and 71542 were skipped.",
       "sources": [
         "fan-itemdb",
         "blizz-hotfix"
       ]
+    },
+    {
+      "label": "wago-1.60.1.71619",
+      "product": "wowf",
+      "version": "1.60.1.71619",
+      "date": "2026-12-22",
+      "note": "Snapshot via scripts/wago_diff.py",
+      "sources": [
+        "wago"
+      ]
     }
   ],
-  "wago_product_note": "Confirmed 2026-09-16 by probe of build 1.60.1.69893: Skyborne races (High Order, Windshaper), Shatter Curse, Well Rested, Bountiful Harvest all present. Blizzard REUSED the old Mists Classic beta slug (114 builds of 5.5.0.x from 2025) rather than creating a new product; Forever builds are the 1.60.x line. Battle.net install arg: --game=wow_classic_beta. UPDATE 2026-10-27: wago now lists a new product slug `wowf` (4 builds: 1.60.1.70245 on 13 Oct, 70532 on 21 Oct, 70630 and 70634 on 27 Oct; the product exists since 13 Oct). Probe of 70634: Skyborne race, Shatter Curse, Well Rested, Plainsrunning, Bountiful Harvest all present -> verdict 'looks like Forever'. The beta closed 23 Oct 10:00 PDT, so `wowf` is the live/launch product; `wow_classic_beta` last build 1.60.1.70532. `wow_cn_beta` (1.60.1.70450 on 19 Oct) is the China beta line, not snapshotted. Snapshots 70009 and 70532 were copied under data/wago/wowf/ so one product folder holds the diff baseline."
+  "wago_product_note": "Confirmed 2026-09-16 by probe of build 1.60.1.69893: Skyborne races (High Order, Windshaper), Shatter Curse, Well Rested, Bountiful Harvest all present. Blizzard REUSED the old Mists Classic beta slug (114 builds of 5.5.0.x from 2025) rather than creating a new product; Forever builds are the 1.60.x line. Battle.net install arg: --game=wow_classic_beta. UPDATE 2026-10-27: wago now lists a new product slug `wowf` (4 builds: 1.60.1.70245 on 13 Oct, 70532 on 21 Oct, 70630 and 70634 on 27 Oct; the product exists since 13 Oct). Probe of 70634: Skyborne race, Shatter Curse, Well Rested, Plainsrunning, Bountiful Harvest all present -> verdict 'looks like Forever'. The beta closed 23 Oct 10:00 PDT, so `wowf` is the live/launch product; `wow_classic_beta` last build 1.60.1.70532. `wow_cn_beta` (1.60.1.70450 on 19 Oct) is the China beta line, not snapshotted. Snapshots 70009 and 70532 were copied under data/wago/wowf/ so one product folder holds the diff baseline.",
+  "ptr_builds": [
+    {
+      "product": "wow_classic_beta",
+      "version": "1.60.2.71567",
+      "date": "2026-12-19",
+      "note": "Patch 1.60.2 Public Test Realm build (PTR opened 15 Dec 2026 PST, Hardcore ruleset enabled for testing 16 Dec; Kaivax, topics 2452142 and 2453136). Probe on 26 Dec 2026: Skyborne race, Shatter Curse, Well Rested, Plainsrunning and Bountiful Harvest all present, verdict 'looks like Forever'. NOT the live game and not the current build: nothing was snapshotted and no knowledge value is read from it. Kept outside \"builds\" so it is never taken for the newest live build. To study it: python scripts/wago_diff.py --snapshot --product wow_classic_beta --version 1.60.2.71567",
+      "sources": [
+        "wago",
+        "blizz-forum"
+      ]
+    }
+  ]
 }

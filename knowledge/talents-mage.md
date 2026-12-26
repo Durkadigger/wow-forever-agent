@@ -1,11 +1,11 @@
 # WoW Forever — Mage Talents
-Data as of: 2026-11-07 b:1.60.1.70862 (Overrides block: datamined, tier 2). Generated lines below the block: 2026-10-27 b:beta, tier 3, superseded wherever the block covers the same talent.
+Data as of: 2026-12-26 b:1.60.1.71619 (Overrides block: datamined, tier 2). Generated lines below the block: 2026-10-27 b:beta, tier 3, superseded wherever the block covers the same talent.
 Source: classicwowforever.com talent calculator chunk. Rank-1 captured tooltips; higher ranks are the site's estimates. Values change with each build.
 Provenance: [T3 cwf 2026-10-27 b:beta] applies to every talent line below unless an Overrides entry says otherwise. The tag date is the date this script fetched the site; the site's own capture may be earlier. Provenance tags: `[T<tier> <source-id> <date> b:<build>]`, see docs/sop-provenance.md and sources.md. Build labels in data/builds.json.
 
 <!-- overrides -->
 ## Overrides (tier 1–2 values that outrank the generated lines)
-*Full datamined tree, TraitTree 1112. [T2 wago 2026-11-07 b:1.60.1.70862] applies to every line in this block. Values written a/b/c are ranks 1/2/3, each read from the client's per-rank curves (TraitDefinitionEffectPoints), not extrapolated.*
+*Full datamined tree, TraitTree 1112. [T2 wago 2026-12-26 b:1.60.1.71619] applies to every line in this block. Values written a/b/c are ranks 1/2/3, each read from the client's per-rank curves (TraitDefinitionEffectPoints), not extrapolated.*
 
 ### 24 Sept 2026 blue-post class changes (not talent-rank values)
 *[T1 blizz-forum 2026-09-24] (Kaivax, WoW Forever Beta Development Notes – Updated September 24, https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-updated-september-24/2360696)*
@@ -26,14 +26,25 @@ Provenance: [T3 cwf 2026-10-27 b:beta] applies to every talent line below unless
 ### 2 Nov 2026 development notes, checked against b:1.60.1.70790 (launch client; supersedes the 1-27 Oct block above wherever they overlap)
 *[T2 wago 2026-11-04 b:1.60.1.70790; T1 blizz-forum 2026-11-03] unless a line carries its own tag. Source: Kaivax, WoW Forever Beta Development Notes, updated 2 Nov (topic 2360696, post 9, https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-november-2/2360696/9). Per-rank talent numbers are in the datamined tree below.*
 - **Frost Blast** is removed from the game; Improved Frostbolt, Arctic Reach (now Frostbolt, Ice Lance and Blizzard range), Winter's Chill and Missile Barrage no longer name it [T2 wago 2026-11-04 b:1.60.1.70790; T1 blizz-forum 2026-11-03].
-- **Arcane:** Arcane Focus removed (folded into Precision). Arcane Resilience moved to row 1 and is now 3 ranks, 25 / 50 / 75% of Intellect as Armor (was 2 ranks, 25 / 50%). Missile Barrage moved to row 2 and is consumed at the start of the Arcane Missiles channel. Clearcasting is not consumed by Arcane Missiles while Missile Barrage is active. **Arcane Blast:** mana cost increase per stack 100% (was 175%), 12% of Intellect as spell damage per stack (was 15%), duration 18 sec [T2 wago 2026-11-04 b:1.60.1.70790; T1 blizz-forum 2026-11-03] (was: 175% / 15% [T2 wago 2026-10-27 b:1.60.1.70634]).
+- **Arcane:** Arcane Focus removed (folded into Precision). Arcane Resilience moved to row 1 and is now 3 ranks, 25 / 50 / 75% of Intellect as Armor (was 2 ranks, 25 / 50%). Missile Barrage moved to row 2 and is consumed at the start of the Arcane Missiles channel. Clearcasting is not consumed by Arcane Missiles while Missile Barrage is active. **Arcane Blast:** mana cost increase per stack 100% (was 175%), 12% of Intellect as spell damage per stack (was 15%), duration 18 sec [T2 wago 2026-11-04 b:1.60.1.70790; T1 blizz-forum 2026-11-03].
 - **Fire:** Incineration is 5 ranks, +2 / 4 / 6 / 8 / 10% crit on Fire Blast, Ice Lance, Arcane Blast and Scorch (was 3 ranks, up to 6%). Improved Fireball is renamed **Accelerant** and also cuts Arcane Wrath cast time by up to 0.5 sec. Critical Mass back to 3 ranks, 2 / 4 / 6% (was 5 ranks, up to 10%). Improved Fire Blast moved to row 3 [T2 wago 2026-11-04 b:1.60.1.70790; T1 blizz-forum 2026-11-03].
-- **Frost:** Piercing Ice removed. **Ice Lance** has an 8 sec cooldown shared with Fire Blast; damage to Frozen targets back to 300% (was 200%) [T2 wago 2026-11-04 b:1.60.1.70790; T1 blizz-forum 2026-11-03] (was: no cooldown, 200% [T2 wago 2026-10-27 b:1.60.1.70634]). **Ice Barrier** gives +15% Frost damage for 1 min on cast and +5% more while the barrier holds (was 3% and 3%). Winter's Chill: Cone of Cold bonus 20% per stack (was 5%). Frost Warding now has a chance to fully negate a spell's damage without depleting the Frost Ward instead of reflecting. Elemental Precision is renamed **Precision**, 3 ranks, +2 / 4 / 6% hit with all spells (was Frost and Fire spells only).
+- **Frost:** Piercing Ice removed. **Ice Lance** has an 8 sec cooldown shared with Fire Blast; damage to Frozen targets back to 300% (was 200%) [T2 wago 2026-11-04 b:1.60.1.70790; T1 blizz-forum 2026-11-03]. **Ice Barrier** gives +15% Frost damage for 1 min on cast and +5% more while the barrier holds (was 3% and 3%). Winter's Chill: Cone of Cold bonus 20% per stack (was 5%). Frost Warding now has a chance to fully negate a spell's damage without depleting the Frost Ward instead of reflecting. Elemental Precision is renamed **Precision**, 3 ranks, +2 / 4 / 6% hit with all spells (was Frost and Fire spells only).
 
 ### 6 Nov 2026 hotfixes
 *[T1 blizz-forum 2026-11-06] (Kaivax, "WoW: Forever Hotfixes - November 6, 2026", https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-november-6-2026/2403040/4) unless a line carries its own tag; client build 1.60.1.70862 (7 Nov) carries the matching tooltip changes [T2 wago 2026-11-07 b:1.60.1.70862]. Builds 70840 and 70862 are the first post-launch client builds; 70840 was not snapshotted. No talent rank changed between 70790 and 70862.*
 - Mages no longer learn the Research spell (it should not exist); only Study, after the relevant quest.
 - Arcane Blast's duration is now correctly 18 sec.
+
+### 9 Nov to 22 Dec 2026 hotfixes, checked against b:1.60.1.71619 (live; supersede the blocks above wherever they overlap)
+*Source: Blizzard's running hotfix thread (Kaivax, topic 2403040, opened 6 Nov [T1 blizz-forum 2026-11-06], https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-18-2026/2403040), posts 5 to 29, plus the tuning posts named on each line; all read in full from `data/forum/staff-posts.json` on 26 Dec 2026. Every line carries its own tag. Tag dates are forum post dates (UTC); the day the hotfix went live is in the text. A line that also carries [T2 wago 2026-12-26 b:1.60.1.71619] was found in the client snapshot of 26 Dec, and the tree below already shows it. Lines with only a staff tag are behaviour fixes or values the snapshot's spell tables were not checked for.*
+- **Clearcasting, 9 Nov:** Flamestrike's ground ticks no longer use up Clearcasting. Arcane Concentration's chance is now split across the cast and every bolt (it was 10% on the cast and again per bolt) [T1 blizz-forum 2026-11-10].
+- **Frost Nova, 13 Nov:** is now broken by damage from procs and from Blizzard [T1 blizz-forum 2026-11-14].
+- **Fixes, 1 Dec:** Frostfire Bolt no longer gets double benefit from Arcane Blast stacks. Blizzard no longer rolls for Clearcasting at lower ranks or twice at max rank. Casting Pyroblast twice in a row no longer lets the second one keep Heating Up stacks. Fingers of Frost rolls once per wave of Blizzard, not once per target hit. In PvP, Frigid Power is now Magic and can be dispelled [T1 blizz-forum 2026-12-01].
+- **Low-rank shields, 11 Dec:** Ice Barrier ranks 1 and 2 up 20%, rank 3 up 10%, rank 4 unchanged. Mana Shield ranks 1 to 4 up 20%, rank 5 up 8%, rank 6 unchanged. Fire Ward and Frost Ward ranks 1 to 3 up 30%, rank 4 up 15%, rank 5 unchanged. Blizzard's aim is better leveling without more power at 60 [T1 blizz-forum 2026-12-12; T2 wago 2026-12-26 b:1.60.1.71619]. Client: Ice Barrier rank 1 absorbs 537 (was 448) [T2 wago 2026-12-26 b:1.60.1.71619].
+- **Winter's Chill, 14 Dec:** Frostbolt's chance to apply it now scales with the rank's cast time against max-rank Frostbolt: a 1 sec Frostbolt has a 40% chance with Improved Frostbolt, a 1.5 sec Frostbolt 50% without it. Time to 5 stacks is meant to be the same at any rank [T1 blizz-forum 2026-12-15; T2 wago 2026-12-26 b:1.60.1.71619].
+- **Arcane, 17 Dec:** Arcane Wrath now benefits from the Gnome racial Eureka! and from Arcane Subtlety; Counterspell benefits from Arcane Subtlety [T1 blizz-forum 2026-12-18].
+- **Fire and Arcane damage, 22 Dec** (Kaivax, "Mage Tuning Incoming - December 22", https://us.forums.blizzard.com/en/wow/t/mage-tuning-incoming-december-22/2457893/1): Pyroblast impact up 11%, Fire Blast up 9%, Fireball impact up 13%, Scorch up 12%, Arcane Missiles up 13%, Arcane Blast up 14%, Arcane Wrath up 19%. Posted as an announcement for weekly maintenance; the hotfix thread has no 22 Dec entry, but the 22 Dec client build has the new numbers, so they are live [T1 blizz-forum 2026-12-21; T2 wago 2026-12-26 b:1.60.1.71619]. Client: Pyroblast rank 1 111–147 (was 100–132), Arcane Blast 38–44 (was 33–39), Arcane Wrath 144–176 (was 121–147), Scorch rank 1 43–52 (was 38–46), Fireball base 235 to 266, Fire Blast 331 to 361, Arcane Missiles 130 to 147 on the ranks sampled [T2 wago 2026-12-26 b:1.60.1.71619].
+- **Announced:** Blizzard expects more class changes in January, based on what it sees after the 22 Dec Mage change [T1 blizz-forum 2026-12-21].
 
 ### Arcane — datamined (18 talents, 45 points)
 
@@ -51,13 +62,13 @@ Provenance: [T3 cwf 2026-10-27 b:beta] applies to every talent line below unless
 **R3**
 - Arcane Geometry [2] — Increases the range of your Arcane spells by 3/6 yards. `id 11247`
 - Arcane Impact [3] — Increases the critical strike chance of your Arcane spells by 2/4/6%. `id 11242`
-- Arcane Blast [1] — 15% of base mana, 30 yd, 1.5 sec cast, spell power coeff 0.429; numbers are level 60 with 0 spell power. Blasts the target with energy, dealing 33–39 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application. `id 400574`
+- Arcane Blast [1] — 15% of base mana, 30 yd, 1.5 sec cast, spell power coeff 0.429; numbers are level 60 with 0 spell power. Blasts the target with energy, dealing 38–44 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application. `id 400574`
 
 **R4**
 - Arcane Shielding [2] — Decreases the Mana lost per point of damage taken when your Mana Shield spell is active by 17/33% and increases the resistances granted by your Mage Armor spell by 25/50%. `id 11252`
 - Improved Counterspell [2] — Your Counterspell also Silences the target for 2/4 sec. `id 11255`
 - Arcane Meditation [3] — Allows 17/33/50% of your Mana regeneration to continue while casting. *(requires Arcane Concentration)* `id 18462`
-- Arcane Wrath [1] — 140 mana, 30 yd, 3.5 sec cast, 6 sec CD. Launches a projectile of pure Arcane energy at the enemy target, causing 121–147 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana. *(requires Arcane Blast)* `id 1326079`
+- Arcane Wrath [1] — 140 mana, 30 yd, 3.5 sec cast, 6 sec CD. Launches a projectile of pure Arcane energy at the enemy target, causing 144–176 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana. *(requires Arcane Blast)* `id 1326079`
 
 **R5**
 - Presence of Mind [1] — 3 min CD. When activated, your next Mage spell with a casting time less than 10 sec becomes an instant cast spell. `id 12043`
@@ -83,7 +94,7 @@ Provenance: [T3 cwf 2026-10-27 b:beta] applies to every talent line below unless
 **R3**
 - Burning Soul [3] — Gives your Fire spells a 23/47/70% chance to not lose casting time when you take damage and reduces the threat caused by your Fire spells by 10/20/30%. `id 11083`
 - Improved Flamestrike [3] — Increases the critical strike chance of your Flamestrike spell by 5/10/15%. `id 11108`
-- Pyroblast [1] — 125 mana, 35 yd, 6 sec cast, spell power coeff 0.15; numbers are level 60 with 0 spell power. Hurls an immense fiery boulder that causes 100–132 Fire damage and an additional 44 Fire damage over 12 sec. `id 11366`
+- Pyroblast [1] — 125 mana, 35 yd, 6 sec cast, spell power coeff 0.15; numbers are level 60 with 0 spell power. Hurls an immense fiery boulder that causes 111–147 Fire damage and an additional 44 Fire damage over 12 sec. `id 11366`
 - Improved Fire Blast [2] — Reduces the cooldown of your Fire Blast spell by 1/2 sec and increases its range by 8/15 yards. `id 11078`
 
 **R4**
@@ -131,10 +142,10 @@ Provenance: [T3 cwf 2026-10-27 b:beta] applies to every talent line below unless
 - Fingers of Frost [2] — Gives your Chill effects a 15% chance to grant you the Fingers of Frost effect, which treats your next 1/2 spells cast as if the target were Frozen. Lasts 15 sec. *(requires Ice Lance)* `id 400647`
 
 **R6**
-- Winter's Chill [5] — Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 20/40/60/80/100% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times. `id 11180`
+- Winter's Chill [5] — Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 20/40/60/80/100% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times. Frostbolt's chance is reduced for ranks with shorter base cast times. `id 11180`
 
 **R7**
-- Ice Barrier [1] — 305 mana, 30 sec CD. Shield yourself, absorbing ${448+($SPFR*0.1)*(0/100+1)} damage and increasing your Frost damage by 15% for 1 min. While shielded, your Frost damage is increased by an additional 5% and you do not lose casting time when you take damage. *(requires Cold Snap)* `id 11426`
+- Ice Barrier [1] — 305 mana, 30 sec CD. Shield yourself, absorbing ${537+($SPFR*0.1)*(0/100+1)} damage and increasing your Frost damage by 15% for 1 min. While shielded, your Frost damage is increased by an additional 5% and you do not lose casting time when you take damage. *(requires Cold Snap)* `id 11426`
 
 <!-- /overrides -->
 

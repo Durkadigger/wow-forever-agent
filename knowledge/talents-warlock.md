@@ -1,11 +1,11 @@
 # WoW Forever — Warlock Talents
-Data as of: 2026-11-07 b:1.60.1.70862 (Overrides block: datamined, tier 2). Generated lines below the block: 2026-10-27 b:beta, tier 3, superseded wherever the block covers the same talent.
+Data as of: 2026-12-26 b:1.60.1.71619 (Overrides block: datamined, tier 2). Generated lines below the block: 2026-10-27 b:beta, tier 3, superseded wherever the block covers the same talent.
 Source: classicwowforever.com talent calculator chunk. Rank-1 captured tooltips; higher ranks are the site's estimates. Values change with each build.
 Provenance: [T3 cwf 2026-10-27 b:beta] applies to every talent line below unless an Overrides entry says otherwise. The tag date is the date this script fetched the site; the site's own capture may be earlier. Provenance tags: `[T<tier> <source-id> <date> b:<build>]`, see docs/sop-provenance.md and sources.md. Build labels in data/builds.json.
 
 <!-- overrides -->
 ## Overrides (tier 1–2 values that outrank the generated lines)
-*Full datamined tree, TraitTree 1116. [T2 wago 2026-11-07 b:1.60.1.70862] applies to every line in this block. Values written a/b/c are ranks 1/2/3, each read from the client's per-rank curves (TraitDefinitionEffectPoints), not extrapolated.*
+*Full datamined tree, TraitTree 1116. [T2 wago 2026-12-26 b:1.60.1.71619] applies to every line in this block. Values written a/b/c are ranks 1/2/3, each read from the client's per-rank curves (TraitDefinitionEffectPoints), not extrapolated.*
 
 ### 24 Sept 2026 blue-post class changes (not talent-rank values)
 *[T1 blizz-forum 2026-09-24] (Kaivax, WoW Forever Beta Development Notes – Updated September 24, https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-updated-september-24/2360696)*
@@ -18,8 +18,8 @@ Provenance: [T3 cwf 2026-10-27 b:beta] applies to every talent line below unless
 
 ### 2 Nov 2026 development notes, checked against b:1.60.1.70790 (launch client; supersedes the 1-27 Oct block above wherever they overlap)
 *[T2 wago 2026-11-04 b:1.60.1.70790; T1 blizz-forum 2026-11-03] unless a line carries its own tag. Source: Kaivax, WoW Forever Beta Development Notes, updated 2 Nov (topic 2360696, post 9, https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-%E2%80%93-updated-november-2/2360696/9). Per-rank talent numbers are in the datamined tree below.*
-- **Affliction:** Wrack spell power coefficient doubled to 0.286 and base damage per second up to 86 at level 60 (was 36) [T2 wago 2026-11-04 b:1.60.1.70790; T1 blizz-forum 2026-11-03] (was: coefficient 0.143, 36 per sec [T2 wago 2026-10-27 b:1.60.1.70634]). Improved Drains now raises Drain Mana's mana drained and no longer raises Wrack damage. Amplify Curse now also affects Curse of Exhaustion and Bane of Agony. Bane of Agony updates its damage dynamically. Drain Soul's chance to grant a Soul Shard on damage (not a kill) is reduced significantly [T1 blizz-forum 2026-11-03].
-- **Destruction:** Shadow and Flame bonuses are 4 / 8 / 12 / 16 / 20% (was 2 / 4 / 6 / 8 / 10%) [T2 wago 2026-11-04 b:1.60.1.70790; T1 blizz-forum 2026-11-03] (was: 2 / 4 / 6 / 8 / 10% [T2 wago 2026-10-27 b:1.60.1.70634]).
+- **Affliction:** Wrack spell power coefficient doubled to 0.286 and base damage per second up to 86 at level 60 (was 36) [T2 wago 2026-11-04 b:1.60.1.70790; T1 blizz-forum 2026-11-03]. Improved Drains now raises Drain Mana's mana drained and no longer raises Wrack damage. Amplify Curse now also affects Curse of Exhaustion and Bane of Agony. Bane of Agony updates its damage dynamically. Drain Soul's chance to grant a Soul Shard on damage (not a kill) is reduced significantly [T1 blizz-forum 2026-11-03].
+- **Destruction:** Shadow and Flame bonuses are 4 / 8 / 12 / 16 / 20% (was 2 / 4 / 6 / 8 / 10%) [T2 wago 2026-11-04 b:1.60.1.70790; T1 blizz-forum 2026-11-03].
 - **Pets and items:** pets gain 2 Health per point of the master's Stamina (was 7.5). Spellstones now increase only Shadow damage [T1 blizz-forum 2026-11-03]. Orc Command (+5% Warlock and Hunter pet damage) is back for Orc Warlocks [T2 wago 2026-11-04 b:1.60.1.70790; T1 blizz-forum 2026-11-03].
 
 ### 6 Nov 2026 hotfixes and the 10 Nov tuning notice
@@ -28,6 +28,19 @@ Provenance: [T3 cwf 2026-10-27 b:beta] applies to every talent line below unless
 - Soul Siphon no longer incorrectly makes Wrack increase its own damage.
 - **Announced for a 10 Nov hotfix** [T1 blizz-forum 2026-11-06] (Kaivax, "Class Tuning Incoming - November 10", https://us.forums.blizzard.com/en/wow/t/class-tuning-incoming-november-10/2404092/1): Voidwalkers tank worse than intended and will get stats raised to match Classic Era; and because always channelling Wrack currently beats also casting Siphon Life, Corruption and Bane of Agony, those DoTs will be adjusted to always be worth casting alongside Wrack without changing Affliction's total damage. Current values stand until the hotfix lands.
 - Orc Command: some Warlock pet abilities benefited too much from it, fixed [T1 blizz-forum 2026-11-06]; client: Command (spell 20575) second effect 5 → 0 [T2 wago 2026-11-07 b:1.60.1.70862].
+
+### 9 Nov to 22 Dec 2026 hotfixes, checked against b:1.60.1.71619 (live; supersede the blocks above wherever they overlap)
+*Source: Blizzard's running hotfix thread (Kaivax, topic 2403040, opened 6 Nov [T1 blizz-forum 2026-11-06], https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-18-2026/2403040), posts 5 to 29, plus the tuning posts named on each line; all read in full from `data/forum/staff-posts.json` on 26 Dec 2026. Every line carries its own tag. Tag dates are forum post dates (UTC); the day the hotfix went live is in the text. A line that also carries [T2 wago 2026-12-26 b:1.60.1.71619] was found in the client snapshot of 26 Dec, and the tree below already shows it. Lines with only a staff tag are behaviour fixes or values the snapshot's spell tables were not checked for.*
+- **Fixes, 9 Nov:** completing "Summon Felsteed" grants the riding skill (summoning the Felsteed once grants it if you finished the quest earlier); Incinerate is no longer available outside Destruction [T1 blizz-forum 2026-11-10].
+- **Pets, 10 Nov** (the tuning announced on 6 Nov, now live): Imp base health up about 15% and the first 4 ranks of Firebolt do more base damage; Voidwalker, Incubus and Succubus base health up about 15% [T1 blizz-forum 2026-11-11].
+- **Affliction, 10 Nov:** Soul Siphon now counts only your Corruption, Siphon Life and Bane of Agony on the target, 4 / 8 / 12% each up to 36% (was any Affliction spell). Wrack is redesigned: damage down 30%, it no longer raises your periodic damage by a percentage, and it is a 6 sec channel dealing Shadow damage every 1 sec during which your Siphon Life, Corruption and Bane of Agony on the target tick 100% faster. The effects do not shorten; time skipped is kept even if the channel is interrupted [T1 blizz-forum 2026-11-11; T2 wago 2026-12-26 b:1.60.1.71619]. Client: Wrack rank 1 deals 60 per sec with a 0.2 coefficient (was 86 and 0.286) [T2 wago 2026-12-26 b:1.60.1.71619].
+- **Fixes, 10 to 23 Nov:** Bane of Havoc now incurs a global cooldown [T1 blizz-forum 2026-11-11]. Siphon Life rank 1 cannot be cast while silenced [T1 blizz-forum 2026-11-14]. Demonic Aegis can no longer be snapshotted into Demon Armor or Demon Skin and then untalented [T1 blizz-forum 2026-11-21]. Intensity works on Incinerate [T1 blizz-forum 2026-11-24].
+- **Pet crit, 25 Nov and 1 Dec:** pets had 0% critical strike chance on melee basic attacks, fixed; Succubus and Incubus had 5% too much, fixed [T1 blizz-forum 2026-11-25]. Succubus and Incubus now get the correct spell critical strike chance [T1 blizz-forum 2026-12-01].
+- **Riding, 25 Nov to 18 Dec:** "Dreadsteed of Xoroth" grants Journeyman Riding; if you finished it earlier, Zevrost at the Cleft of Shadow in Orgrimmar teaches it free [T1 blizz-forum 2026-11-25]. Warlocks who never got Apprentice Riding with the level 40 mount get it by using the class mount [T1 blizz-forum 2026-12-09], or free from Zevrost [T1 blizz-forum 2026-12-19].
+- **Fixes, 1 and 3 Dec:** Wrack is no longer pushed onto action bars; the Demonic Sacrifice buff survives logging in with a Demonic Pact pet; Bane of Havoc keeps working when its target changes or despawns; the Magician's Cord (Undermine Reals) can be bought by Warlocks [T1 blizz-forum 2026-12-01]. Demonic Aegis no longer makes Demon Skin and Demon Armor fall off when entering or leaving instances [T1 blizz-forum 2026-12-04].
+- **After the Stamina change, 8 Dec:** all pet base health and health scaling up 25%; pet auto-attack damage down 20%, which removes an unintended increase; Health Funnel heals 25% more; every rank of Healthstone heals 25% more. The Draconic Infused Emblem no longer triggers from Soul Link transfers of 0 damage [T1 blizz-forum 2026-12-09].
+- **Low-rank Drain Life, 11 Dec:** ranks 1 to 4 up 20%, rank 5 up 9%, rank 6 unchanged [T1 blizz-forum 2026-12-12].
+- **Rain of Fire, 17 Dec:** its channel no longer benefits from Haste [T1 blizz-forum 2026-12-18].
 
 ### Affliction — datamined (17 talents, 46 points)
 
@@ -58,13 +71,13 @@ Provenance: [T3 cwf 2026-10-27 b:beta] applies to every talent line below unless
 
 **R7**
 - Siphon Life [1] — 150 mana, 30 yd. Transfers 11 health from the target to the caster every 3 sec. Lasts 30 sec. `id 18265`
-- Soul Siphon [3] — Increases the damage done or health drained by your Drain Life, Drain Soul, and Wrack spells by 4/8/12% per each of your other Affliction effects active on the target, up to a maximum increase of 12/24/36%. `id 17804`
+- Soul Siphon [3] — Increases the damage done or health drained by your Drain Life, Drain Soul, and Wrack spells by 4/8/12% per each of your Corruption, Siphon Life, and Bane of Agony effects active on the target, up to a maximum increase of 12/24/36%. `id 17804`
 
 **R8**
 - Shadow Mastery [5] — Increases the damage dealt or life drained by your Shadow spells by 2/4/6/8/10%. `id 18271`
 
 **R9**
-- Wrack [1] — 200 mana, 30 yd, spell power coeff 0.286; numbers are level 60 with 0 spell power. Tears the target apart from within, inflicting 86 Shadow damage every 1 sec and increasing the damage they take from your other Shadow damage over time effects by 10% for 6 sec. *(requires Siphon Life)* `id 1316697`
+- Wrack [1] — 200 mana, 30 yd, spell power coeff 0.2; numbers are level 60 with 0 spell power. Tears the target apart from within for 6 sec, inflicting 60 Shadow damage every 1 sec. While channeling, your Siphon Life, Corruption, and Bane of Agony effects on the target deal their periodic damage 100% faster. *(requires Siphon Life)* `id 1316697`
 
 ### Demonology — datamined (19 talents, 50 points)
 

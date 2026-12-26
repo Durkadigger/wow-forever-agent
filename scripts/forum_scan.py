@@ -187,6 +187,11 @@ def normalise(p, forever_cats, body):
 
 
 def main():
+    # Windows consoles default to cp1252; a post title with an unusual character crashed the
+    # listing on 26 Dec 2026 (after the store was saved). Print UTF-8 and replace what won't fit.
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8", errors="replace")
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--all", action="store_true")
     ap.add_argument("--pages", type=int, default=2, help="pages of the staff feed to walk (20 posts each)")

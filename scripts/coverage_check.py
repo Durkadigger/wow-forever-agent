@@ -15,8 +15,10 @@ Posts listed in data/forum/coverage-ignore.json (url -> reason) are skipped.
 A post "names" a class when the class name stands alone on a line (Blizzard's notes
 use the class as a heading) or appears as "<Class>s are", "<Class> <ability>" in a
 tuning sentence. A post is "cited" in a file when the file contains
-`blizz-forum <post date>` anywhere. Citation by date is coarse on purpose: it says
-"this refresh read that day's posts", nothing finer. Stdlib only.
+`blizz-forum <date>` or `blizz-hotfix <date>` anywhere, where <date> is the post date
+or, for a hotfix post that opens with its own date ("December 7, 2026", posted 8 Dec
+UTC), that heading date. Citation by date is coarse on purpose: it says "this refresh
+read that day's posts", nothing finer. Stdlib only.
 """
 import argparse, json, pathlib, re, sys
 
@@ -30,6 +32,20 @@ RACES = ["Orc", "Troll", "Tauren", "Undead", "Skyborne", "Human", "Dwarf", "Gnom
 HEADING = {c: re.compile(rf"^\s*{c}s?\s*$", re.M) for c in CLASSES}
 SENTENCE = {c: re.compile(rf"\b{c}s?\b\s+(?:are|is|will|can|now|no longer|players|pets?|reports?|talent|spec)", re.I) for c in CLASSES}
 RACE_RX = re.compile(r"\b(" + "|".join(re.escape(r) for r in RACES) + r")s?\b", re.I)
+MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September",
+          "October", "November", "December"]
+HEADING_DATE = re.compile(r"^\s*(" + "|".join(MONTHS) + r") (\d{1,2}), (\d{4})\s*$")
+
+
+def cite_dates(post):
+    """Dates a knowledge file may cite this post by: the post date, plus the date the post
+    opens with when it is a dated hotfix list."""
+    dates = {post["date"]}
+    lines = post["body"].strip().splitlines()
+    m = HEADING_DATE.match(lines[0]) if lines else None
+    if m:
+        dates.add(f"{m.group(3)}-{MONTHS.index(m.group(1)) + 1:02d}-{int(m.group(2)):02d}")
+    return dates
 
 
 def load_posts():
@@ -67,6 +83,9 @@ def main():
     ap.add_argument("--all", action="store_true")
     ap.add_argument("--since", default="2026-09-17")
     args = ap.parse_args()
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8", errors="replace")
 
     files = {f.name: f.read_text(encoding="utf-8") for f in KNOW.glob("*.md")}
     ignore_path = ROOT / "data" / "forum" / "coverage-ignore.json"
@@ -81,7 +100,8 @@ def main():
             if key in seen:
                 continue
             seen.add(key)
-            cited = f"blizz-forum {p['date']}" in files.get(fname, "")
+            text = files.get(fname, "")
+            cited = any(f"{src} {d}" in text for d in cite_dates(p) for src in ("blizz-forum", "blizz-hotfix"))
             if args.all or not cited:
                 gaps.append((p["date"], label, "cited" if cited else "NOT CITED", p["title"][:70], p["url"]))
     if not gaps:

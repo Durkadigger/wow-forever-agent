@@ -1,11 +1,11 @@
 # WoW Forever — Warrior Talents
-Data as of: 2026-11-07 b:1.60.1.70862 (Overrides block: datamined, tier 2). Generated lines below the block: 2026-10-27 b:beta, tier 3, superseded wherever the block covers the same talent.
+Data as of: 2026-12-26 b:1.60.1.71619 (Overrides block: datamined, tier 2). Generated lines below the block: 2026-10-27 b:beta, tier 3, superseded wherever the block covers the same talent.
 Source: classicwowforever.com talent calculator chunk. Rank-1 captured tooltips; higher ranks are the site's estimates. Values change with each build.
 Provenance: [T3 cwf 2026-10-27 b:beta] applies to every talent line below unless an Overrides entry says otherwise. The tag date is the date this script fetched the site; the site's own capture may be earlier. Provenance tags: `[T<tier> <source-id> <date> b:<build>]`, see docs/sop-provenance.md and sources.md. Build labels in data/builds.json.
 
 <!-- overrides -->
 ## Overrides (tier 1–2 values that outrank the generated lines)
-*Full datamined tree, TraitTree 1117. [T2 wago 2026-11-07 b:1.60.1.70862] applies to every line in this block. Values written a/b/c are ranks 1/2/3, each read from the client's per-rank curves (TraitDefinitionEffectPoints), not extrapolated.*
+*Full datamined tree, TraitTree 1117. [T2 wago 2026-12-26 b:1.60.1.71619] applies to every line in this block. Values written a/b/c are ranks 1/2/3, each read from the client's per-rank curves (TraitDefinitionEffectPoints), not extrapolated.*
 
 ### 24 Sept 2026 blue-post class changes (not talent-rank values)
 *[T1 blizz-forum 2026-09-24] (Kaivax, WoW Forever Beta Development Notes – Updated September 24, https://us.forums.blizzard.com/en/wow/t/wow-forever-beta-development-notes-updated-september-24/2360696)*
@@ -32,6 +32,16 @@ Provenance: [T3 cwf 2026-10-27 b:beta] applies to every talent line below unless
 - Reckless Swings tooltip now mentions that it activates Gore Drinker (tooltip only).
 - Rage: see `knowledge/mechanics.md` for the 2 Oct crit-Rage change and the player-reported normalization.
 
+### 9 Nov to 22 Dec 2026 hotfixes, checked against b:1.60.1.71619 (live; supersede the blocks above wherever they overlap)
+*Source: Blizzard's running hotfix thread (Kaivax, topic 2403040, opened 6 Nov [T1 blizz-forum 2026-11-06], https://us.forums.blizzard.com/en/wow/t/wow-forever-hotfixes-december-18-2026/2403040), posts 5 to 29, plus the tuning posts named on each line; all read in full from `data/forum/staff-posts.json` on 26 Dec 2026. Every line carries its own tag. Tag dates are forum post dates (UTC); the day the hotfix went live is in the text. A line that also carries [T2 wago 2026-12-26 b:1.60.1.71619] was found in the client snapshot of 26 Dec, and the tree below already shows it. Lines with only a staff tag are behaviour fixes or values the snapshot's spell tables were not checked for.*
+- **Fixes, 9 to 13 Nov:** Thunderclap shows only its cooldown in the Cooldown Manager [T1 blizz-forum 2026-11-10]. Sweeping Strikes no longer loses charges when no second target is hit [T1 blizz-forum 2026-11-11]. Berserker Rage removes Sap [T1 blizz-forum 2026-11-14].
+- **Windfury Totem, 13 and 16 Nov:** every melee ability can trigger it except off-hand strikes such as Whirlwind's off-hand hit [T1 blizz-forum 2026-11-14]. Its extra attacks now generate Rage, Execute no longer gets an extra attempt to trigger it, and Shield Slam and Shield Bash cannot trigger it [T1 blizz-forum 2026-11-17].
+- **Fury fixes, 16 Nov:** Unbridled Wrath and Reckless Swings are now triggered by Cleave and Heroic Strike, and those two no longer use up Flurry stacks. The Revered Champion now offers Legacy of Valor to qualified Warriors [T1 blizz-forum 2026-11-17].
+- **Fixes, 23 and 25 Nov:** Mortal Strike cannot be used without its talent point [T1 blizz-forum 2026-11-24]. Weaponmaster reapplies after dying in battlegrounds [T1 blizz-forum 2026-11-25].
+- **Tuning, announced 12 Dec, live 15 Dec** (Kaivax, "WoW Forever Class Tuning Incoming - December 15", post 2, https://us.forums.blizzard.com/en/wow/t/wow-forever-class-tuning-incoming-december-15/2447984/2 [T1 blizz-forum 2026-12-12]): Arms: Spearing Strike generates 15 Rage (it used to cost 15), has a 15 sec cooldown (was 20) and also deals its bonus damage to targets with a Physical damage absorb such as Ice Barrier, Mana Shield, Power Word: Shield or Templar's Bulwark. Mortal Strike deals 150% weapon damage (was 100%). Fury: Enrage gives a 30% chance of 2 / 4 / 6 / 8 / 10% more Physical damage after any damaging hit, and a 100% chance of 5 / 10 / 15 / 20 / 25% after being critically struck; lasts 12 sec. The crit version is only overwritten by the weaker one with under 3 sec left. Protection: Iron Will is 3 points for 5 / 10 / 15% shorter Fear and Stun (was 5 points for 3 / 6 / 9 / 12 / 15%) [T1 blizz-forum 2026-12-15; T2 wago 2026-12-26 b:1.60.1.71619]. The Protection tab is now 48 points [T2 wago 2026-12-26 b:1.60.1.71619].
+- **Fixes, 16 and 18 Dec:** Enrage now gives the correct increase after a critical strike [T1 blizz-forum 2026-12-17]. Iron Will was not reducing Fears and Stuns, fixed [T1 blizz-forum 2026-12-19].
+- **Client only, no staff post names it:** Bastion now raises all Physical damage by 2 / 4 / 6 / 8 / 10% with a shield equipped (the tooltip used to say all damage) [T2 wago 2026-12-26 b:1.60.1.71619].
+
 ### Arms — datamined (17 talents, 42 points)
 
 **R1**
@@ -49,7 +59,7 @@ Provenance: [T3 cwf 2026-10-27 b:beta] applies to every talent line below unless
 - Deep Wounds [3] — Your critical strikes cause your opponent to Bleed, dealing 20/40/60% of your melee weapon's average damage over 12 sec. *(requires Improved Rend)* `id 12834`
 
 **R4**
-- Spearing Strike [1] — 15 rage, 5 yd, 20 sec CD. A brutal attack that deals 75% weapon damage. Deals an additional 75% weapon damage against Giants, Dragonkin, and mounted targets. Mounted targets are dismounted. `id 1310222`
+- Spearing Strike [1] — 5 yd, 15 sec CD. A brutal attack that generates 15 Rage and deals 75% weapon damage. Deals an additional 75% weapon damage against Giants, Dragonkin, mounted targets, and targets with an active Physical damage Absorb effect. Mounted targets are dismounted. `id 1310222`
 - Two-Handed Weapon Specialization [3] — Increases the damage you deal with two-handed melee weapons by 2/4/6%. `id 12163`
 - Impale [2] — Increases the critical strike damage bonus of your abilities by 10/20%. *(requires Deep Wounds)* `id 16493`
 
@@ -63,7 +73,7 @@ Provenance: [T3 cwf 2026-10-27 b:beta] applies to every talent line below unless
 - Improved Hamstring [3] — Gives your Hamstring ability a 5/10/15% chance to immobilize the target for 5 sec. `id 12289`
 
 **R7**
-- Mortal Strike [1] — 30 rage, 5 yd, 6 sec CD. A vicious strike that deals weapon damage plus 85 and wounds the target, reducing the effectiveness of any healing by 50% for 10 sec. *(requires Sweeping Strikes)* `id 12294`
+- Mortal Strike [1] — 30 rage, 5 yd, 6 sec CD. A vicious strike that deals 150% weapon damage plus 85 and wounds the target, reducing the effectiveness of any healing by 50% for 10 sec. *(requires Sweeping Strikes)* `id 12294`
 
 ### Fury — datamined (18 talents, 53 points)
 
@@ -79,7 +89,7 @@ Provenance: [T3 cwf 2026-10-27 b:beta] applies to every talent line below unless
 - Furious Precision [3] — Increases your chance to hit with off-hand attacks by 4/7/10%. `id 1323963`
 - Piercing Howl [1] — 10 rage. Causes all enemies within $a2 yds to be Dazed, reducing movement speed by 50% for 6 sec. `id 12323`
 - Blood Craze [3] — Regenerates 1/2/3% of your total Health over 6 sec after being the victim of a critical strike or suffering more than 20% of your maximum Health from a single attack. `id 16487`
-- Enrage [5] — Gives you a 30% chance to deal 2/4/6/8/10% increased Physical damage for 12 sec after being the victim of any damaging attack. `id 12317`
+- Enrage [5] — Gives you a 30% chance to deal 2/4/6/8/10% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 5/10/15/20/25% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec. `id 12317`
 
 **R4**
 - Dual Wield Specialization [5] — Increases the damage done by your off-hand weapon by 5/10/15/20/25% and the Rage generated by your off-hand attacks by 10/20/30/40/50%. `id 23584`
@@ -99,12 +109,12 @@ Provenance: [T3 cwf 2026-10-27 b:beta] applies to every talent line below unless
 **R7**
 - Bloodthirst [1] — 30 rage, 5 yd, 6 sec CD. Instantly attack the target causing damage equal to 45% of your Attack Power plus 30 and increasing your movement speed by 10% for 10 sec. *(requires Death Wish)* `id 23881`
 
-### Protection — datamined (18 talents, 50 points)
+### Protection — datamined (18 talents, 48 points)
 
 **R1**
 - Improved Bloodrage [2] — Increases all the Rage generated by your Bloodrage ability by 25/50%. `id 12301`
 - Shield Specialization [5] — Increases your chance to Block attacks with your shield by 1/2/3/4/5% and grants you a 20/40/60/80/100% chance to generate 5 Rage when you Block. `id 12298`
-- Iron Will [5] — Reduces the duration of Stun and Fear effects inflicted on you by 3/6/9/12/15%. `id 12962`
+- Iron Will [3] — Reduces the duration of Stun and Fear effects inflicted on you by 5/10/15%. `id 12962`
 
 **R2**
 - Anticipation [5] — Increases your Defense Skill by 4/8/12/16/20. `id 12297`
@@ -128,7 +138,7 @@ Provenance: [T3 cwf 2026-10-27 b:beta] applies to every talent line below unless
 - Focused Rage [3] — Reduces the Rage cost of your offensive abilities by 1/2/3. `id 29787`
 
 **R6**
-- Bastion [5] — Increases all damage you deal by 2/4/6/8/10% while a shield is equipped. `id 16538`
+- Bastion [5] — Increases all Physical damage you deal by 2/4/6/8/10% while a shield is equipped. `id 16538`
 
 **R7**
 - Shield Slam [1] — 20 rage, 5 yd, 6 sec CD. Slam the target with your shield, causing 421–439 damage, increased by your Block Value, and has a 50% chance of dispelling 1 magic effect on the target. Causes a very high amount of threat. *(requires Concussion Blow)* `id 23922`
