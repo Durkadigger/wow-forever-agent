@@ -73,7 +73,7 @@ So the fix is not more instructions. It is three things the agent cannot skip:
 ## Still open
 
 - **Icy Veins has not been compared.** A member has to open or paste its pages.
-- Stats for Bloodmail Boots (the feet pick of two of three guides), Pristine Scorpid Leggings, Totem of Rage, Gnomish Battle Chicken and the Five Thunders legs, and the smaller set bonuses.
+- Found later the same day (see CHANGELOG): Bloodmail Boots, Pristine Scorpid Leggings, Hand of Justice, Totem of Rage, the original Five Thunders pieces and the full set bonuses. Still missing: Gnomish Battle Chicken, and client confirmation of the Strength-named Five Thunders pieces.
 - classicwowforever.com's item names came through a page summary and were not checked on the page.
 - No sim compares 12/34/5 with 17/34/0.
 - The checker cannot tell whether a tooltip in the gear file is itself right. Only a second source or the in-game tooltip can.

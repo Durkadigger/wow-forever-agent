@@ -52,6 +52,7 @@ Only a T1 or T2 source resolves a question (docs/sop-provenance.md §3). T3–T5
 12. Does low weapon skill raise miss and glancing-blow chance as in Classic? Weapon skill itself exists (see Resolved); its effect is not stated anywhere (`mechanics.md`).
 13. Which raid holds the optional boss Umbrinoth, and what Patch 1.60.2 contains beyond the Hardcore ruleset. Blizzard has said neither. [T1 blizz-forum 2026-12-16]
 14. Whether the PvP gear item-level update announced on 14 Dec went live. No staff post in the store confirms it. [T1 blizz-forum 2026-12-15]
+15. The Strength versions of the Five Thunders pieces (Bands, Fists, Girdle, Spaulders, Treads, Chain, Face). The client's item table on disk holds the original eight pieces only, so the Strength pieces' stats rest on fan databases and their set bonuses are not confirmed (`knowledge/gear/shaman-enhancement-60.md`). A member's in-game tooltip of any one would settle it. [T2 wago 2026-12-26 b:1.60.1.71619]
 
 ## Resolved
 - (26 Dec) Weapon skill exists and rises with use: hotfix notes mention Sap raising weapon skill and an item granting +1 Fist/Unarmed weapon skill. [T1 blizz-forum 2026-12-01; T1 blizz-forum 2026-11-12]

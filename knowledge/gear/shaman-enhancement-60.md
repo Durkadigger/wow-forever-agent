@@ -56,10 +56,11 @@ Worked out by `scripts/bis_check.py` from the tables in this file and the defaul
 
 - **The target table is the published pre-raid list** (see Published guides below). It was built for 17/34/0 and 17/33/1, where talents give 0 or 1% hit.
 - **12/34/5: the targets total 9% hit, 1% over the cap.** Tidal Focus 5%, Arcanoweave Cloak 1%, Girdle 1%, Don Julio's Band 1%, Channeler's Ring 1%. Once all four are worn, Channeler's Ring scores 44.3 against Painweaver Band's 52.7, under all three weight sets. The gap is 8.4 EP, about 1.7 DPS: a tie. The published ring stays as the target because the gap is a tie, it is a full upgrade until the other three hit pieces are worn, and it is needed at the published builds. Do not farm or buy one to replace the other.
-- **17/34/0: 8% hit is not reachable before raids.** The targets give 4%. The best set in this file's pool gives 7%: Face of The Five Thunders, Nacreous Shell Necklace, Blademaster Leggings and Windreaver Greaves replace the helm, Mark of Fordring, Ironfeather Leggings and Treads. Wowhead's guide says the same: Horde sits at 7% [T5 fan-wowheadguide 2026-12-16]. Blackmaw Chopper's 1.5% hit (a Barrow Deeps drop) brings it to 8.5%.
+- **17/34/0: 8% hit is not reachable before raids.** The targets give 4%. The best set in this file's pool gives 7%: Face of The Five Thunders, Nacreous Shell Necklace, Blademaster Leggings and Bloodmail Boots replace the helm, Mark of Fordring, Ironfeather Leggings and Treads. Wowhead's guide says the same: Horde sits at 7% [T5 fan-wowheadguide 2026-12-16]. Blackmaw Chopper's 1.5% hit (a Barrow Deeps drop) brings it to 8.5%.
 - **17/33/1: the same best set reaches exactly 8%** with the one Tidal Focus point.
-- At 17/34/0 and 17/33/1 the legs are a tie (Blademaster Leggings by 4.4 EP; Ironfeather Leggings win under wowhandbook's weights) and the helm is close (Face by 10.9 EP, because it keeps the 6-piece bonus when Windreaver Greaves replace Treads).
-- **Second and third choices:** only the ring slot has more than two items with stats here. For every other slot this file supports a first choice and at most one runner-up. Bloodmail Boots, Pristine Scorpid Leggings, Totem of Rage, Cord of The Five Thunders, Gnomish Battle Chicken and the Five Thunders legs are named by guides or sims but have no stats recorded, so they are not ranked.
+- At 17/34/0 and 17/33/1 the legs are a tie (Blademaster Leggings by 4.4 EP; Ironfeather Leggings win under wowhandbook's weights) and the helm is close (Face by 10.9 EP, because it keeps the 6-piece bonus when other boots replace Treads). **Bloodmail Boots are the best boots at these builds:** 13.8 EP ahead of Windreaver Greaves and 59.3 ahead of Treads. **In a finished 12/34/5 set they are 52.2 EP behind Treads**, because their hit is over the cap and the six-piece bonus is lost. While a 12/34/5 player is still short of 8% hit they are worth 131.6 EP, more than Treads.
+- **Checked against the client's item table** [T2 wago 2026-12-26 b:1.60.1.71619]: Black Dragonscale Helm, Ironfeather Leggings, Channeler's Ring, Don Julio's Band and The Unstoppable Force match this file's stats exactly, and Totem of the Maelstrom's reduced chance is 50%. 10 hit rating is 1% hit and 14 crit rating is 1% crit on these items.
+- **Second and third choices:** head, legs, feet and rings have three or more items with stats here, so a second and third choice can be printed for them. Chest, shoulders, wrist, hands, waist and neck have two; back has one. Gnomish Battle Chicken has no stats recorded. Trinkets and relics are not scored with weights, so Hand of Justice and Totem of Rage are listed with their effects and not ranked.
 
 ## Published guides (read 26 Dec 2026)
 What the guides list, so every target can be compared with the accepted standard. Machine-readable copy: `data/bis/shaman-enhancement-60.json`.
@@ -79,7 +80,7 @@ Rule (26 Dec 2026): when the guides disagree, or our own check disagrees with th
 | Slot | Option | Listed by | The case for it |
 |---|---|---|---|
 | Talent build | 17/34/0 | — | Published by Method and Timesaver. Keeps Improved Stormstrike 2/2 and all 17 Elemental points. Every point of hit has to come from gear, and pre-raid gear tops out at 7%. |
-| Talent build | 17/33/1 | — | Published by Wowhead and classicwowforever.com. One Improved Stormstrike point moves to Tidal Focus for 1% hit, and the best pre-raid set then reaches exactly 8%. That set swaps in Nacreous Shell Necklace, Blademaster Leggings and Windreaver Greaves, with the Face to keep the set bonus. |
+| Talent build | 17/33/1 | — | Published by Wowhead and classicwowforever.com. One Improved Stormstrike point moves to Tidal Focus for 1% hit, and the best pre-raid set then reaches exactly 8%. That set swaps in Nacreous Shell Necklace, Blademaster Leggings and Bloodmail Boots, with the Face to keep the set bonus. |
 | Talent build | 12/34/5 (this list) | — | Not any guide's raid build. Tidal Focus 5/5 gives 5% hit, so three hit pieces reach 8% and the helm, neck, legs and boots can be the higher-scoring non-hit ones. Gives up Reverberation 3 and Trial by Fire 2. Not simmed. |
 | Talent build | *What settles it* | | A sim of the three builds on the member's own gear, or gear that gives 8% hit without talents |
 | Head | Black Dragonscale Helm (this list) | Wowhead | Wowhead's pick. +38 Int, +21 Agi, 1% crit scores 157.9 against the Face's 134.3. With six Five Thunders pieces already worn elsewhere it is 23.6 EP ahead at 12/34/5. |
@@ -89,25 +90,25 @@ Rule (26 Dec 2026): when the guides disagree, or our own check disagrees with th
 | Neck | Nacreous Shell Necklace | Wowhead | Wowhead's pick. Its 1% hit makes it 108.1 EP while hit is short: ahead by 41.4 EP at 17/34/0 and 17/33/1. |
 | Neck | *What settles it* | | Total hit: at 8% without the neck, Mark; below that, Nacreous |
 | Shoulders | Spaulders of The Five Thunders (this list) | Wowhead, Method | Wowhead's and Method's pick. Stats on file, 108.4 EP with 1% Expertise. |
-| Shoulders | Pauldrons of The Five Thunders | classicwowforever.com | classicwowforever.com's pick, 1.8 DPS ahead of the Spaulders in its sim: a tie. No stats on file here, and the name came through a page summary, so it is not ranked. |
-| Shoulders | *What settles it* | | The Pauldrons of The Five Thunders tooltip, and a check of the name on the page |
+| Shoulders | Pauldrons of The Five Thunders | classicwowforever.com | classicwowforever.com's pick, 1.8 DPS ahead of the Spaulders in its sim: a tie. The client's item table has it as the Spirit version (+10 Str, +11 Int, +11 Sta, +10 Spi, +12 spell damage), which scores 64.2 EP here, 44.2 behind. The two results disagree, and the name came through a page summary. |
+| Shoulders | *What settles it* | | An in-game tooltip of the Spaulders, and a check of the name on classicwowforever.com's page |
 | Hands | Fists of The Five Thunders (this list) | Method, classicwowforever.com | Method's and classicwowforever.com's pick. Stats on file, 96.0 EP with 1% crit. |
-| Hands | Gauntlets of The Five Thunders | Wowhead | Wowhead's pick, read on the page. classicwowforever.com lists it as a separate item below the Fists. No stats on file here, so it is not ranked. |
-| Hands | *What settles it* | | The Gauntlets of The Five Thunders tooltip |
-| Legs | Ironfeather Leggings (this list) | Wowhead, classicwowforever.com | Wowhead's and classicwowforever.com's pick. +18 Int, +38 spell damage, 1% crit, 137.3 EP; a crafted item that can be bought. |
-| Legs | Pristine Scorpid Leggings | Method | Method's pick, and Timesaver's, which rates Ironfeather at 92% of it. Method's page predates the 7 and 15 Dec class changes. No stats on file here, so it is not ranked. |
-| Legs | *What settles it* | | The Pristine Scorpid Leggings tooltip |
-| Feet | Treads of The Five Thunders (this list) | Wowhead | Wowhead's pick. The sixth Five Thunders piece (+23 spell damage at six) and 72.3 EP on its own. Best at 12/34/5, where boots with hit add nothing. |
-| Feet | Bloodmail Boots | Method, classicwowforever.com | Method's and classicwowforever.com's pick, and also Timesaver's and RankedBoost's. SixtySim has them about 12 DPS ahead in a build with less Tidal Focus. No stats on file here, so it is not ranked. |
-| Feet | *What settles it* | | The Bloodmail Boots tooltip, then the whole-set check at the member's build |
+| Hands | Gauntlets of The Five Thunders | Wowhead | Wowhead's pick, read on the page. The client's item table has it as the mana version (+9 Str, +14 Int, +12 Sta, +12 spell damage, 4 mp5, no crit): 68.6 EP, 27.4 behind the Fists. |
+| Hands | *What settles it* | | An in-game tooltip of the Fists, to confirm the 1% crit that puts it ahead |
+| Legs | Ironfeather Leggings (this list) | Wowhead, classicwowforever.com | Wowhead's and classicwowforever.com's pick. +18 Int, +38 spell damage, 1% crit, 137.3 EP. Ahead by 2.0 EP on SixtySim's weights and 0.9 on wowhandbook's, where Intellect is worth slightly more than Strength. |
+| Legs | Pristine Scorpid Leggings | Method | Method's pick, and Timesaver's. From the client's item table: +18 Str, +38 spell damage, 1% crit, 137.3 EP. Equal to Ironfeather on our weights; the only difference is Strength in place of Intellect. |
+| Legs | *What settles it* | | Nothing needs settling: it is a tie, so keep whichever is owned |
+| Feet | Treads of The Five Thunders (this list) | Wowhead | Wowhead's pick. The sixth Five Thunders piece (+23 spell damage at six) and 72.3 EP on its own. Best in a finished 12/34/5 set, where Bloodmail's hit is over the cap: 52.2 EP ahead there. |
+| Feet | Bloodmail Boots | Method, classicwowforever.com | Method's and classicwowforever.com's pick, and also Timesaver's and RankedBoost's. In-game tooltip: +9 Str, +8 Agi, +10 Sta, +10 Int, 1% hit. Worth 131.6 EP while the hit is usable: the best boots at 17/34/0 and 17/33/1, 13.8 EP ahead of Windreaver Greaves and 59.3 ahead of Treads. |
+| Feet | *What settles it* | | The build and the hit from other slots: below 8% hit without the boots, Bloodmail; at 8% with six set pieces, Treads |
 | Ring | Channeler's Ring (this list) | — | With Don Julio's Band, the pick of all three guides. 121.3 EP while its 1% hit is usable, which is every case except a finished 12/34/5 set. |
 | Ring | Painweaver Band | — | No guide's first pick; Method lists it as the cheaper option. In a finished 12/34/5 set the fourth point of hit is over the cap and it scores 52.7 against 44.3: 8.4 EP ahead, a tie. |
 | Ring | *What settles it* | | Whether Cloak, Girdle and Don Julio's Band are all worn at 12/34/5 |
 | Trinket | Blackhand's Breadth (this list) | Wowhead, classicwowforever.com | Wowhead's and classicwowforever.com's pick beside Heart of Wyrmthalak. 1% crit always on, plus a Use effect; a quest reward. |
-| Trinket | Hand of Justice | Method | Method's pick beside Heart of Wyrmthalak. classicwowforever.com's sim has it 2.8 DPS behind Heart of Wyrmthalak. No stats on file here, so it is not ranked. |
+| Trinket | Hand of Justice | Method | Method's pick beside Heart of Wyrmthalak. Wowhead's tooltip: +12 AP, and a Chance effect (1% on a melee hit to gain 1 extra attack). classicwowforever.com's sim has it 2.8 DPS behind Heart of Wyrmthalak. Trinkets are not scored with weights here. |
 | Trinket | *What settles it* | | A sim that compares the two; trinkets are not scored with weights |
-| Relic | Totem of the Maelstrom (this list) | Wowhead | Wowhead's pick. classicwowforever.com's own sim puts it 5.7 DPS above the totem that site lists. |
-| Relic | Totem of Rage | Method, classicwowforever.com | Method's and classicwowforever.com's pick. Method's page predates the 7 and 15 Dec class changes. No stats on file here, so it is not ranked. |
+| Relic | Totem of the Maelstrom (this list) | Wowhead | Wowhead's pick. Lightning Bolt can also trigger Maelstrom Weapon, at half the chance. classicwowforever.com's own sim puts it 5.7 DPS above the totem that site lists. |
+| Relic | Totem of Rage | Method, classicwowforever.com | Method's and classicwowforever.com's pick. Shocks deal 2% more damage, always on. Method's page predates the 7 and 15 Dec class changes. Relics are not scored with weights here. |
 | Relic | *What settles it* | | A sim on the current build |
 
 **Where sims disagree** [T5 sim-sixtysim 2026-12-25]
@@ -121,12 +122,18 @@ Rule (26 Dec 2026): when the guides disagree, or our own check disagrees with th
 | Weapon | Taran Icebreaker (2H mace) | 49.7 DPS, 3.80 speed, +14 Sta. Chance: Fire damage | Blackrock Depths trash, or Auction House about 95g |
 | Head | Face of The Five Thunders | +16 Str, +17 Int, +17 Sta, +14 spell damage, 1% crit, 2 mp5 | Tier 0.5 part 4 |
 | Neck | Nacreous Shell Necklace | +8 Int, +7 Sta, +9 spell damage, 1% hit | Cannon Master Willey, about 18% |
+| Shoulders | Pauldrons of The Five Thunders | +10 Str, +11 Int, +11 Sta, +10 Spi, +12 spell damage | Tier 0.5 set, the version with Spirit. Read from the client's item table [T2 wago 2026-12-26 b:1.60.1.71619] |
+| Hands | Gauntlets of The Five Thunders | +9 Str, +14 Int, +12 Sta, +12 spell damage, 4 mp5 | Tier 0.5 set, the version with mana regeneration. Read from the client's item table [T2 wago 2026-12-26 b:1.60.1.71619] |
 | Legs | Blademaster Leggings | +24 AP, 1% hit, 1% crit, 2% dodge | The Beast, about 19% |
+| Legs | Pristine Scorpid Leggings | +18 Str, +38 spell damage, 1% crit | Leatherworking, BoE. Read from the client's item table [T2 wago 2026-12-26 b:1.60.1.71619] |
+| Legs | Bloodmail Legguards | +15 Str, +12 Agi, +16 Sta, +15 Int | Scholomance bosses. A member's in-game tooltip [T2 in-game 2026-12-26] |
 | Feet | Windreaver Greaves | +20 Agi, +4 Int, 1% hit | Kirtonos the Herald, about 18% |
+| Feet | Bloodmail Boots | +9 Str, +8 Agi, +10 Sta, +10 Int, 1% hit | Scholomance: Doctor Theolen Krastinov, Instructor Malicia, Lady Illucia Barov, Lord Alexei Barov, Lorekeeper Polkelt, The Ravenian. A member's in-game tooltip [T2 in-game 2026-12-26] |
+| Trinket | Hand of Justice | +12 AP. Chance: 1% on a melee hit to gain 1 extra attack | Emperor Dagran Thaurissan, about 17%. Unique-equipped [T2 wowhead-forever 2026-12-26]; the extra-attack effect is also in the client's spell data [T2 wago 2026-12-26 b:1.60.1.71619] |
 | Ring | Painweaver Band | +12 AP, +9 Sta, 1% crit | General Drakkisath, about 23%. Equal to Channeler's Ring at 12/34/5 once Cloak, Girdle and Don Julio's Band are worn (see Whole-set check) |
 | Ring | Blackstone Ring | +20 AP, +6 Sta, 1% hit | Princess Theradras, about 43% |
 | Ring | Signet of Ferocity | +20 AP, +10 Sta, 1% hit | The Watchers, Friendly, 8 Enchanted Thorium Bars |
-| Relic | Totem of Rage | Shocks deal 2% more damage | Magmus, about 18% |
+| Relic | Totem of Rage | Shocks deal 2% more damage | Magmus, about 18%. Effect confirmed in Wowhead's tooltip and the client's spell data [T2 wowhead-forever 2026-12-26; T2 wago 2026-12-26 b:1.60.1.71619] |
 
 ## Best weapons overall
 | # | Weapon | Stats | Where |
@@ -180,7 +187,23 @@ Starts with Mokvar, Orgrimmar (35.0, 38.3). Parts go in order. The Enhancement v
 | Coif (head) | Darkmaster Gandling | 4 | About 9% |
 | Vest (chest) | General Drakkisath | 4 | About 9% |
 
+- **Set bonuses, from the client's item-set table** [T2 wago 2026-12-26 b:1.60.1.71619]. Set "The Five Thunders" (Bindings, Boots, Coif, Cord, Gauntlets, Kilt, Pauldrons, Vest): 2 pieces +8 all resistances; 4 pieces **Chance:** on spell cast, +65 spell damage and healing for 10 sec; 6 pieces +23 spell damage and healing; 8 pieces +200 armor. A second, Shaman-only set of the same name (pieces named Wrists, Waist, Shoulders, Legs, Helm, Gloves, Boots, Chest of The Five Thunders, same stats as the first): 2 pieces +8 all resistances; 3 pieces 8 mp5; 4 pieces **Chance:** on melee swing or spell cast, +65 spell damage and healing for 10 sec; 5 pieces **Chance:** 5% when struck in melee to disarm the attacker for 4 sec; 6 pieces +23 spell damage and healing.
+- **Open: the Strength pieces are not in the client's item table.** The table on disk holds only part of the game's items. It has no item named Bands, Fists, Girdle, Spaulders, Treads, Chain or Face of The Five Thunders, so their stats in this file rest on the fan databases alone, and which of the two bonus lists they use is not confirmed. The client's Boots of The Five Thunders reads +12 Str, +12 Int, +13 Sta, +10 Spi, +12 spell damage, 4 mp5 [T2 wago 2026-12-26 b:1.60.1.71619], close to this file's Treads but not the same. A member's in-game tooltip of any Strength piece would settle it.
 - Fees: 20g for part 1, 80g for part 2, 120g for part 4, plus materials.
+
+### The other version of each piece
+Read from the client's item table [T2 wago 2026-12-26 b:1.60.1.71619]. These carry Spirit or mana regeneration where the Strength pieces carry hit, crit or Expertise. They count toward the set.
+
+| Slot | Item | Stats | Where |
+|---|---|---|---|
+| Head | Coif of The Five Thunders | +21 Int, +22 Sta, +12 Spi, +14 spell damage, 1% crit | Tier 0.5 part 4 [T2 wago 2026-12-26 b:1.60.1.71619] |
+| Shoulders | Pauldrons of The Five Thunders | +10 Str, +11 Int, +11 Sta, +10 Spi, +12 spell damage | Tier 0.5 part 3 [T2 wago 2026-12-26 b:1.60.1.71619] |
+| Chest | Vest of The Five Thunders | +12 Str, +17 Int, +17 Sta, +16 Spi, +14 spell damage, 1% crit | Tier 0.5 part 4 [T2 wago 2026-12-26 b:1.60.1.71619] |
+| Wrist | Bindings of The Five Thunders | +9 Int, +10 Sta, +9 Spi, +8 spell damage | Tier 0.5 part 1 [T2 wago 2026-12-26 b:1.60.1.71619] |
+| Hands | Gauntlets of The Five Thunders | +9 Str, +14 Int, +12 Sta, +12 spell damage, 4 mp5 | Tier 0.5 part 2 [T2 wago 2026-12-26 b:1.60.1.71619] |
+| Waist | Cord of The Five Thunders | +10 Str, +11 Int, +11 Sta, +12 spell damage, 4 mp5 | Tier 0.5 part 2 [T2 wago 2026-12-26 b:1.60.1.71619] |
+| Legs | Kilt of The Five Thunders | +10 Str, +17 Int, +17 Sta, +16 Spi, +11 spell damage | Tier 0.5 part 3 [T2 wago 2026-12-26 b:1.60.1.71619] |
+| Feet | Boots of The Five Thunders | +12 Str, +12 Int, +13 Sta, +10 Spi, +12 spell damage, 4 mp5 | Tier 0.5 part 3 [T2 wago 2026-12-26 b:1.60.1.71619] |
 - Part 4 needs Argent Dawn Honored for the Hallowed Brazier: 120g at the Bulwark, 135g at Light's Hope.
 
 ## Quest rewards

@@ -84,7 +84,26 @@
           }
         }
       ],
-      "note": "Only the 6-piece bonus is recorded. The smaller bonuses are not in the knowledge base, so a set with fewer than 6 pieces is under-scored."
+      "note": "6 pieces: +23 spell damage [T2 wago 2026-12-26 b:1.60.1.71619]. 2 pieces is +8 all resistances (no damage value). 4 pieces is a Chance effect (+65 spell damage for 10 sec) and is not scored, so a set with 4 or 5 pieces is under-scored. Whether the Strength-named pieces use this list is not confirmed in the client data."
+    },
+    {
+      "name": "Bloodmail Regalia",
+      "match": "Bloodmail",
+      "bonuses": [
+        {
+          "pieces": 2,
+          "stats": {
+            "ap": 10
+          }
+        },
+        {
+          "pieces": 5,
+          "stats": {
+            "crit": 1.5
+          }
+        }
+      ],
+      "note": "From a member's in-game tooltip, 26 Dec 2026. 3 pieces is a Chance bleed (70 damage over 10 sec) and is not scored; 4 pieces is +5 all resistances. Only the boots and legguards have stats on file."
     }
   ],
   "targets_for": "12/34/5",
@@ -412,7 +431,7 @@
       "settle": "a sim of the three builds on the member's own gear, or gear that gives 8% hit without talents",
       "cases": {
         "17/34/0": "Published by Method and Timesaver. Keeps Improved Stormstrike 2/2 and all 17 Elemental points. Every point of hit has to come from gear, and pre-raid gear tops out at 7%.",
-        "17/33/1": "Published by Wowhead and classicwowforever.com. One Improved Stormstrike point moves to Tidal Focus for 1% hit, and the best pre-raid set then reaches exactly 8%. That set swaps in Nacreous Shell Necklace, Blademaster Leggings and Windreaver Greaves, with the Face to keep the set bonus.",
+        "17/33/1": "Published by Wowhead and classicwowforever.com. One Improved Stormstrike point moves to Tidal Focus for 1% hit, and the best pre-raid set then reaches exactly 8%. That set swaps in Nacreous Shell Necklace, Blademaster Leggings and Bloodmail Boots, with the Face to keep the set bonus.",
         "12/34/5": "Not any guide's raid build. Tidal Focus 5/5 gives 5% hit, so three hit pieces reach 8% and the helm, neck, legs and boots can be the higher-scoring non-hit ones. Gives up Reverberation 3 and Trial by Fire 2. Not simmed."
       }
     },
@@ -437,37 +456,37 @@
     {
       "slot": "Shoulders",
       "ours": "Spaulders of The Five Thunders",
-      "settle": "the Pauldrons of The Five Thunders tooltip, and a check of the name on the page",
+      "settle": "an in-game tooltip of the Spaulders, and a check of the name on classicwowforever.com's page",
       "cases": {
         "Spaulders of The Five Thunders": "Wowhead's and Method's pick. Stats on file, 108.4 EP with 1% Expertise.",
-        "Pauldrons of The Five Thunders": "classicwowforever.com's pick, 1.8 DPS ahead of the Spaulders in its sim: a tie. No stats on file here, and the name came through a page summary, so it is not ranked."
+        "Pauldrons of The Five Thunders": "classicwowforever.com's pick, 1.8 DPS ahead of the Spaulders in its sim: a tie. The client's item table has it as the Spirit version (+10 Str, +11 Int, +11 Sta, +10 Spi, +12 spell damage), which scores 64.2 EP here, 44.2 behind. The two results disagree, and the name came through a page summary."
       }
     },
     {
       "slot": "Hands",
       "ours": "Fists of The Five Thunders",
-      "settle": "the Gauntlets of The Five Thunders tooltip",
+      "settle": "an in-game tooltip of the Fists, to confirm the 1% crit that puts it ahead",
       "cases": {
         "Fists of The Five Thunders": "Method's and classicwowforever.com's pick. Stats on file, 96.0 EP with 1% crit.",
-        "Gauntlets of The Five Thunders": "Wowhead's pick, read on the page. classicwowforever.com lists it as a separate item below the Fists. No stats on file here, so it is not ranked."
+        "Gauntlets of The Five Thunders": "Wowhead's pick, read on the page. The client's item table has it as the mana version (+9 Str, +14 Int, +12 Sta, +12 spell damage, 4 mp5, no crit): 68.6 EP, 27.4 behind the Fists."
       }
     },
     {
       "slot": "Legs",
       "ours": "Ironfeather Leggings",
-      "settle": "the Pristine Scorpid Leggings tooltip",
+      "settle": "nothing needs settling: it is a tie, so keep whichever is owned",
       "cases": {
-        "Ironfeather Leggings": "Wowhead's and classicwowforever.com's pick. +18 Int, +38 spell damage, 1% crit, 137.3 EP; a crafted item that can be bought.",
-        "Pristine Scorpid Leggings": "Method's pick, and Timesaver's, which rates Ironfeather at 92% of it. Method's page predates the 7 and 15 Dec class changes. No stats on file here, so it is not ranked."
+        "Ironfeather Leggings": "Wowhead's and classicwowforever.com's pick. +18 Int, +38 spell damage, 1% crit, 137.3 EP. Ahead by 2.0 EP on SixtySim's weights and 0.9 on wowhandbook's, where Intellect is worth slightly more than Strength.",
+        "Pristine Scorpid Leggings": "Method's pick, and Timesaver's. From the client's item table: +18 Str, +38 spell damage, 1% crit, 137.3 EP. Equal to Ironfeather on our weights; the only difference is Strength in place of Intellect."
       }
     },
     {
       "slot": "Feet",
       "ours": "Treads of The Five Thunders",
-      "settle": "the Bloodmail Boots tooltip, then the whole-set check at the member's build",
+      "settle": "the build and the hit from other slots: below 8% hit without the boots, Bloodmail; at 8% with six set pieces, Treads",
       "cases": {
-        "Treads of The Five Thunders": "Wowhead's pick. The sixth Five Thunders piece (+23 spell damage at six) and 72.3 EP on its own. Best at 12/34/5, where boots with hit add nothing.",
-        "Bloodmail Boots": "Method's and classicwowforever.com's pick, and also Timesaver's and RankedBoost's. SixtySim has them about 12 DPS ahead in a build with less Tidal Focus. No stats on file here, so it is not ranked."
+        "Treads of The Five Thunders": "Wowhead's pick. The sixth Five Thunders piece (+23 spell damage at six) and 72.3 EP on its own. Best in a finished 12/34/5 set, where Bloodmail's hit is over the cap: 52.2 EP ahead there.",
+        "Bloodmail Boots": "Method's and classicwowforever.com's pick, and also Timesaver's and RankedBoost's. In-game tooltip: +9 Str, +8 Agi, +10 Sta, +10 Int, 1% hit. Worth 131.6 EP while the hit is usable: the best boots at 17/34/0 and 17/33/1, 13.8 EP ahead of Windreaver Greaves and 59.3 ahead of Treads."
       }
     },
     {
@@ -485,7 +504,7 @@
       "settle": "a sim that compares the two; trinkets are not scored with weights",
       "cases": {
         "Blackhand's Breadth": "Wowhead's and classicwowforever.com's pick beside Heart of Wyrmthalak. 1% crit always on, plus a Use effect; a quest reward.",
-        "Hand of Justice": "Method's pick beside Heart of Wyrmthalak. classicwowforever.com's sim has it 2.8 DPS behind Heart of Wyrmthalak. No stats on file here, so it is not ranked."
+        "Hand of Justice": "Method's pick beside Heart of Wyrmthalak. Wowhead's tooltip: +12 AP, and a Chance effect (1% on a melee hit to gain 1 extra attack). classicwowforever.com's sim has it 2.8 DPS behind Heart of Wyrmthalak. Trinkets are not scored with weights here."
       }
     },
     {
@@ -493,8 +512,8 @@
       "ours": "Totem of the Maelstrom",
       "settle": "a sim on the current build",
       "cases": {
-        "Totem of the Maelstrom": "Wowhead's pick. classicwowforever.com's own sim puts it 5.7 DPS above the totem that site lists.",
-        "Totem of Rage": "Method's and classicwowforever.com's pick. Method's page predates the 7 and 15 Dec class changes. No stats on file here, so it is not ranked."
+        "Totem of the Maelstrom": "Wowhead's pick. Lightning Bolt can also trigger Maelstrom Weapon, at half the chance. classicwowforever.com's own sim puts it 5.7 DPS above the totem that site lists.",
+        "Totem of Rage": "Method's and classicwowforever.com's pick. Shocks deal 2% more damage, always on. Method's page predates the 7 and 15 Dec class changes. Relics are not scored with weights here."
       }
     }
   ]

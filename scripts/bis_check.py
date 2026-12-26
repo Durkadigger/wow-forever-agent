@@ -162,7 +162,7 @@ def read_tables(path: pathlib.Path):
         role = ("raid" if cols["weapon_table"] and "best" in h else "target" if "target" in h else
                 "standin" if "stand-in" in h else "owned" if "owns" in h else "other")
         done = cols["done"] is not None and "[x]" in cells[cols["done"]].lower()
-        tiers = [int(t) for t in TAG.findall(raw_stats)]
+        tiers = [int(t) for t in TAG.findall(line)]            # a tag anywhere on the row counts
         stats, effects, notes = parse_stats(raw_stats)
         yield {"name": re.sub(r"\*\*", "", re.sub(r"\([^)]*\)", "", raw_name)).strip(), "key": norm_name(raw_name),
                "slot": slot, "stats": stats, "effects": effects, "notes": notes, "role": role,
@@ -298,7 +298,7 @@ def best_set(by, build, prof, W, weapon):
     return best
 
 
-def check_math(pool, prof, out: Out, only_build=None, weapon_name=None):
+def check_math(pool, prof, out: Out, only_build=None, weapon_name=None, consider=()):
     out.say(""); out.say("B. Scores and whole-set search")
     by = candidates(pool, prof)
     tie = prof.get("tie_ep", 10)
@@ -377,9 +377,10 @@ def check_math(pool, prof, out: Out, only_build=None, weapon_name=None):
                 base = [v for s, v in pick.items() if s != slot] + list(rings)
                 for c in cands:
                     rows.append((eval_set(base + [c], build, prof, W, weapon)["ep"], c["name"]))
-            rows.sort(reverse=True)
+            tnames = {t["name"] for t in listed.get(slot, [])}
+            rows.sort(key=lambda r: (-round(r[0], 1), r[1] not in tnames, r[1]))     # on equal scores the listed target comes first
             top = rows[0][0]
-            line = "; ".join(f"{i + 1}. {n} ({'best' if i == 0 else f'-{top - e:.1f}'})" for i, (e, n) in enumerate(rows[:3]))
+            line = "; ".join(f"{i + 1}. {n} ({'best' if i == 0 else 'equal' if top - e < 0.05 else f'-{top - e:.1f}'})" for i, (e, n) in enumerate(rows[:3]))
             flag = "  TIE" if len(rows) > 1 and top - rows[1][0] <= tie else ""
             out.say(f"    {slot:9} {line}{flag}")
             # does the order survive the other sims' weights?
@@ -415,12 +416,27 @@ def check_math(pool, prof, out: Out, only_build=None, weapon_name=None):
                     trial.setdefault(slot, []).append(t)
                     r, _, _ = best_set(trial, build, prof, W, weapon)
                     rows.append((r["ep"] - now["ep"], t["name"], slot, slot in empty))
+            asked, extra = set(), set()
+            for want in consider:                      # "is this an upgrade for me today?" for any item in the pool
+                t = pool.get(norm_name(want))
+                if t is None:
+                    out.err("B9", f"--consider {want}: not in the item pool. Add its full stats to the gear file first.")
+                    continue
+                if any(n == t["name"] for _, n, _, _ in rows):
+                    asked.add(t["name"]); continue
+                if t["slot"] in prof.get("no_weight_slots", []) or t["incomplete"]:
+                    out.warn("B9", f"--consider {t['name']}: not scored with weights (weapon, trinket, relic or stats missing). Needs a sim.")
+                    continue
+                trial = {s: list(v) for s, v in owned.items()}
+                trial.setdefault(t["slot"], []).append(t)
+                r, _, _ = best_set(trial, build, prof, W, weapon)
+                rows.append((r["ep"] - now["ep"], t["name"], t["slot"], t["slot"] in empty)); asked.add(t["name"]); extra.add(t["name"])
             rows.sort(reverse=True)
             for gain, name, slot, unknown in rows:
                 note = "  (nothing on record in this slot, so the gain is overstated: confirm what is worn)" if unknown else ""
                 tag = "  NO GAIN TODAY" if gain <= 0 else "  tie band" if gain <= tie else ""
-                out.say(f"    +{gain:6.1f} EP  {name} ({slot}){tag}{note}")
-            if any(g <= tie and not u for g, _, _, u in rows):
+                out.say(f"    {gain:+7.1f} EP  {name} ({slot}){'  <- asked about' if name in asked else ''}{tag}{note}")
+            if any(g <= tie and not u and n not in extra for g, n, _, u in rows):
                 out.warn("B7", f"{bname}: at least one listed target is worth nothing or a tie over what the player owns today. "
                                f"Do not make it an early step in the plan, and do not spend currency on it without saying so.")
     ns = [i for i in pool.values() if i["slot"] in prof.get("no_weight_slots", []) and "target" in i["roles"]]
@@ -665,7 +681,7 @@ def run(args, out: Out):
             out.err("B5", f"The {label} were checked on {prof[key]}, before the last change on {limit}. Refresh them first.")
     pool = build_pool(files, out)
     check_pool(pool, prof, out)
-    check_math(pool, prof, out, args.build, args.weapon)
+    check_math(pool, prof, out, args.build, args.weapon, getattr(args, "consider", None) or [])
     check_standard(pool, prof, out)
     check_debates(prof, out)
     for r in args.report or []:
@@ -680,6 +696,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--profile"); ap.add_argument("--pool", action="append"); ap.add_argument("--report", action="append")
     ap.add_argument("--build"); ap.add_argument("--weapon"); ap.add_argument("--today")
+    ap.add_argument("--consider", action="append", help="an item in the pool: show what it is worth today over the owned gear (repeatable)")
     ap.add_argument("--debates-table", action="store_true", help="print the debated slots as a markdown table for a report, then exit")
     ap.add_argument("--deny", action="append", help="word that must not appear in a share copy (repeatable)")
     ap.add_argument("--selftest", action="store_true")

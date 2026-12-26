@@ -546,7 +546,7 @@ If something was wrong in an earlier version, say what changed and why.
 ## 11. Example requests
 
 - "Make a pre-raid report for my Hunter. Here's my talent screenshot and gear."
-- "Is this ring an upgrade for me?" Use steps 7, 8 and 9, then run the checker with the member's log as `--pool`: the "worth today" list answers it.
+- "Is this ring an upgrade for me?" Use steps 7, 8 and 9, then run the checker with the member's log as `--pool` and `--consider "<item>"`: the "worth today" list answers it.
 - "Make a share copy for a guild Fury Warrior, no character details."
 - "The new patch is out. Which of our reports are out of date?" Use step 2 on each file.
 - "Compare raid BiS and pre-raid BiS for my Shaman."
