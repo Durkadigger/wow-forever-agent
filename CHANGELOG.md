@@ -314,3 +314,12 @@ Sources: `session-2026-09-23-paladin-beta.md`, a file the maintainer had another
 - **`gear/shaman-enhancement-60.md`.** Ironfeather Leggings: "about 50g" became "about 50 to 80g", after a member paid about 80g on 26 Dec (US Normal, Horde) [T2 in-game 2026-12-26]. Forceful Rugged Armor Kit: 5g 92s the same day [T2 in-game 2026-12-26]. No stats or targets changed.
 - **Checks.** Lint 0 errors.
 
+## 2026-12-26 — trinket tooltips from a member's screen, and an item lookup
+- **`gear/shaman-enhancement-60.md`.** Blackhand's Breadth: the Use effect is doubled against Orcs and Ogres [T2 in-game 2026-12-26]; the rest of its line and Heart of Wyrmthalak's match the tooltips. New row: Thaelemaches' Talisman (trinket, +18 AP, +6 Shadow Resistance, +6 Fire Resistance, Use: Fear Demons) [T2 in-game 2026-12-26] [T2 wago 2026-12-26 b:1.60.1.71619]; its source is not recorded. No target changed.
+- **`scripts/wago_query.py`.** New `item` command: `python scripts/wago_query.py item "Name A; Name B"` prints slot, item level, stats worked out from the client's item budget, and Use, Equip and Chance effects. It prints `NOT IN TABLE` for the many items the client's table does not hold. Checked against four items with known stats.
+
+## 2026-12-30 — Icy Veins read for Enhancement, and set bonuses confirmed on the armory
+- **Icy Veins.** Read in a member's own browser (automated fetches still get HTTP 403). New source-id `fan-icyveins` (tier 5) in `sources.md`. Its picks are in `data/bis/shaman-enhancement-60.json` and the Published guides section and debates table of `gear/shaman-enhancement-60.md`.
+- **What it changes.** No target changed. Raid build 17/34/0; it does not back moving 5 points to Tidal Focus. Hands and shoulders are now two guides against two. Feet has a new option, Premier Centurion's Mail Boots [T2 wago 2026-12-26 b:1.60.1.71619].
+- **Confirmed.** Bands, Fists and Girdle stats, and the 2 to 6 piece Five Thunders bonuses with the Strength pieces, from Blizzard's armory page [T2 in-game 2026-12-30]. The 3-piece bonus (8 mana per 5 sec) was not on file.
+- **Still open.** The Spaulders' 1% Expertise: read the tooltip before choosing the Tier 0.5 part 3 shoulder reward.

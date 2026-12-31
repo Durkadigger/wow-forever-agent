@@ -8,6 +8,7 @@ Tier-2 source (`wago` in sources.md). Stdlib only. Reads local CSVs; makes no re
 
   python scripts/wago_query.py spell "Blood Fury"          every spell with that name
   python scripts/wago_query.py spell 20572                 one spell id
+  python scripts/wago_query.py item "Don Julio's Band"     item stats and effects; several with "a; b; c"
   python scripts/wago_query.py talents shaman              print the class tree
   python scripts/wago_query.py talents all --write         write every class tree into the
                                                            Overrides block of knowledge/talents-<class>.md
@@ -462,6 +463,72 @@ def cmd_spell(s, q):
                   f"misc={e['EffectMiscValue_0']} coeff={e['EffectBonusCoefficient']} trigger={e['EffectTriggerSpell']}")
 
 
+SLOT_BY_INVTYPE = {1: "Head", 2: "Neck", 3: "Shoulders", 5: "Chest", 6: "Waist", 7: "Legs", 8: "Feet", 9: "Wrist",
+                   10: "Hands", 11: "Ring", 12: "Trinket", 13: "One-hand", 14: "Shield", 15: "Ranged", 16: "Back",
+                   17: "Two-hand", 20: "Chest", 21: "Main hand", 22: "Off hand", 23: "Held in off-hand",
+                   26: "Ranged", 28: "Relic"}
+# RandPropPoints column per slot: 0 = head, chest, legs, two-hand; 1 = shoulders, hands, waist, feet;
+# 2 = neck, wrist, ring, back. Worked out on 26 Dec 2026 from five items whose in-game stats were known.
+BUDGET_COL = {1: 0, 5: 0, 7: 0, 20: 0, 17: 0, 3: 1, 10: 1, 6: 1, 8: 1, 2: 2, 9: 2, 11: 2, 16: 2}
+QUALITY = {2: "Good", 3: "Superior", 4: "Epic"}
+STAT = {3: "Agi", 4: "Str", 5: "Int", 6: "Spi", 7: "Sta", 12: "defense rating", 13: "dodge rating", 14: "parry rating",
+        15: "block rating", 31: "hit rating", 32: "crit rating", 35: "resilience", 36: "haste rating",
+        37: "expertise rating", 38: "AP", 41: "healing", 43: "mp5", 45: "spell damage", 46: "health per 5 sec"}
+ARMOR = {"0": "misc", "1": "cloth", "2": "leather", "3": "mail", "4": "plate", "6": "shield", "9": "totem"}
+TRIGGER = {"0": "Use", "1": "Equip", "2": "Chance on hit"}
+
+
+def cmd_item(s, q):
+    """Item stats from ItemSparse. The item tables are not part of the regular snapshot: fetch them with
+    wago_diff.table_csv(<table>, <version>) for ItemSparse, Item, ItemEffect, ItemXItemEffect, ItemSet,
+    ItemSetSpell and RandPropPoints. The table on disk holds only part of the game's items."""
+    try:
+        sparse, rp = s.rows("ItemSparse"), s.index("RandPropPoints")
+    except Exception as e:
+        raise SystemExit(f"Item tables are not in snapshot {s.version}: {e}")
+    try:
+        base = s.index("Item")
+    except Exception:
+        base = {}
+    fx = collections.defaultdict(list)
+    try:
+        eff = s.index("ItemEffect")
+        for x in s.rows("ItemXItemEffect"):
+            if x["ItemEffectID"] in eff:
+                fx[x["ItemID"]].append(eff[x["ItemEffectID"]])
+    except Exception:
+        pass
+    try:
+        sets = {r["ID"]: r["Name_lang"] for r in s.rows("ItemSet")}
+    except Exception:
+        sets = {}
+    for want in [w.strip() for w in q.split(";") if w.strip()]:
+        hits = [r for r in sparse if r["ID"] == want or r["Display_lang"].lower() == want.lower()]
+        if not hits:
+            print(f"NOT IN TABLE: {want}")
+            continue
+        for r in hits:
+            inv, ql, ilvl = int(r["InventoryType"]), int(r["OverallQualityID"]), r["ItemLevel"]
+            col, out = BUDGET_COL.get(inv), []
+            budget = int(rp[ilvl][f"{QUALITY[ql]}_{col}"]) if col is not None and ql in QUALITY and ilvl in rp else None
+            for k in range(10):
+                t, pct = int(r[f"StatModifier_bonusStat_{k}"]), int(r[f"StatPercentEditor_{k}"])
+                if t > 0 and pct:
+                    out.append(f"+{budget * pct / 10000:.2f} {STAT.get(t, f'stat {t}')}" if budget is not None
+                               else f"{pct / 100:.2f}% of budget {STAT.get(t, f'stat {t}')}")
+            b = base.get(r["ID"], {})
+            kind = ARMOR.get(b.get("SubclassID", ""), "") if b.get("ClassID") == "4" else ("weapon" if b.get("ClassID") == "2" else "")
+            print(f"[{r['ID']}] {r['Display_lang']} | {SLOT_BY_INVTYPE.get(inv, f'inventory type {inv}')} {kind} | item level {ilvl} "
+                  f"{QUALITY.get(ql, ql)} | requires level {r['RequiredLevel']}"
+                  + (f" | set: {sets.get(r['ItemSet'], r['ItemSet'])}" if r.get("ItemSet", "0") != "0" else "")
+                  + (f" | budget {budget}" if budget is not None else " | no budget column known for this slot"))
+            print("    " + (", ".join(out) or "(no stat lines)"))
+            for e in fx.get(r["ID"], []):
+                cd = int(e["CoolDownMSec"]) // 1000 if e["CoolDownMSec"].lstrip("-").isdigit() and int(e["CoolDownMSec"]) > 0 else 0
+                print(f"    {TRIGGER.get(e['TriggerType'], 'trigger ' + e['TriggerType'])}: {s.tooltip(e['SpellID']) or s.name(e['SpellID'])}"
+                      + (f" ({cd} sec cooldown)" if cd else "") + f" `spell {e['SpellID']}`")
+
+
 def cmd_racials(s):
     skill_name = {r["ID"]: r["DisplayName_lang"] for r in s.rows("SkillLine")}
     racial_skills = {}
@@ -483,7 +550,7 @@ def cmd_racials(s):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", choices=["spell", "talents", "legacy", "racials"])
+    ap.add_argument("cmd", choices=["spell", "item", "talents", "legacy", "racials"])
     ap.add_argument("arg", nargs="?")
     ap.add_argument("--version")
     ap.add_argument("--write", action="store_true")
@@ -495,6 +562,10 @@ def main():
         if not a.arg:
             ap.error("spell needs a name or id")
         return cmd_spell(s, a.arg)
+    if a.cmd == "item":
+        if not a.arg:
+            ap.error('item needs a name or id; separate several with ";"')
+        return cmd_item(s, a.arg)
     if a.cmd == "talents":
         return cmd_talents(s, (a.arg or "all").lower(), a.write)
     if a.cmd == "legacy":

@@ -111,15 +111,16 @@
     "12/34/5": {
       "hit_from_talents": 5,
       "standard": false,
-      "standard_build": "17/34/0 (Method, Timesaver) or 17/33/1 (Wowhead, classicwowforever.com)",
+      "standard_build": "17/34/0 (Icy Veins, Method, Timesaver) or 17/33/1 (Wowhead, classicwowforever.com)",
       "changed_points": "5 points moved out of Elemental (Reverberation 3, Trial by Fire 2) into Restoration (Tidal Focus 5)",
-      "reason": "Tidal Focus 5/5 gives 5% hit, so only 3% is needed from gear while the player is short of hit. The guides back the direction, not this exact split: Wowhead's author says to move points into Tidal Focus below 8% hit, Method publishes 11/32/8 and Timesaver 17/26/8 with Tidal Focus 5/5 for low hit. RankedBoost is reported to show 12/34/5 itself, read through a summary only and not verified. Not simmed.",
+      "reason": "Tidal Focus 5/5 gives 5% hit, so only 3% is needed from gear while the player is short of hit. The guides back the direction, not this exact split: Wowhead's author says to move points into Tidal Focus below 8% hit, Method publishes 11/32/8 and Timesaver 17/26/8 with Tidal Focus 5/5 for low hit. RankedBoost is reported to show 12/34/5 itself, read through a summary only and not verified. Icy Veins goes the other way: for low hit it moves only the 2 Improved Ghost Wolf points to Tidal Focus, and does not recommend even that unless hit is badly short. Not simmed.",
       "flips_back_when": "gear alone gives 8% hit, or a sim shows the 5 Elemental points are worth more than the hit they replace"
     },
     "17/34/0": {
       "hit_from_talents": 0,
       "standard": true,
       "published_by": [
+        "Icy Veins (7 Dec 2026)",
         "Method (3 Dec 2026)",
         "Timesaver (16 Dec 2026)"
       ]
@@ -135,7 +136,7 @@
     }
   },
   "published": {
-    "collected": "2026-12-26",
+    "collected": "2026-12-30",
     "must_read": [
       "Icy Veins",
       "Wowhead"
@@ -143,8 +144,11 @@
     "sources": [
       {
         "name": "Icy Veins",
-        "read": "not read: every page returned HTTP 403 on 26 Dec 2026",
-        "url": "https://www.icy-veins.com/wow-forever/enhancement-shaman-melee-dps-pve-gear-best-in-slot"
+        "read": "direct, in the maintainer's own Chrome on 30 Dec 2026 (automated fetches get HTTP 403)",
+        "date": "2026-12-17",
+        "url": "https://www.icy-veins.com/wow-forever/enhancement-shaman-melee-dps-pve-gear-best-in-slot",
+        "build": "17/34/0",
+        "note": "Gear page 17 Dec, talents and stats pages 7 Dec 2026, by Wordup. Also has an Affordable list, which includes Channeler's Ring, Arcanoweave Cloak, Blackstone Ring and Bloodmail Boots. Feet: the page names the Alliance PvP boots (Premier Knight-Champion's Scalemail Boots); the Horde version with the same stats is recorded here."
       },
       {
         "name": "Wowhead",
@@ -201,6 +205,10 @@
     "slots": {
       "Head": [
         {
+          "source": "Icy Veins",
+          "pick": "Face of The Five Thunders"
+        },
+        {
           "source": "Wowhead",
           "pick": "Black Dragonscale Helm"
         },
@@ -214,6 +222,10 @@
         }
       ],
       "Neck": [
+        {
+          "source": "Icy Veins",
+          "pick": "Nacreous Shell Necklace"
+        },
         {
           "source": "Wowhead",
           "pick": "Nacreous Shell Necklace"
@@ -229,6 +241,10 @@
       ],
       "Shoulders": [
         {
+          "source": "Icy Veins",
+          "pick": "Pauldrons of The Five Thunders"
+        },
+        {
           "source": "Wowhead",
           "pick": "Spaulders of The Five Thunders"
         },
@@ -242,6 +258,10 @@
         }
       ],
       "Back": [
+        {
+          "source": "Icy Veins",
+          "pick": "Arcanoweave Cloak"
+        },
         {
           "source": "Wowhead",
           "pick": "Arcanoweave Cloak"
@@ -257,6 +277,10 @@
       ],
       "Chest": [
         {
+          "source": "Icy Veins",
+          "pick": "Chain of The Five Thunders"
+        },
+        {
           "source": "Wowhead",
           "pick": "Chain of The Five Thunders"
         },
@@ -270,6 +294,10 @@
         }
       ],
       "Wrist": [
+        {
+          "source": "Icy Veins",
+          "pick": "Bands of The Five Thunders"
+        },
         {
           "source": "Wowhead",
           "pick": "Bands of The Five Thunders"
@@ -285,6 +313,10 @@
       ],
       "Hands": [
         {
+          "source": "Icy Veins",
+          "pick": "Gauntlets of The Five Thunders"
+        },
+        {
           "source": "Wowhead",
           "pick": "Gauntlets of The Five Thunders"
         },
@@ -298,6 +330,10 @@
         }
       ],
       "Waist": [
+        {
+          "source": "Icy Veins",
+          "pick": "Girdle of The Five Thunders"
+        },
         {
           "source": "Wowhead",
           "pick": "Girdle of The Five Thunders"
@@ -313,6 +349,10 @@
       ],
       "Legs": [
         {
+          "source": "Icy Veins",
+          "pick": "Ironfeather Leggings"
+        },
+        {
           "source": "Wowhead",
           "pick": "Ironfeather Leggings"
         },
@@ -327,6 +367,10 @@
       ],
       "Feet": [
         {
+          "source": "Icy Veins",
+          "pick": "Premier Centurion's Mail Boots"
+        },
+        {
           "source": "Wowhead",
           "pick": "Treads of The Five Thunders"
         },
@@ -340,6 +384,13 @@
         }
       ],
       "Ring": [
+        {
+          "source": "Icy Veins",
+          "pick": [
+            "Don Julio's Band",
+            "Channeler's Ring"
+          ]
+        },
         {
           "source": "Wowhead",
           "pick": [
@@ -364,6 +415,13 @@
       ],
       "Trinket": [
         {
+          "source": "Icy Veins",
+          "pick": [
+            "Blackhand's Breadth",
+            "Heart of Wyrmthalak"
+          ]
+        },
+        {
           "source": "Wowhead",
           "pick": [
             "Heart of Wyrmthalak",
@@ -387,6 +445,10 @@
       ],
       "Weapon": [
         {
+          "source": "Icy Veins",
+          "pick": "The Unstoppable Force"
+        },
+        {
           "source": "Wowhead",
           "pick": "The Unstoppable Force"
         },
@@ -400,6 +462,10 @@
         }
       ],
       "Relic": [
+        {
+          "source": "Icy Veins",
+          "pick": "Totem of the Maelstrom"
+        },
         {
           "source": "Wowhead",
           "pick": "Totem of the Maelstrom"
@@ -420,7 +486,7 @@
     {
       "code": "B3",
       "build": "12/34/5",
-      "reason": "The target table is the published pre-raid list. Wowhead, Method and classicwowforever.com all list Channeler's Ring with Don Julio's Band, for builds with 0 or 1% hit from talents. At 12/34/5, once Cloak, Girdle, Don Julio's Band and Channeler's Ring are all worn, 1% hit is over the cap and Painweaver Band scores 8.4 EP higher, which is inside the tie band. The published ring stays because the gap is a tie, it is a real upgrade until the other three hit pieces are worn, and it is needed at the published builds.",
+      "reason": "The target table is the published pre-raid list. Icy Veins, Wowhead, Method and classicwowforever.com all list Channeler's Ring with Don Julio's Band, for builds with 0 or 1% hit from talents. At 12/34/5, once Cloak, Girdle, Don Julio's Band and Channeler's Ring are all worn, 1% hit is over the cap and Painweaver Band scores 8.4 EP higher, which is inside the tie band. The published ring stays because the gap is a tie, it is a real upgrade until the other three hit pieces are worn, and it is needed at the published builds.",
       "revisit_when": "a sim or a guide for a 5/5 Tidal Focus build names a different second ring, or the gap grows past the tie band."
     }
   ],
@@ -430,9 +496,9 @@
       "ours": "12/34/5",
       "settle": "a sim of the three builds on the member's own gear, or gear that gives 8% hit without talents",
       "cases": {
-        "17/34/0": "Published by Method and Timesaver. Keeps Improved Stormstrike 2/2 and all 17 Elemental points. Every point of hit has to come from gear, and pre-raid gear tops out at 7%.",
+        "17/34/0": "Published by Icy Veins, Method and Timesaver. Icy Veins runs Ancestral Knowledge 5/5 and Elemental Weapons 1/3 and says either split works. Keeps Improved Stormstrike 2/2 and all 17 Elemental points. Every point of hit has to come from gear, and pre-raid gear tops out at 7%.",
         "17/33/1": "Published by Wowhead and classicwowforever.com. One Improved Stormstrike point moves to Tidal Focus for 1% hit, and the best pre-raid set then reaches exactly 8%. That set swaps in Nacreous Shell Necklace, Blademaster Leggings and Bloodmail Boots, with the Face to keep the set bonus.",
-        "12/34/5": "Not any guide's raid build. Tidal Focus 5/5 gives 5% hit, so three hit pieces reach 8% and the helm, neck, legs and boots can be the higher-scoring non-hit ones. Gives up Reverberation 3 and Trial by Fire 2. Not simmed."
+        "12/34/5": "Not any guide's raid build; Icy Veins moves at most 2 points (Improved Ghost Wolf) to Tidal Focus. Tidal Focus 5/5 gives 5% hit, so three hit pieces reach 8% and the helm, neck, legs and boots can be the higher-scoring non-hit ones. Gives up Reverberation 3 and Trial by Fire 2. Not simmed."
       }
     },
     {
@@ -440,8 +506,8 @@
       "ours": "Black Dragonscale Helm",
       "settle": "which boots are worn: with Treads the helm, with non-set boots the Face",
       "cases": {
-        "Black Dragonscale Helm": "Wowhead's pick. +38 Int, +21 Agi, 1% crit scores 157.9 against the Face's 134.3. With six Five Thunders pieces already worn elsewhere it is 23.6 EP ahead at 12/34/5.",
-        "Face of The Five Thunders": "Method's and classicwowforever.com's pick; 0.9 DPS ahead in classicwowforever.com's sim. It counts as a set piece, so it keeps the six-piece bonus when the boots are not Treads. Ahead by 10.9 EP at 17/34/0 and 17/33/1 in our check."
+        "Black Dragonscale Helm": "Wowhead's pick; Icy Veins lists it next after the Face. +38 Int, +21 Agi, 1% crit scores 157.9 against the Face's 134.3. With six Five Thunders pieces already worn elsewhere it is 23.6 EP ahead at 12/34/5.",
+        "Face of The Five Thunders": "Icy Veins', Method's and classicwowforever.com's pick; 0.9 DPS ahead in classicwowforever.com's sim. It counts as a set piece, so it keeps the six-piece bonus when the boots are not Treads. Ahead by 10.9 EP at 17/34/0 and 17/33/1 in our check."
       }
     },
     {
@@ -450,25 +516,25 @@
       "settle": "total hit: at 8% without the neck, Mark; below that, Nacreous",
       "cases": {
         "Mark of Fordring": "Method's and classicwowforever.com's pick. +26 AP and 1% crit, 66.7 EP. Ahead by 35.6 EP at 12/34/5, where the necklace's hit would be over the cap.",
-        "Nacreous Shell Necklace": "Wowhead's pick. Its 1% hit makes it 108.1 EP while hit is short: ahead by 41.4 EP at 17/34/0 and 17/33/1."
+        "Nacreous Shell Necklace": "Icy Veins' and Wowhead's pick. Its 1% hit makes it 108.1 EP while hit is short: ahead by 41.4 EP at 17/34/0 and 17/33/1."
       }
     },
     {
       "slot": "Shoulders",
       "ours": "Spaulders of The Five Thunders",
-      "settle": "an in-game tooltip of the Spaulders, and a check of the name on classicwowforever.com's page",
+      "settle": "an in-game tooltip of the Spaulders, read at the quest giver before choosing the part 3 reward: with 1% Expertise the Spaulders, without it the Pauldrons",
       "cases": {
         "Spaulders of The Five Thunders": "Wowhead's and Method's pick. Stats on file, 108.4 EP with 1% Expertise.",
-        "Pauldrons of The Five Thunders": "classicwowforever.com's pick, 1.8 DPS ahead of the Spaulders in its sim: a tie. The client's item table has it as the Spirit version (+10 Str, +11 Int, +11 Sta, +10 Spi, +12 spell damage), which scores 64.2 EP here, 44.2 behind. The two results disagree, and the name came through a page summary."
+        "Pauldrons of The Five Thunders": "Icy Veins' pick (its page labels it the Elemental version) and classicwowforever.com's, 1.8 DPS ahead of the Spaulders in the latter's sim: a tie. The client's item table has it as the Spirit version (+10 Str, +11 Int, +11 Sta, +10 Spi, +12 spell damage), which scores 64.2 EP here, 44.2 behind. The results disagree. The Spaulders' 1% Expertise rests on fan databases alone; without it they score 58.2 and the Pauldrons win."
       }
     },
     {
       "slot": "Hands",
       "ours": "Fists of The Five Thunders",
-      "settle": "an in-game tooltip of the Fists, to confirm the 1% crit that puts it ahead",
+      "settle": "a sim: the Fists' 1% crit is confirmed and puts them ahead on every weight set here, against two guides that pick the Gauntlets",
       "cases": {
-        "Fists of The Five Thunders": "Method's and classicwowforever.com's pick. Stats on file, 96.0 EP with 1% crit.",
-        "Gauntlets of The Five Thunders": "Wowhead's pick, read on the page. The client's item table has it as the mana version (+9 Str, +14 Int, +12 Sta, +12 spell damage, 4 mp5, no crit): 68.6 EP, 27.4 behind the Fists."
+        "Fists of The Five Thunders": "Method's and classicwowforever.com's pick. 96.0 EP. The 1% crit is confirmed on a member's worn pair, 30 Dec 2026.",
+        "Gauntlets of The Five Thunders": "Icy Veins' and Wowhead's pick, both read on the page. The client's item table has it as the mana version (+9 Str, +14 Int, +12 Sta, +12 spell damage, 4 mp5, no crit): 68.6 EP, 27.4 behind the Fists."
       }
     },
     {
@@ -476,7 +542,7 @@
       "ours": "Ironfeather Leggings",
       "settle": "nothing needs settling: it is a tie, so keep whichever is owned",
       "cases": {
-        "Ironfeather Leggings": "Wowhead's and classicwowforever.com's pick. +18 Int, +38 spell damage, 1% crit, 137.3 EP. Ahead by 2.0 EP on SixtySim's weights and 0.9 on wowhandbook's, where Intellect is worth slightly more than Strength.",
+        "Ironfeather Leggings": "Icy Veins', Wowhead's and classicwowforever.com's pick. Icy Veins says to craft whichever of the two is cheaper. +18 Int, +38 spell damage, 1% crit, 137.3 EP. Ahead by 2.0 EP on SixtySim's weights and 0.9 on wowhandbook's, where Intellect is worth slightly more than Strength.",
         "Pristine Scorpid Leggings": "Method's pick, and Timesaver's. From the client's item table: +18 Str, +38 spell damage, 1% crit, 137.3 EP. Equal to Ironfeather on our weights; the only difference is Strength in place of Intellect."
       }
     },
@@ -485,8 +551,9 @@
       "ours": "Treads of The Five Thunders",
       "settle": "the build and the hit from other slots: below 8% hit without the boots, Bloodmail; at 8% with six set pieces, Treads",
       "cases": {
-        "Treads of The Five Thunders": "Wowhead's pick. The sixth Five Thunders piece (+23 spell damage at six) and 72.3 EP on its own. Best in a finished 12/34/5 set, where Bloodmail's hit is over the cap: 52.2 EP ahead there.",
-        "Bloodmail Boots": "Method's and classicwowforever.com's pick, and also Timesaver's and RankedBoost's. In-game tooltip: +9 Str, +8 Agi, +10 Sta, +10 Int, 1% hit. Worth 131.6 EP while the hit is usable: the best boots at 17/34/0 and 17/33/1, 13.8 EP ahead of Windreaver Greaves and 59.3 ahead of Treads."
+        "Treads of The Five Thunders": "Wowhead's pick; Icy Veins lists them last of its five. The sixth Five Thunders piece (+23 spell damage at six) and 72.3 EP on its own. Best in a finished 12/34/5 set, where Bloodmail's hit is over the cap: 52.2 EP ahead there.",
+        "Bloodmail Boots": "Method's and classicwowforever.com's pick, and also Timesaver's and RankedBoost's. In-game tooltip: +9 Str, +8 Agi, +10 Sta, +10 Int, 1% hit. Worth 131.6 EP while the hit is usable: the best boots at 17/34/0 and 17/33/1, 13.8 EP ahead of Windreaver Greaves and 59.3 ahead of Treads.",
+        "Premier Centurion's Mail Boots": "Icy Veins' pick (PvP boots; its page shows the Alliance name). +22 Sta, +10 Int, +10 spell damage, 1% crit, Ghost Wolf 15% faster. 77.7 EP with no hit and no set piece, so behind Bloodmail while hit is usable and behind Treads once they complete six set pieces."
       }
     },
     {
@@ -494,7 +561,7 @@
       "ours": "Channeler's Ring",
       "settle": "whether Cloak, Girdle and Don Julio's Band are all worn at 12/34/5",
       "cases": {
-        "Channeler's Ring": "With Don Julio's Band, the pick of all three guides. 121.3 EP while its 1% hit is usable, which is every case except a finished 12/34/5 set.",
+        "Channeler's Ring": "With Don Julio's Band, the pick of all four guides, and on Icy Veins' Affordable list too. 121.3 EP while its 1% hit is usable, which is every case except a finished 12/34/5 set.",
         "Painweaver Band": "No guide's first pick; Method lists it as the cheaper option. In a finished 12/34/5 set the fourth point of hit is over the cap and it scores 52.7 against 44.3: 8.4 EP ahead, a tie."
       }
     },
@@ -503,7 +570,7 @@
       "ours": "Blackhand's Breadth",
       "settle": "a sim that compares the two; trinkets are not scored with weights",
       "cases": {
-        "Blackhand's Breadth": "Wowhead's and classicwowforever.com's pick beside Heart of Wyrmthalak. 1% crit always on, plus a Use effect; a quest reward.",
+        "Blackhand's Breadth": "Icy Veins', Wowhead's and classicwowforever.com's pick beside Heart of Wyrmthalak. 1% crit always on, plus a Use effect; a quest reward.",
         "Hand of Justice": "Method's pick beside Heart of Wyrmthalak. Wowhead's tooltip: +12 AP, and a Chance effect (1% on a melee hit to gain 1 extra attack). classicwowforever.com's sim has it 2.8 DPS behind Heart of Wyrmthalak. Trinkets are not scored with weights here."
       }
     },
@@ -512,7 +579,7 @@
       "ours": "Totem of the Maelstrom",
       "settle": "a sim on the current build",
       "cases": {
-        "Totem of the Maelstrom": "Wowhead's pick. Lightning Bolt can also trigger Maelstrom Weapon, at half the chance. classicwowforever.com's own sim puts it 5.7 DPS above the totem that site lists.",
+        "Totem of the Maelstrom": "Icy Veins' and Wowhead's pick. Lightning Bolt can also trigger Maelstrom Weapon, at half the chance. classicwowforever.com's own sim puts it 5.7 DPS above the totem that site lists.",
         "Totem of Rage": "Method's and classicwowforever.com's pick. Shocks deal 2% more damage, always on. Method's page predates the 7 and 15 Dec class changes. Relics are not scored with weights here."
       }
     }
