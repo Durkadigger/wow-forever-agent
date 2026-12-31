@@ -176,6 +176,27 @@ What each button adds [T5 sim-sixtysim 2026-12-26]: Stormstrike 126 DPS, Earth S
 ## Consumables
 Sim gains [T5 sim-sixtysim 2026-12-25]: Flask of Supreme Power 50 DPS, Juju Power 16, Major Mana Potion 15, Elemental Sharpening Stone 12, Greater Arcane Elixir 12, Smoked Desert Dumplings 10, Juju Might 9.5, Demonic Rune 8. Sharpening stones work alongside Windfury Weapon. World buffs do nothing inside raids. Exact stacking rules are not confirmed.
 
+## Health options
+Stamina gives 15 health per point above the first 20 since 1 Dec [T1 blizz-forum 2026-12-01]. Two armory readings of one member agree: 19 more Stamina, 285 more health [T2 in-game 2026-12-31]. The checker scores Stamina as 0, so weigh health separately. Effects are from the client's tables [T2 wago 2026-12-31 b:1.60.1.71619]. Prices are Auction House, US Normal Horde, from goldcap.gg [T5 fan-itemdb 2026-12-31].
+
+| Option | Effect | Health | Price or source |
+|---|---|---|---|
+| Elixir of Greater Fortitude | Use: +400 maximum health for 1 hr | 400 | About 35s. Alchemy |
+| Elixir of Brute Force | Use: +18 Str and +18 Sta for 1 hr | 270 | About 1g 25s |
+| Rumsey Rum Black Label | Use: +15 Sta for 15 min | 225 | About 28s |
+| Prowler Steak (food) | Use: +25 Str and +10 Sta for 15 min | 150 | No Horde price found; source not recorded |
+| Dirge's Kickin' Chimaerok Chops (food) | Use: +25 Sta for 15 min | 375 | Not recorded |
+| Flask of the Titans | Use: +1,200 maximum health for 2 hr | 1,200 | About 16g 50s |
+| Flask of Natural Precision | Use: +30 Sta for 2 hr. In Mount Hyjal, Hyjal Summit and Barrow Deeps also 2% less chance to be dodged or parried | 450 | About 27g 45s |
+| Flask of Natural Aggression | Use: +30 Sta for 2 hr. In the same three zones also 2% crit | 450 | About 37g 60s |
+| Lesser Arcanum of Constitution (head or legs) | +150 health | 150 | Quest from Mathredis Firestar, Burning Steppes (65.0, 23.6): 30g, Libram of Constitution (about 1g 50s), Black Diamond, Lung Juice Cocktail, 4 Night Dragon's Breath [T5 fan-itemdb 2026-12-31] |
+| Superior Stamina (wrist) | +9 Sta | 135 | Enchanting |
+| Greater Stamina (feet) | +7 Sta | 105 | Enchanting |
+| Power Word: Fortitude, top rank | +70 Sta for 1 hr | 1,050 | A Priest in the raid |
+
+- One flask at a time [T2 wago 2026-12-31 b:1.60.1.71619]. A flask of Natural Accuracy (2% hit) and one of Natural Swiftness (2% haste) also exist [T2 wago 2026-12-31 b:1.60.1.71619].
+- Which elixirs, rum and food stack with each other is not confirmed. Try them one at a time and watch the buff bar.
+
 ## Two Shamans in a 10-player raid
 - Windfury, Grace of Air, Strength of Earth and Flametongue Totems are raid-wide, and Grace of Air stacks with Windfury [T1 blizz-forum 2026-10-16].
 - Mana Spring, Mana Tide, Healing Stream, Tremor and Stoneskin reach only the Shaman's own group. Two of the same totem do not stack [T5 fan-conquestcapped 2026-12-26].

@@ -323,3 +323,7 @@ Sources: `session-2026-09-23-paladin-beta.md`, a file the maintainer had another
 - **What it changes.** No target changed. Raid build 17/34/0; it does not back moving 5 points to Tidal Focus. Hands and shoulders are now two guides against two. Feet has a new option, Premier Centurion's Mail Boots [T2 wago 2026-12-26 b:1.60.1.71619].
 - **Confirmed.** Bands, Fists and Girdle stats, and the 2 to 6 piece Five Thunders bonuses with the Strength pieces, from Blizzard's armory page [T2 in-game 2026-12-30]. The 3-piece bonus (8 mana per 5 sec) was not on file.
 - **Still open.** The Spaulders' 1% Expertise: read the tooltip before choosing the Tier 0.5 part 3 shoulder reward.
+
+## 2026-12-31 — health options for Enhancement
+- **`gear/shaman-enhancement-60.md`, new Health options section.** Consumables, enchants and raid buffs that add health, with the health each gives at 15 per Stamina [T1 blizz-forum 2026-12-01] [T2 wago 2026-12-31 b:1.60.1.71619], and US Normal Horde prices [T5 fan-itemdb 2026-12-31]. Stacking between elixirs is not confirmed. No item, target or build changed.
+- **`sources.md`.** goldcap.gg added to `fan-itemdb` for Auction House prices.
