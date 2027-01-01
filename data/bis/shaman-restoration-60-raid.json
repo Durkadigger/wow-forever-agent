@@ -1,0 +1,331 @@
+{
+  "_doc": "Profile for scripts/bis_check.py. Restoration Shaman, level 60, Phase 1 raid gear (Barrow Deeps, Hyjal Summit, Onyxia). Same weights and rules as shaman-restoration-60.json: healing points, not simmed, hit cap 0 because heals do not use hit. Keep this file and knowledge/gear/shaman-restoration-60-raid.md in step.",
+  "spec": "Restoration Shaman 60, Phase 1 raid",
+  "gear_file": "knowledge/gear/shaman-restoration-60-raid.md",
+  "checked_on": "2026-12-31",
+  "weights_checked": "2026-12-31",
+  "items_checked": "2026-12-31",
+  "last_spec_change": "2026-12-23",
+  "last_item_change": "2026-12-23",
+  "caps": {
+    "hit": 0,
+    "exp": 0
+  },
+  "tie_ep": 10,
+  "dps_per_ep": 0,
+  "weights": {
+    "default": {
+      "source": "More healing: Healing Power alone. First in the stat order of Wowhead, Icy Veins, Method, wowhandbook, ForeverSpec and Timesaver. Not a sim.",
+      "date": "2026-12-31",
+      "values": {
+        "heal": 1
+      }
+    },
+    "more mana (wowhandbook)": {
+      "source": "https://wowhandbook.com/classes/shaman/stat-priority/ Restoration Shaman Stat Weights, page dated 2026-12-31",
+      "date": "2026-12-31",
+      "values": {
+        "heal": 1,
+        "mp5": 1.79,
+        "int": 1.51,
+        "spi": 0.72,
+        "crit": 5.8,
+        "sta": 0.1
+      }
+    }
+  },
+  "unscored_stats": [
+    "int",
+    "spi",
+    "sta",
+    "mp5",
+    "crit",
+    "sp",
+    "hit",
+    "str",
+    "agi",
+    "armor",
+    "res_fire",
+    "res_nature",
+    "res_frost",
+    "res_shadow",
+    "res_arcane",
+    "haste"
+  ],
+  "no_weight_slots": [
+    "Weapon",
+    "Trinket",
+    "Relic"
+  ],
+  "sets": [
+    {
+      "name": "The Spiritcaller",
+      "match": "Spiritcaller",
+      "bonuses": [
+        {
+          "pieces": 2,
+          "stats": {
+            "spi": 10
+          }
+        },
+        {
+          "pieces": 4,
+          "stats": {
+            "heal": 26,
+            "sp": 9
+          }
+        }
+      ],
+      "note": "3 pieces: beneficial Fire and Water totems reach 10 yards further. 5 pieces: Riptide cooldown 1 sec shorter. Wowhead set tooltip, 31 Dec 2026."
+    }
+  ],
+  "targets_for": "0/10/41",
+  "builds": {
+    "0/10/41": {
+      "hit_from_talents": 0,
+      "standard": true,
+      "published_by": [
+        "Icy Veins"
+      ],
+      "note": "Tidal Focus 5/5 gives 5% hit, which heals do not use. Wowhead's talent page was not read."
+    }
+  },
+  "published": {
+    "collected": "2026-12-31",
+    "must_read": [
+      "Icy Veins",
+      "Wowhead"
+    ],
+    "sources": [
+      {
+        "name": "Wowhead",
+        "read": "direct",
+        "date": "2026-12-31",
+        "url": "https://www.wowhead.com/forever/guide/classes/shaman/restoration/bis-gear",
+        "note": "Woah, updated 27 Dec 2026. Phase 1 BiS tab and the per-slot rank tables. Hood of Twisted Renewal is marked BiS beside the Circlet."
+      },
+      {
+        "name": "Icy Veins",
+        "read": "direct, in a member's browser",
+        "date": "2026-12-31",
+        "url": "https://www.icy-veins.com/wow-forever/restoration-shaman-healer-pve-gear-best-in-slot",
+        "build": "0/10/41",
+        "note": "Seksixeny, updated 28 Dec 2026. Full Raid Best in Slot list. Method's page (3 Dec) lists no raid drops and is left out."
+      }
+    ],
+    "slots": {
+      "Weapon": [
+        {
+          "source": "Wowhead",
+          "pick": "Gallowsbough"
+        },
+        {
+          "source": "Icy Veins",
+          "pick": "Gallowsbough"
+        }
+      ],
+      "Head": [
+        {
+          "source": "Wowhead",
+          "pick": [
+            "Circlet of Preserved Moments",
+            "Hood of Twisted Renewal"
+          ]
+        },
+        {
+          "source": "Icy Veins",
+          "pick": "Circlet of Preserved Moments"
+        }
+      ],
+      "Neck": [
+        {
+          "source": "Wowhead",
+          "pick": "Umbrinoth's Heart"
+        },
+        {
+          "source": "Icy Veins",
+          "pick": "Umbrinoth's Heart"
+        }
+      ],
+      "Shoulders": [
+        {
+          "source": "Wowhead",
+          "pick": "Final Bloom Spaulders"
+        },
+        {
+          "source": "Icy Veins",
+          "pick": "Final Bloom Spaulders"
+        }
+      ],
+      "Back": [
+        {
+          "source": "Wowhead",
+          "pick": "Shroud of Vitality"
+        },
+        {
+          "source": "Icy Veins",
+          "pick": "Shroud of Vitality"
+        }
+      ],
+      "Chest": [
+        {
+          "source": "Wowhead",
+          "pick": "Gloomhide Chestguard"
+        },
+        {
+          "source": "Icy Veins",
+          "pick": "Gloomhide Chestguard"
+        }
+      ],
+      "Wrist": [
+        {
+          "source": "Wowhead",
+          "pick": "Shackles of Lost Sisters"
+        },
+        {
+          "source": "Icy Veins",
+          "pick": "Shackles of Lost Sisters"
+        }
+      ],
+      "Hands": [
+        {
+          "source": "Wowhead",
+          "pick": "Hands of the Ancestors"
+        },
+        {
+          "source": "Icy Veins",
+          "pick": "Hands of the Ancestors"
+        }
+      ],
+      "Waist": [
+        {
+          "source": "Wowhead",
+          "pick": "Belt of Restorative Gales"
+        },
+        {
+          "source": "Icy Veins",
+          "pick": "Belt of Restorative Gales"
+        }
+      ],
+      "Legs": [
+        {
+          "source": "Wowhead",
+          "pick": "Chaps of Faded Reverie"
+        },
+        {
+          "source": "Icy Veins",
+          "pick": "Chaps of Faded Reverie"
+        }
+      ],
+      "Feet": [
+        {
+          "source": "Wowhead",
+          "pick": "Footpads of the Sisterhood"
+        },
+        {
+          "source": "Icy Veins",
+          "pick": "Footpads of the Sisterhood"
+        }
+      ],
+      "Ring": [
+        {
+          "source": "Wowhead",
+          "pick": [
+            "Astraea's Promise",
+            "Warden's Signet of Resolve"
+          ]
+        },
+        {
+          "source": "Icy Veins",
+          "pick": [
+            "Astraea's Promise",
+            "Warden's Signet of Resolve"
+          ]
+        }
+      ],
+      "Trinket": [
+        {
+          "source": "Wowhead",
+          "pick": [
+            "Serenity Field",
+            "Second Wind"
+          ]
+        },
+        {
+          "source": "Icy Veins",
+          "pick": [
+            "Serenity Field",
+            "Second Wind"
+          ]
+        }
+      ],
+      "Relic": [
+        {
+          "source": "Wowhead",
+          "pick": "Polished Driftwood Icon"
+        },
+        {
+          "source": "Icy Veins",
+          "pick": "Polished Driftwood Icon"
+        }
+      ]
+    }
+  },
+  "deviations": [
+    {
+      "slot": "Relic",
+      "reason": "Polished Driftwood Icon binds when picked up and is made by Enchanting, so a Shaman without Enchanting cannot have it. Totem of Sustaining is the second relic on Wowhead's list.",
+      "flips_back_when": "The member takes up Enchanting, or the Icon turns out to be tradeable."
+    }
+  ],
+  "accepted": [],
+  "debates": [
+    {
+      "slot": "Head",
+      "ours": "Circlet of Preserved Moments",
+      "settle": "whether mana or healing runs out first.",
+      "cases": {
+        "Circlet of Preserved Moments": "+86 healing and +26 Int. Both guides. Del'lynar Songwood, Barrow Deeps, 5.0%.",
+        "Hood of Twisted Renewal": "+29 healing with 2% crit, +22 Int and +16 Spi. Wowhead marks it equal best. 57 healing behind the Circlet; it wins on the mana weights. Ancient of Decay, Hyjal Summit, 10.9%."
+      }
+    },
+    {
+      "slot": "Weapon",
+      "ours": "Gallowsbough",
+      "settle": "a one-hand healing enchant near +55 being available in Phase 1. Its formula was not checked.",
+      "cases": {
+        "Gallowsbough": "+184 healing, +32 Int, 1.5% crit, and it takes Mighty Healing Power (+100): 284 healing. Both guides' list. Khalith the Dreadspinner, Barrow Deeps, 11.7%.",
+        "Matron's Call": "+184 healing in one hand, with a Chance effect that calls a whelpling. With Lei of the Lifegiver: 221 healing and 5 mp5 before enchants. The only Onyxia drop on either guide's list, 9.5%.",
+        "Fang of the Forlorn": "+184 healing in one hand, +18 more in Snowy areas. Wowhead's other one-hand pick. Elder Minderel, Hyjal Summit, 11.4%.",
+        "Taldramir, the Whispering Wood": "Legendary staff: +188 healing, +40 Int and a Chance heal over time. Wowhead's alternative. A long quest line that starts from a Nythus drop."
+      }
+    },
+    {
+      "slot": "Back",
+      "ours": "Shroud of Vitality",
+      "settle": "whether mana or healing runs out first. On healing alone the pre-raid cloak is 5 ahead.",
+      "cases": {
+        "Shroud of Vitality": "+37 healing, +15 Spi, +8 Sta, +7 Int. Both guides' raid pick; it wins on the mana weights. Elder Minderel, Hyjal Summit, 11.4%.",
+        "Hide of the Wild": "+42 healing, +10 Int, +8 Sta. The pre-raid cloak, 5 healing ahead of the Shroud. A healer who owns it loses nothing by passing the Shroud to someone else."
+      }
+    },
+    {
+      "slot": "Ring",
+      "ours": "Warden's Signet of Resolve",
+      "settle": "nothing open: both guides list the Signet. The Hyjal ring is the faster one to get.",
+      "cases": {
+        "Warden's Signet of Resolve": "+39 healing, +15 Spi. Both guides. Needs Exalted with The Watchers.",
+        "Darkened Apotheosis Signet": "+40 healing, +9 Int, and Fear is 5% less likely to land. One point more healing than the Signet and a 15.5% drop from Valdrus Blackthorne, so it is the likelier ring to have first."
+      }
+    },
+    {
+      "slot": "Relic",
+      "ours": "Totem of Sustaining",
+      "settle": "Enchanting. The Icon cannot be traded.",
+      "cases": {
+        "Totem of Sustaining": "One more Water Shield charge. Wowhead's second pick, and a Shaman can get it without a profession.",
+        "Polished Driftwood Icon": "8% of mana regeneration continues while casting. First pick of both guides, but it binds when picked up and is made by Enchanting."
+      }
+    }
+  ]
+}

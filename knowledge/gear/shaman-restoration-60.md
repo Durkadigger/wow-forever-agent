@@ -46,7 +46,7 @@ Two profiles, as `docs/bis-method.md` asks for a healer. Neither is a sim.
 | Head | Living Crown | +18 Int, +14 Spi, +73 healing, +25 spell damage | Leatherworking, binds when equipped. Auction House 284g 99s [T5 fan-itemdb 2026-12-31] [T2 wowhead-forever 2026-12-31 b:1.60.1.71619] |
 | Neck | Animated Chain Necklace | +8 Sta, +7 Spi, +33 healing, +11 spell damage | Ramstein the Gorger, Stratholme, 10.9% |
 | Shoulders | Premier Linkmail Pauldrons | +19 Sta, +9 Int, +6 Spi, +15 healing, +5 spell damage | Blazik Fireclaw, Horde PvP vendor: 6,350 honor and 10 Arathi Basin Marks of Honor |
-| Back | Hide of the Wild | +10 Int, +8 Sta, +42 healing, +14 spell damage | Leatherworking, binds when equipped |
+| Back | Hide of the Wild | +10 Int, +8 Sta, +42 healing, +14 spell damage | Leatherworking, binds when equipped. Auction House 165g [T5 fan-itemdb 2026-12-31] [T2 wowhead-forever 2026-12-31 b:1.60.1.71619] |
 | Chest | Red Dragonscale Breastplate | +57 healing, +19 spell damage, +20 Fire Resistance | Leatherworking [T2 in-game 2026-12-31] |
 | Wrist | Loomguard Armbraces | +6 Sta, +7 Int, 3 mp5, +29 healing, +10 spell damage | Kirtonos the Herald, Scholomance |
 | Hands | Hands of the Exalted Herald | +13 Int, +12 Spi, +31 healing, +10 spell damage | Princess Moira Bronzebeard, Blackrock Depths, 22.1%. Cloth |
@@ -57,7 +57,7 @@ Two profiles, as `docs/bis-method.md` asks for a healer. Neither is a sim.
 | Ring 2 | Band of Mending | +7 Sta, +7 Int, +6 Spi, +31 healing, +10 spell damage | Sothos and Jarien's Heirlooms, Stratholme, 20.5% |
 | Trinket 1 | Serenity Field | +21 healing, +7 spell damage. Use: +72 Spi for 15 sec, 6 min cooldown | Pix Xizzix, Booty Bay: 125 Reals |
 | Trinket 2 | Second Wind | +15 healing, +5 spell damage. Use: restores 63 mana a second for 10 sec, doubled in Mountainous areas, 15 min cooldown | Golem Lord Argelmach, Blackrock Depths, 22.0% |
-| Relic | Totem of Sustaining | Water Shield has 1 more charge | Source not read [T2 in-game 2026-12-31] |
+| Relic | Totem of Sustaining | Water Shield has 1 more charge | Zone drop, Scholomance [T5 fan-wowheadguide 2026-12-31] [T2 in-game 2026-12-31] |
 
 - **Healing from this set:** see Whole-set check. The two Premier Linkmail pieces together give +29 healing and +15 spell power, counted as +44 healing.
 - **Honor:** the vendor's price is read from Wowhead's vendor data as 6,350 and 7,500 of the PvP currency plus ten battleground marks each. Confirm at the vendor before grinding for it.
@@ -68,27 +68,27 @@ Two profiles, as `docs/bis-method.md` asks for a healer. Neither is a sim.
 Run: `python scripts/bis_check.py --profile data/bis/shaman-restoration-60.json`. Healing is added over the fourteen scored slots; weapon, trinkets and relic are not scored with weights.
 
 - **The listed targets add to 497 healing** over those fourteen slots, set bonus included. With the staff (150), Serenity Field (21) and Second Wind (15) that is 683 from gear before enchants.
-- **The best set the checker finds is 7 higher**, by taking Legplates of the Chromatic Defier (44) over Padre's Trousers (37). That is inside the tie band, and the Legplates need a Chromatic Carapace, so the guides' legs stay as the target.
-- **On the mana weights two slots change** with the rest of the set held as listed: neck (Jeweled Amulet of Cainwyn) and chest (Tunic of The Five Thunders). Both are Method's picks and both are in the debates table.
-- **Without PvP:** Verdant Footpads with Living Shoulders give 69 healing over shoulders and feet against 74 for the two Premier Linkmail pieces. That is a tie.
+- **The best set the checker finds is 8 higher**: Legplates of the Chromatic Defier (44) over Padre's Trousers (37), and Mooncloth Shoulders with Verdant Footpads (75) over the two Premier Linkmail pieces (74). That is inside the tie band, and the Legplates need a Chromatic Carapace, so the guides' picks stay as the targets.
+- **On the mana weights four slots change:** neck (Jeweled Amulet of Cainwyn), chest (Tunic of The Five Thunders), shoulders (Mantle of The Five Thunders) and feet (Greaves of The Five Thunders). All four are on Method's lists and in the debates table.
+- **Without PvP:** Mooncloth Shoulders with Verdant Footpads give 75 healing over shoulders and feet against 74 for the two Premier Linkmail pieces, and Living Shoulders with Verdant Footpads give 69. Both are ties. The honor pieces carry 36 Stamina; Mooncloth Shoulders carry 9 and the Footpads none.
 - **Chest:** Red Dragonscale Breastplate has the most healing of the three chest options (57 against 40 and 37) and nothing else. Wowhead calls it as good as Robes of the Exalted.
 - **Thin slots:** back and wrist have two candidates each, so no third choice is given for them.
 
 ## Published guides (read 31 Dec 2026)
-All three were opened on the page: Wowhead (Woah, updated 27 Dec) [T5 fan-wowheadguide 2026-12-31], Icy Veins (Seksixeny, updated 28 Dec; read in a member's browser) [T5 fan-icyveins 2026-12-31] and Method [T5 fan-method 2026-12-31].
+All three were opened on the page: Wowhead (Woah, updated 27 Dec) [T5 fan-wowheadguide 2026-12-31], Icy Veins (Seksixeny, updated 28 Dec; read in a member's browser) [T5 fan-icyveins 2026-12-31] and Method (Finduz, last updated 3 Dec, before the raids opened) [T5 fan-method 2026-12-31]. Method prints two tables, "BiS gear" and "Pre-raid BiS"; neither has a raid drop on it. Both are shown, the BiS table first.
 
 | Slot | Wowhead | Icy Veins | Method |
 |---|---|---|---|
-| Weapon | Gift of the Elven Magi and Lei of the Lifegiver; Glowing Brightwood Staff as the two-hander | Gift of the Elven Magi and Lei of the Lifegiver | Gift of the Elven Magi and Lei of the Lifegiver |
-| Head | Living Crown | Living Crown | Living Crown |
-| Neck | Animated Chain Necklace | Animated Chain Necklace | Jeweled Amulet of Cainwyn |
+| Weapon | Gift of the Elven Magi and Lei of the Lifegiver; Glowing Brightwood Staff as the two-hander | Gift of the Elven Magi and Lei of the Lifegiver | Gift of the Elven Magi and Lei of the Lifegiver; pre-raid table Penelope's Rose as the off-hand |
+| Head | Living Crown | Living Crown | Living Crown; pre-raid table Crown of The Five Thunders |
+| Neck | Animated Chain Necklace | Animated Chain Necklace | Jeweled Amulet of Cainwyn; pre-raid table Tempest Talisman |
 | Shoulders | Premier Linkmail Pauldrons | Premier Linkmail Pauldrons | Mantle of The Five Thunders |
-| Back | Hide of the Wild | Hide of the Wild | Hide of the Wild |
+| Back | Hide of the Wild | Hide of the Wild | Hide of the Wild; pre-raid table Drape of Recovery |
 | Chest | Robes of the Exalted; Red Dragonscale Breastplate "just as good" | Robes of the Exalted | Tunic of The Five Thunders |
-| Wrist | Loomguard Armbraces | Loomguard Armbraces | Bracers of The Five Thunders |
+| Wrist | Loomguard Armbraces | Loomguard Armbraces | Bracers of The Five Thunders; pre-raid table Loomguard Armbraces |
 | Hands | Hands of the Exalted Herald | Hands of the Exalted Herald | Grasp of The Five Thunders |
 | Waist | Sash of Mercy | Sash of Mercy | Sash of The Five Thunders |
-| Legs | Padre's Trousers | Padre's Trousers | Legplates of the Chromatic Defier |
+| Legs | Padre's Trousers | Padre's Trousers | Legplates of the Chromatic Defier; pre-raid table Padre's Trousers |
 | Feet | Premier Linkmail Walkers | Premier Linkmail Walkers | Greaves of The Five Thunders |
 | Rings | Fordring's Seal, Band of Mending | Fordring's Seal, Band of Mending | Fordring's Seal, Band of Mending |
 | Trinkets | Serenity Field, Second Wind | Serenity Field, Second Wind | Serenity Field, Burst of Knowledge |
@@ -96,7 +96,7 @@ All three were opened on the page: Wowhead (Woah, updated 27 Dec) [T5 fan-wowhea
 
 - Icy Veins also prints a cheaper list: Bad Hat, Wisdom of the Timbermaw, Mooncloth Shoulders, Drape of Recovery, Ogreseer Tower Boots, Blessed Band of Light and Penelope's Rose in place of the harder pieces.
 - Wowhead's raid list for Phase 1: Circlet of Preserved Moments, Umbrinoth's Heart, Final Bloom Spaulders, Shroud of Vitality, Gloomhide Chestguard, Shackles of Lost Sisters, Hands of the Ancestors, Belt of Restorative Gales, Chaps of Faded Reverie, Footpads of the Sisterhood, Astraea's Promise, Warden's Signet of Resolve, Serenity Field, Second Wind, Gallowsbough.
-- Mooncloth Shoulders, Totem of Tides and most of the raid list have no tooltip on file here.
+- The raid list, with every boss and drop chance, is in `knowledge/gear/shaman-restoration-60-raid.md`.
 
 ### Where there is a debate: every option and the case for it
 Printed by `python scripts/bis_check.py --profile data/bis/shaman-restoration-60.json --debates-table`; the cases are kept in the profile.
@@ -106,45 +106,48 @@ Printed by `python scripts/bis_check.py --profile data/bis/shaman-restoration-60
 |---|---|---|---|
 | Weapon | Gift of the Elven Magi (dagger) | +6 Sta, +10 Int, +7 Spi, +135 healing, +45 spell damage | Stratholme |
 | Weapon | Lei of the Lifegiver (off-hand) | +11 Sta, 5 mp5, +37 healing, +12 spell damage | Alterac Valley, Frostwolf Clan Exalted |
-| Weapon | Penelope's Rose (off-hand) | +11 Int, +10 Spi, +22 healing, +7 spell damage | Source not read |
+| Weapon | Penelope's Rose (off-hand) | +11 Int, +10 Spi, +22 healing, +7 spell damage | Kirtonos the Herald, Scholomance [T5 fan-wowheadguide 2026-12-31] [T2 wowhead-forever 2026-12-31 b:1.60.1.71619] |
 | Head | Crown of The Five Thunders | +16 Sta, +17 Int, +16 Spi, 1% crit, +33 healing, +11 spell damage | Tier 0.5 part 4, healing version |
-| Head | Bad Hat | +17 Int, +17 Spi, +37 healing, +12 spell damage | Source not read. Cloth |
+| Head | Bad Hat | +17 Int, +17 Spi, +37 healing, +12 spell damage | Quest: Deadliest Catch, Azshara [T5 fan-wowheadguide 2026-12-31] [T2 wowhead-forever 2026-12-31 b:1.60.1.71619]. Cloth |
 | Neck | Jeweled Amulet of Cainwyn | +18 Int, +10 Spi, +18 healing, +6 spell damage | World drop, binds when equipped. Auction House 205g, usual price about 170g [T5 fan-itemdb 2026-12-31] [T2 wowhead-forever 2026-12-31 b:1.60.1.71619] |
-| Neck | Tooth of Gnarr | +7 Sta, +11 Int, 3 mp5, +15 healing, +5 spell damage | Source not read |
-| Neck | Heart of the Fiend | +10 Sta, +10 Spi, +22 healing, +7 spell damage | Source not read |
+| Neck | Tooth of Gnarr | +7 Sta, +11 Int, 3 mp5, +15 healing, +5 spell damage | General Drakkisath, Blackrock Spire [T5 fan-wowheadguide 2026-12-31] [T2 wowhead-forever 2026-12-31 b:1.60.1.71619] |
+| Neck | Heart of the Fiend | +10 Sta, +10 Spi, +22 healing, +7 spell damage | Kirtonos the Herald, Scholomance [T5 fan-wowheadguide 2026-12-31] [T2 wowhead-forever 2026-12-31 b:1.60.1.71619] |
+| Neck | Tempest Talisman | +6 Int, +6 Spi, 1% crit, +7 healing, +2 spell damage | Hydrospawn, Dire Maul East [T5 fan-method 2026-12-31] [T2 wowhead-forever 2026-12-31 b:1.60.1.71619] |
 | Shoulders | Mantle of The Five Thunders | +12 Sta, +13 Int, +12 Spi, +22 healing, +7 spell damage | Tier 0.5 part 3, healing version |
-| Shoulders | Living Shoulders | +8 Sta, +13 Spi, +3 Nature Resistance, +31 healing, +10 spell damage | Leatherworking |
-| Back | Drape of Recovery | +8 Sta, 4 mp5, +31 healing, +10 spell damage | Source not read |
+| Shoulders | Mooncloth Shoulders | +9 Sta, +11 Spi, +37 healing, +13 spell damage | Tailoring, binds when equipped. Auction House 195g, one listed [T5 fan-itemdb 2026-12-31] [T2 wowhead-forever 2026-12-31 b:1.60.1.71619]. Cloth |
+| Shoulders | Living Shoulders | +8 Sta, +13 Spi, +3 Nature Resistance, +31 healing, +10 spell damage | Leatherworking, binds when equipped. Auction House 43g 99s [T5 fan-itemdb 2026-12-31] [T2 wowhead-forever 2026-12-31 b:1.60.1.71619] |
+| Back | Drape of Recovery | +8 Sta, 4 mp5, +31 healing, +10 spell damage | Pix Xizzix, Booty Bay: 75 Reals [T5 fan-wowheadguide 2026-12-31] [T2 wowhead-forever 2026-12-31 b:1.60.1.71619] |
 | Chest | Robes of the Exalted | +8 Int, +25 Spi, +40 healing, +13 spell damage | Baron Rivendare, Stratholme. Cloth |
 | Chest | Tunic of The Five Thunders | +16 Sta, +16 Int, +15 Spi, 1% crit, +37 healing, +12 spell damage | Tier 0.5 part 4, healing version |
 | Wrist | Bracers of The Five Thunders | +9 Int, +8 Sta, +11 Spi, +18 healing, +6 spell damage | Tier 0.5 part 1, healing version [T2 in-game 2026-12-31] |
 | Hands | Grasp of The Five Thunders | +11 Int, +10 Sta, +18 Spi, +24 healing, +8 spell damage | Tier 0.5 part 2, healing version [T2 in-game 2026-12-31] |
-| Hands | Mender's Mail Gauntlets | +6 Sta, +9 Int, +9 Spi, +31 healing, +10 spell damage | Source not read |
+| Hands | Mender's Mail Gauntlets | +6 Sta, +9 Int, +9 Spi, +31 healing, +10 spell damage | Leatherworking [T5 fan-wowheadguide 2026-12-31] [T2 wowhead-forever 2026-12-31 b:1.60.1.71619] |
 | Waist | Sash of The Five Thunders | +13 Int, +12 Sta, +12 Spi, +18 healing, +6 spell damage, 0.5% crit | Tier 0.5 part 2, healing version [T2 in-game 2026-12-31] |
 | Waist | Wisdom of the Timbermaw | +14 Int, +9 Spi, +31 healing, +11 spell damage | Binds when equipped. Auction House 35g 97s [T5 fan-itemdb 2026-12-31]. Cloth [T2 wowhead-forever 2026-12-31 b:1.60.1.71619] |
-| Waist | Eyestalk Cord | +9 Sta, +18 Int, +31 healing, +10 spell damage | Source not read. Leather |
+| Waist | Eyestalk Cord | +9 Sta, +18 Int, +31 healing, +10 spell damage | Immol'thar, Dire Maul [T5 fan-wowheadguide 2026-12-31] [T2 wowhead-forever 2026-12-31 b:1.60.1.71619]. Leather |
 | Legs | Legplates of the Chromatic Defier | +14 Sta, +16 Int, +19 Spi, +5 Fire Resistance, +5 Nature Resistance, +5 Frost Resistance, +5 Shadow Resistance, +5 Arcane Resistance, +44 healing, +15 spell damage | Quest from Jeziba the Sculptor: 1 Chromatic Carapace, 10 Brilliant Chromatic Scales, 10 Blood of Heroes, 5 Skin of Shadow |
 | Legs | Leggings of The Five Thunders | +15 Sta, +16 Int, +18 Spi, +31 healing, +10 spell damage | Tier 0.5 part 3, healing version |
 | Legs | Red Dragonscale Leggings | +32 Int, +20 healing, +20 spell damage | Leatherworking [T2 in-game 2026-12-31] |
 | Feet | Greaves of The Five Thunders | +11 Sta, +13 Int, +20 Spi, 2 mp5, +20 healing, +7 spell damage | Tier 0.5 part 3, healing version |
 | Feet | Verdant Footpads | 5 mp5, +38 healing, +12 spell damage | Stonespine, Stratholme, 30.6%. Leather |
-| Feet | Ogreseer Tower Boots | +13 Int, +13 Spi, +26 healing, +9 spell damage | Source not read. Cloth |
+| Feet | Ogreseer Tower Boots | +13 Int, +13 Spi, +26 healing, +9 spell damage | Spirestone Lord Magus, Blackrock Spire [T5 fan-wowheadguide 2026-12-31] [T2 wowhead-forever 2026-12-31 b:1.60.1.71619]. Cloth |
 | Ring | Blessed Band of Light | +10 Sta, +8 Spi, +31 healing, +10 spell damage | Pix Xizzix, Booty Bay: 75 Reals |
-| Ring | Rosewine Circle | 6 mp5, +24 healing, +8 spell damage | Source not read |
+| Ring | Rosewine Circle | 6 mp5, +24 healing, +8 spell damage | Urok Doomhowl, Blackrock Spire [T5 fan-wowheadguide 2026-12-31] [T2 wowhead-forever 2026-12-31 b:1.60.1.71619] |
 | Ring | Channeler's Ring | +14 Int, +9 healing, +9 spell damage, 1% hit | Pix Xizzix, Booty Bay: 75 Reals [T2 in-game 2026-12-31] |
 | Trinket | Burst of Knowledge | 8 mp5. Use: spells cost 150 less mana for 10 sec, 6 min cooldown | Ambassador Flamelash, Blackrock Depths |
-| Trinket | Enamored Water Spirit | 4 mp5, +15 Frost Resistance. Use: summons a Mana Spring Totem for 24 sec that restores 41 mana every 2 sec, 10 min cooldown | Source not read [T2 in-game 2026-12-31] |
+| Trinket | Enamored Water Spirit | 4 mp5, +15 Frost Resistance. Use: summons a Mana Spring Totem for 24 sec that restores 41 mana every 2 sec, 10 min cooldown | Quest: Da Voodoo [T5 fan-wowheadguide 2026-12-31] [T2 in-game 2026-12-31] |
 | Trinket | Royal Seal of Eldre'Thalas | +15 Nature Resistance, +18 healing, +18 spell damage | Dire Maul class quest |
-| Trinket | Briarwood Reed | +15 healing, +15 spell damage, doubled in Marsh and Swamp areas | Source not read |
+| Trinket | Briarwood Reed | +15 healing, +15 spell damage, doubled in Marsh and Swamp areas | Jed Runewatcher, Blackrock Spire [T5 fan-wowheadguide 2026-12-31] [T2 wowhead-forever 2026-12-31 b:1.60.1.71619] |
 | Relic | Polished Driftwood Icon | 8% of mana regeneration continues while casting | Enchanting, binds when picked up. Requires level 20 |
 | Relic | Tidal Totem | Healing Wave costs 5% less mana | Pix Xizzix, Booty Bay: 50 Reals |
+| Relic | Totem of Tides | Riptide costs 5% less mana | Isalien, Dire Maul East [T5 fan-method 2026-12-31] [T2 wowhead-forever 2026-12-31 b:1.60.1.71619] |
 
 - **Tier 0.5 healing versions.** Wowhead lists Mantle, Greaves and Leggings of The Five Thunders as the contents of "Relief's Boots, Legs, and Shoulders Set" and as sold by Mokvar in Orgrimmar; the price item did not resolve. Check with Mokvar how a second version of a finished part is bought.
 - **Set bonuses** with the healing pieces, from Blizzard's armory page: 2 pieces +8 all resistances; 3 pieces 8 mana per 5 sec; 4 pieces Chance: +65 spell damage and healing for 10 sec; 5 pieces Chance: 5% when struck to disarm the attacker; 6 pieces +23 spell damage and healing [T2 in-game 2026-12-30].
 - **Jeweled Amulet of Cainwyn** and **Sash of Mercy** are listed on the Auction House well above their usual price; wait for a cheaper listing.
 
 ## Raid upgrades (Phase 1)
-Tooltips read for four pieces of Wowhead's raid list.
+Four pieces for quick reference. The full raid list, with every boss and drop chance, is in `knowledge/gear/shaman-restoration-60-raid.md`.
 
 | Slot | Raid piece | Tooltip | From |
 |---|---|---|---|

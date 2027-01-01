@@ -285,6 +285,21 @@ def candidates(pool, prof):
 
 
 def best_set(by, build, prof, W, weapon):
+    # Exact pruning, so a large pool still finishes. An item that is in no set and whose hit and
+    # expertise score nothing only ever adds its own points, so of those "plain" items just the best
+    # one in a slot (best two rings) can be in the best set. Set pieces and scored hit/exp items stay.
+    set_keys = [s["match"].lower() for s in prof.get("sets", [])]
+
+    def plain(i):
+        return (not any(k in i["name"].lower() for k in set_keys)
+                and not (W.get("hit", 0) and i["stats"].get("hit", 0))
+                and not (W.get("exp", 0) and i["stats"].get("exp", 0)))
+
+    def prune(items, keep):
+        top = sorted((i for i in items if plain(i)), key=lambda i: -nonhit_ep(i, W))[:keep]
+        return [i for i in items if not plain(i) or any(i is t for t in top)]
+
+    by = {s: prune(v, 2 if s == "Ring" else 1) for s, v in by.items()}
     slots = [s for s in by if s != "Ring"]
     choices = [by[s] for s in slots]
     rings = list(itertools.combinations(by.get("Ring", []), 2)) or [tuple(by.get("Ring", []))]
