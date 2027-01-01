@@ -1,0 +1,158 @@
+{
+  "_doc": "Profile for scripts/bis_check.py. Restoration Shaman, level 60, raid healing, pre-raid gear. Scores are in healing points (1 = +1 healing). No Restoration sim was found: 'default' counts Healing Power alone, which every guide puts first; 'more mana' is wowhandbook's published table. Hit does nothing for heals, so the hit cap is 0 and talent hit is recorded as 0 to keep the hit checks quiet. Keep this file and knowledge/gear/shaman-restoration-60.md in step.",
+  "spec": "Restoration Shaman 60",
+  "gear_file": "knowledge/gear/shaman-restoration-60.md",
+  "checked_on": "2026-12-31",
+  "weights_checked": "2026-12-31",
+  "items_checked": "2026-12-31",
+  "last_spec_change": "2026-12-23",
+  "last_item_change": "2026-12-23",
+  "caps": {"hit": 0, "exp": 0},
+  "tie_ep": 10,
+  "dps_per_ep": 0,
+  "weights": {
+    "default": {
+      "source": "More healing: Healing Power alone. First in the stat order of Wowhead, Icy Veins, Method, wowhandbook, ForeverSpec and Timesaver. Not a sim.",
+      "date": "2026-12-31",
+      "values": {"heal": 1}
+    },
+    "more mana (wowhandbook)": {
+      "source": "https://wowhandbook.com/classes/shaman/stat-priority/ Restoration Shaman Stat Weights, page dated 2026-12-31",
+      "date": "2026-12-31",
+      "values": {"heal": 1, "mp5": 1.79, "int": 1.51, "spi": 0.72, "crit": 5.8, "sta": 0.1}
+    }
+  },
+  "unscored_stats": ["int", "spi", "sta", "mp5", "crit", "sp", "hit", "str", "agi", "armor", "res_fire", "res_nature", "res_frost", "res_shadow", "res_arcane"],
+  "no_weight_slots": ["Weapon", "Trinket", "Relic"],
+  "sets": [
+    {"name": "The Five Thunders (healing pieces)", "match": "The Five Thunders",
+     "bonuses": [{"pieces": 3, "stats": {"mp5": 8}}, {"pieces": 6, "stats": {"heal": 23, "sp": 23}}],
+     "note": "2 pieces +8 all resistances; 4 pieces Chance: +65 spell damage and healing for 10 sec; 5 pieces Chance: disarm. Armory page, 30 Dec 2026."},
+    {"name": "Lieutenant Commander's Wartide", "match": "Premier Linkmail",
+     "bonuses": [{"pieces": 2, "stats": {"heal": 44}}],
+     "note": "Wowhead set tooltip: 2 pieces +29 healing and +15 spell power, counted as +44 healing. 4 pieces: +2% crit with Shock spells. 6 pieces: +20 Stamina."}
+  ],
+  "targets_for": "0/10/41",
+  "builds": {
+    "0/10/41": {
+      "hit_from_talents": 0,
+      "standard": true,
+      "published_by": ["Icy Veins"],
+      "note": "Tidal Focus 5/5 gives 5% hit, which heals do not use. Wowhead's and Method's talent pages were not read."
+    }
+  },
+  "published": {
+    "collected": "2026-12-31",
+    "must_read": ["Icy Veins", "Wowhead"],
+    "sources": [
+      {"name": "Wowhead", "read": "direct", "date": "2026-12-31", "url": "https://www.wowhead.com/forever/guide/classes/shaman/restoration/bis-gear", "note": "Woah, updated 27 Dec 2026. Pre-raid tab and the per-slot text. The text names Glowing Brightwood Staff as the two-hander and calls Red Dragonscale Breastplate just as good as Robes of the Exalted."},
+      {"name": "Icy Veins", "read": "direct, in a member's browser", "date": "2026-12-31", "url": "https://www.icy-veins.com/wow-forever/restoration-shaman-healer-pve-gear-best-in-slot", "build": "0/10/41", "note": "Seksixeny, updated 28 Dec 2026. Pre-Raid list; an Affordable list is printed beside it."},
+      {"name": "Method", "read": "direct", "date": "2026-12-31", "url": "https://www.method.gg/wow-forever/class-guides/restoration-shaman/bis-gear-and-stats", "note": "Stat order Healing Power, Crit, Intellect, Mp5, Spirit."}
+    ],
+    "slots": {
+      "Weapon": [{"source": "Wowhead", "pick": ["Gift of the Elven Magi", "Glowing Brightwood Staff"]}, {"source": "Icy Veins", "pick": "Gift of the Elven Magi"}, {"source": "Method", "pick": "Gift of the Elven Magi"}],
+      "Head": [{"source": "Wowhead", "pick": "Living Crown"}, {"source": "Icy Veins", "pick": "Living Crown"}, {"source": "Method", "pick": "Living Crown"}],
+      "Neck": [{"source": "Wowhead", "pick": "Animated Chain Necklace"}, {"source": "Icy Veins", "pick": "Animated Chain Necklace"}, {"source": "Method", "pick": "Jeweled Amulet of Cainwyn"}],
+      "Shoulders": [{"source": "Wowhead", "pick": "Premier Linkmail Pauldrons"}, {"source": "Icy Veins", "pick": "Premier Linkmail Pauldrons"}, {"source": "Method", "pick": "Mantle of The Five Thunders"}],
+      "Back": [{"source": "Wowhead", "pick": "Hide of the Wild"}, {"source": "Icy Veins", "pick": "Hide of the Wild"}, {"source": "Method", "pick": "Hide of the Wild"}],
+      "Chest": [{"source": "Wowhead", "pick": ["Robes of the Exalted", "Red Dragonscale Breastplate"]}, {"source": "Icy Veins", "pick": "Robes of the Exalted"}, {"source": "Method", "pick": "Tunic of The Five Thunders"}],
+      "Wrist": [{"source": "Wowhead", "pick": "Loomguard Armbraces"}, {"source": "Icy Veins", "pick": "Loomguard Armbraces"}, {"source": "Method", "pick": "Bracers of The Five Thunders"}],
+      "Hands": [{"source": "Wowhead", "pick": "Hands of the Exalted Herald"}, {"source": "Icy Veins", "pick": "Hands of the Exalted Herald"}, {"source": "Method", "pick": "Grasp of The Five Thunders"}],
+      "Waist": [{"source": "Wowhead", "pick": "Sash of Mercy"}, {"source": "Icy Veins", "pick": "Sash of Mercy"}, {"source": "Method", "pick": "Sash of The Five Thunders"}],
+      "Legs": [{"source": "Wowhead", "pick": "Padre's Trousers"}, {"source": "Icy Veins", "pick": "Padre's Trousers"}, {"source": "Method", "pick": "Legplates of the Chromatic Defier"}],
+      "Feet": [{"source": "Wowhead", "pick": "Premier Linkmail Walkers"}, {"source": "Icy Veins", "pick": "Premier Linkmail Walkers"}, {"source": "Method", "pick": "Greaves of The Five Thunders"}],
+      "Ring": [{"source": "Wowhead", "pick": ["Fordring's Seal", "Band of Mending"]}, {"source": "Icy Veins", "pick": ["Fordring's Seal", "Band of Mending"]}, {"source": "Method", "pick": ["Fordring's Seal", "Band of Mending"]}],
+      "Trinket": [{"source": "Wowhead", "pick": ["Serenity Field", "Second Wind"]}, {"source": "Icy Veins", "pick": ["Serenity Field", "Second Wind"]}, {"source": "Method", "pick": ["Serenity Field", "Burst of Knowledge"]}],
+      "Relic": [{"source": "Wowhead", "pick": "Polished Driftwood Icon"}, {"source": "Icy Veins", "pick": "Polished Driftwood Icon"}, {"source": "Method", "pick": "Totem of Tides"}]
+    }
+  },
+  "deviations": [
+    {"slot": "Relic",
+     "reason": "Polished Driftwood Icon binds when picked up and is made by Enchanting, so a Shaman without Enchanting cannot have it. Totem of Sustaining is the second relic on Wowhead's list. Totem of Tides (Method) has no tooltip on file.",
+     "flips_back_when": "The member takes up Enchanting, or the Icon turns out to be tradeable."}
+  ],
+  "accepted": [],
+  "debates": [
+    {"slot": "Weapon", "ours": "Glowing Brightwood Staff",
+     "settle": "a one-hand healing enchant near +55 being available, which would put the pair within about 25 healing of the staff and ahead on mana.",
+     "cases": {
+       "Glowing Brightwood Staff": "+150 healing and +29 Int on one item, and the two-hand enchant Mighty Healing Power adds +100: 250 healing. Wowhead's two-hander. It can be bought.",
+       "Gift of the Elven Magi": "With Lei of the Lifegiver: +172 healing and 5 mp5, and the guides put Insight on it (Chance: Spirit +100% for 10 sec). That is 78 healing behind an enchanted staff, and the Lei needs Frostwolf Clan Exalted."
+     }},
+    {"slot": "Neck", "ours": "Animated Chain Necklace",
+     "settle": "whether mana or healing runs out first.",
+     "cases": {
+       "Animated Chain Necklace": "+33 healing, 15 more than the Amulet. Drops from Ramstein the Gorger (10.9%), so it costs no gold.",
+       "Jeweled Amulet of Cainwyn": "+18 Int and +10 Spi with +18 healing. It wins on the mana weights. Bought only: 205g listed, about 170g usual."
+     }},
+    {"slot": "Shoulders", "ours": "Premier Linkmail Pauldrons",
+     "settle": "whether the honor gets earned. Without the Walkers the Pauldrons alone are the weakest shoulder here.",
+     "cases": {
+       "Premier Linkmail Pauldrons": "+15 healing alone, but with the Walkers the pair adds +44 healing: 74 over the two slots, and +36 Stamina. Costs 6,350 honor and 10 Arathi Basin marks.",
+       "Mantle of The Five Thunders": "+22 healing, +13 Int, +12 Spi, and a Five Thunders piece toward the 8 mp5 and +23 healing bonuses. Comes from Tier 0.5 part 3 with no PvP."
+     }},
+    {"slot": "Chest", "ours": "Red Dragonscale Breastplate",
+     "settle": "whether mana or healing runs out first.",
+     "cases": {
+       "Red Dragonscale Breastplate": "+57 healing, the most of the three, and nothing else on it. Wowhead calls it just as good as the Robes. Crafted, so it can be bought.",
+       "Robes of the Exalted": "+40 healing with +25 Spi and +8 Int. Baron Rivendare. Cloth.",
+       "Tunic of The Five Thunders": "+37 healing, +16 Int, +15 Spi, 1% crit and a set piece. Best of the three on the mana weights. Tier 0.5 part 4."
+     }},
+    {"slot": "Wrist", "ours": "Loomguard Armbraces",
+     "settle": "how many other Five Thunders pieces are worn. With the Grasp and Sash on, the Bracers hold the 8 mp5 bonus; once either is replaced, the Armbraces win on both weights.",
+     "cases": {
+       "Loomguard Armbraces": "+29 healing and 3 mp5: 11 more healing than the Bracers.",
+       "Bracers of The Five Thunders": "+18 healing, +9 Int, +11 Spi, and the third set piece that turns on 8 mp5 while Grasp and Sash are worn."
+     }},
+    {"slot": "Hands", "ours": "Hands of the Exalted Herald",
+     "settle": "the same as the wrist: the set bonus against 7 healing.",
+     "cases": {
+       "Hands of the Exalted Herald": "+31 healing, +13 Int, +12 Spi. Princess Moira Bronzebeard, 22.1%. Cloth.",
+       "Grasp of The Five Thunders": "+24 healing, +11 Int, +18 Spi, +10 Sta, and a set piece. Mail."
+     }},
+    {"slot": "Waist", "ours": "Sash of Mercy",
+     "settle": "gold. The Sash of Mercy is 400g listed and about 250g on a usual day.",
+     "cases": {
+       "Sash of Mercy": "+53 healing, 35 more than the Five Thunders sash and the biggest gap of any armor slot after the head. Bought only.",
+       "Sash of The Five Thunders": "+18 healing, +13 Int, +12 Spi, 0.5% crit and a set piece. Free from Tier 0.5 part 2."
+     }},
+    {"slot": "Legs", "ours": "Padre's Trousers",
+     "settle": "a Chromatic Carapace. With one in hand the Legplates are better on both weights.",
+     "cases": {
+       "Padre's Trousers": "+37 healing, +20 Int, 7 mp5. One boss, Illyanna Ravenoak in Dire Maul West. Cloth.",
+       "Legplates of the Chromatic Defier": "+44 healing, +16 Int, +19 Spi, +14 Sta, +5 all resistances. Mail. Needs a Chromatic Carapace, 10 Brilliant Chromatic Scales, 10 Blood of Heroes and 5 Skin of Shadow."
+     }},
+    {"slot": "Feet", "ours": "Premier Linkmail Walkers",
+     "settle": "whether the honor gets earned; see Shoulders.",
+     "cases": {
+       "Premier Linkmail Walkers": "+15 healing alone; +44 more with the Pauldrons. Also makes Ghost Wolf 15% faster. Costs 7,500 honor and 10 Darkspear Islands marks.",
+       "Greaves of The Five Thunders": "+20 healing, +13 Int, +20 Spi, 2 mp5 and a set piece. Tier 0.5 part 3."
+     }},
+    {"slot": "Trinket", "ours": "Second Wind",
+     "settle": "whether mana runs out in a boss fight. Neither has been measured.",
+     "cases": {
+       "Second Wind": "+15 healing always on, and Use: 630 mana over 10 sec every 15 min. Two guides of three.",
+       "Burst of Knowledge": "8 mp5 always on, and Use: spells cost 150 less for 10 sec every 6 min. No healing on it. Method's pick."
+     }},
+    {"slot": "Relic", "ours": "Totem of Sustaining",
+     "settle": "Enchanting. The Icon cannot be traded.",
+     "cases": {
+       "Totem of Sustaining": "One more Water Shield charge. Wowhead's second pick, and a Shaman can get it without a profession.",
+       "Polished Driftwood Icon": "8% of mana regeneration continues while casting. First pick of Wowhead and Icy Veins, but it binds when picked up and is made by Enchanting.",
+       "Totem of Tides": "Method's pick, from Dire Maul East. Its tooltip has not been read."
+     }},
+    {"slot": "Head and legs enchant", "ours": "Arcanum of Focus",
+     "settle": "a haste value for Restoration. None was found.",
+     "cases": {
+       "Arcanum of Focus": "+8 healing, +8 spell damage. Wowhead's pick. About 45g in materials plus two Skin of Shadow.",
+       "Arcanum of Rapidity": "1% haste. Icy Veins' pick. About 38g in materials plus two Blood of Heroes."
+     }},
+    {"slot": "Chest enchant", "ours": "Mystic Rugged Armor Kit",
+     "settle": "whether mana or healing runs out first.",
+     "cases": {
+       "Mystic Rugged Armor Kit": "+6 healing for 6g 99s. Wowhead names it as the healing swap for the chest.",
+       "Greater Stats": "+4 to every stat for 45g 72s. Wowhead's first pick.",
+       "Major Intellect": "+10 Int, about 150 mana, for 10g 59s. Icy Veins' pick."
+     }}
+  ]
+}

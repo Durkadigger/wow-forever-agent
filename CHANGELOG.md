@@ -327,3 +327,13 @@ Sources: `session-2026-09-23-paladin-beta.md`, a file the maintainer had another
 ## 2026-12-31 — health options for Enhancement
 - **`gear/shaman-enhancement-60.md`, new Health options section.** Consumables, enchants and raid buffs that add health, with the health each gives at 15 per Stamina [T1 blizz-forum 2026-12-01] [T2 wago 2026-12-31 b:1.60.1.71619], and US Normal Horde prices [T5 fan-itemdb 2026-12-31]. Stacking between elixirs is not confirmed. No item, target or build changed.
 - **`sources.md`.** goldcap.gg added to `fan-itemdb` for Auction House prices.
+
+## 2026-12-31 — Restoration Shaman at 60: gear file and checker profile
+- **`gear/shaman-restoration-60.md` (new).** Pre-raid targets, stand-ins, four raid tooltips, talents 0/10/41, enchants and armor kits with materials and cost, and the healing versions of the Five Thunders pieces. Item stats, sources and drop chances are Wowhead Forever tooltips and kill counts [T2 wowhead-forever 2026-12-31 b:1.60.1.71619]; six rows come from a member's armory page [T2 in-game 2026-12-31]. Enchant effects are from the client [T2 wago 2026-12-31 b:1.60.1.71619].
+- **Guides.** Wowhead, Icy Veins (in a member's browser) and Method were opened on the page [T5 fan-wowheadguide 2026-12-31] [T5 fan-icyveins 2026-12-31] [T5 fan-method 2026-12-31]. Eleven slots and two enchants are debated; each option has a case in the profile. Only Icy Veins' talent page was read.
+- **Not simmed.** No Restoration sim was found. The default profile counts Healing Power alone; the second is wowhandbook's weight table [T5 fan-wowhandbook 2026-12-31]. Targets add to 497 healing over the fourteen scored slots, 683 with staff and trinkets.
+- **`data/bis/shaman-restoration-60.json` (new).** Profile for `scripts/bis_check.py`: both weight sets, the Five Thunders and Premier Linkmail set bonuses, the three guides' picks, one deviation (relic) and thirteen debates. Hit cap is 0 because heals do not use hit. No script changed.
+- **Prices.** Enchant materials, Living Crown, Sash of Mercy, Jeweled Amulet of Cainwyn and Wisdom of the Timbermaw from Gold Capped, US Normal Horde [T5 fan-itemdb 2026-12-31]. `sources.md`: goldcapped.com added to `fan-itemdb`.
+- **`knowledge/INDEX.md`, `CLAUDE.md`.** New file and profile listed.
+- **Not checked.** Sources for seven stand-ins, drop chances for four items, the honor prices in game, and how a second version of a Tier 0.5 piece is bought from Mokvar.
+- **Checks.** Lint 0 errors. Self-test 29 of 29. Restoration profile 0 errors, Enhancement profile 0 errors.

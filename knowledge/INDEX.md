@@ -22,6 +22,7 @@ Built 15 Sept 2026 from classicwowforever.com (talent calculator data chunk, rac
 | `systems-legacy-servers-dates.md` | Dates, editions, realmless rulesets, Legacy tree, Camping, combat rules, new zones/dungeons, quest log and vendor rules, and the post-launch changes of 8 Nov to 21 Dec (dungeon experience, gold, raid tuning, raid loot, consumables, PvP, PTR) |
 | `gear/paladin-ret-20.md` | Retribution gear at the beta cap: weapon rule, two-hand targets, Blacksmithing. First file under `gear/` |
 | `gear/shaman-enhancement-60.md` | Enhancement Shaman at 60: stat weights, pre-raid targets, stand-ins, best weapons, talents, rotation, consumables, Tier 0.5 |
+| `gear/shaman-restoration-60.md` | Restoration Shaman at 60: two stat profiles (more healing, more mana), pre-raid targets, stand-ins, what Wowhead, Icy Veins and Method pick, enchants and armor kits with material costs, Tier 0.5 healing pieces. Not simmed |
 | `gear/stat-priorities-60.md` | Hit and Expertise caps, and stat order for the specs researched so far |
 | `quests/wolfsbane-paladin.md` | The Wolfsbane weapon chain: confirmed steps, unverified tail, and the Classic quests ruled out of it. First file under `quests/` |
 
