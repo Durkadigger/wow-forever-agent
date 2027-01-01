@@ -91,6 +91,7 @@ Worth taking if the target has not dropped. Ranks are Wowhead's "Great" rows [T5
 | Ring | Votive Ring | +10 Sta, +10 Int, +11 Spi, +33 healing, +11 spell damage | Bandalar, Summit Guardian, Hyjal Summit, 10.4% |
 
 - **The Spiritcaller** is a Shaman quest set [T2 wowhead-forever 2026-12-31 b:1.60.1.71619]: 2 pieces +10 Spirit; 3 pieces beneficial Fire and Water totems reach 10 yards further; 4 pieces +26 healing and +9 spell damage; 5 pieces Riptide's cooldown is 1 sec shorter. Five pieces were read; the sixth and the quest steps were not.
+- **Spiritcaller in the client** [T2 wago 2026-12-31 b:1.60.1.71619]: three six-piece Shaman sets exist, The Spiritcaller, The Spiritcaller's Rage and The Spiritcaller's Storm. The client also has crafting patterns for the legs, hands, shoulders and feet of each (for the healing names: Pattern: Spiritcaller Pants, Gauntlets, Epaulets and Greaves), so the sixth healing piece is Spiritcaller Gauntlets (stats not read). Wowhead lists Epaulets, Pants and Greaves as quest rewards; whether the quest gives the piece or the pattern is unconfirmed. The snapshot holds no Phase 1 raid drops, so it cannot show class-limited raid tokens.
 - **One-hand weapons.** Matron's Call and Fang of the Forlorn carry +184 healing, the same as Gallowsbough, and leave the off-hand free for Lei of the Lifegiver (+37) or Despair's End (+33). The two-hand enchant (+100) is what keeps a staff ahead; see the debates in the profile.
 
 ## By raid and boss
