@@ -359,3 +359,5 @@ Sources: `session-2026-09-23-paladin-beta.md`, a file the maintainer had another
 - Same file: new row Spiritcaller Gauntlets (+29 healing), the sixth healing piece [T2 wowhead-forever 2027-01-01 b:1.60.1.71619].
 - `knowledge/gear/shaman-enhancement-60.md`: new section for The Spiritcaller's Rage, the Strength version of the same set: six pieces and the set bonuses [T2 wowhead-forever 2027-01-01 b:1.60.1.71619]. Not scored. `Data as of` moved to 2027-01-01; nothing else in the file was re-read.
 
+## 2027-01-01 — Arcanum materials: what binds
+- `knowledge/gear/shaman-restoration-60.md`: Skin of Shadow and Blood of Heroes bind when picked up; the Librams, Pristine Black Diamond and Large Brilliant Shard do not [T2 wago 2027-01-01 b:1.60.1.71619]. Replaces "not on the Auction House". Added Forever drop chances for Skin of Shadow and Libram of Focus [T2 wowhead-forever 2027-01-01 b:1.60.1.71619] and 1 Jan prices [T5 fan-itemdb 2027-01-01].
