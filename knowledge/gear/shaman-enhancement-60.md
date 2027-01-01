@@ -1,6 +1,6 @@
 # WoW Forever — Enhancement Shaman at level 60 (pre-raid and Phase 1)
 
-Data as of: 2026-12-26 b:1.60.1.71619
+Data as of: 2027-01-01 b:1.60.1.71619
 Provenance: [T5 fan-itemdb 2026-12-26 b:1.60.1.71619] for item stats, drop chances and prices unless a line carries its own tag. Sims and guide picks are tier 5 estimates, not confirmed facts. Verify an item against a member's own tooltip (tier 2) before spending a lot of gold on it.
 Source: Item databases, sims and guides listed in `sources.md`, read 24-26 Dec 2026. Method: `docs/bis-method.md`.
 
@@ -159,6 +159,17 @@ Rule (26 Dec 2026): when the guides disagree, or our own check disagrees with th
 - Number 1 is agreed. Sims swap 2 and 3. No sim found compares 4 and 5 directly.
 - MythicSim puts number 6 about 3% behind number 1, and Taran Icebreaker under 1% behind number 6 before raids [T5 sim-mythicsim 2026-12-25].
 - Best BoE: Forest Defender's Axe, 61.5 DPS, 3.30 speed, +18 Str, +27 Sta, +28 spell damage, about 470g on US Normal Horde on 26 Dec.
+
+## Phase 1 raid set: The Spiritcaller's Rage
+Read from Wowhead's tooltips [T2 wowhead-forever 2027-01-01 b:1.60.1.71619]. Not scored, and not compared with any guide's raid list yet. Every piece is mail and Shaman only. Each is bought with a raid token and a quest; the tokens, bosses and hand-ins are in `knowledge/gear/shaman-restoration-60-raid.md`, Set tokens.
+
+- **Spiritcaller Crown** (head): +21 Str, +22 Sta, +13 Int, +10 Nature Resistance, 0.8% Expertise, +21 spell damage. Token from Onyxia.
+- **Spiritcaller Spaulders** (shoulders): +16 Str, +17 Sta, +12 Int, +8 Nature Resistance, 1.1% Expertise, +14 spell damage. Token from Kathris, Hyjal Summit.
+- **Spiritcaller Armor** (chest): +22 Str, +21 Sta, +20 Int, +10 Nature Resistance, 1% crit, +13 spell damage. Token from Valdrus Blackthorne, Hyjal Summit.
+- **Spiritcaller Grips** (hands): +16 Str, +15 Sta, +12 Int, +8 Nature Resistance, 1% hit, +14 spell damage. Token from Ravus, Barrow Deeps.
+- **Spiritcaller Leggings** (legs): +20 Str, +21 Sta, +17 Int, +10 Nature Resistance, 1% crit, +13 spell damage. Token from the Cache of the Warden.
+- **Spiritcaller Treads** (feet): +17 Str, +11 Sta, +10 Int, +8 Nature Resistance, 1% crit, +15 spell damage. Token from Tracker Stillwind, Hyjal Summit.
+- **Set bonuses:** 2 pieces 1% attack speed and casting speed; 3 pieces beneficial Air and Earth totems reach 10 yards further; 4 pieces +24 AP, and +36 AP against Elementals; 5 pieces Stormstrike's cooldown is 0.5 sec shorter.
 
 ## Talents
 - **12/34/5** (a low-hit variation, not the guides' raid build) while gear gives less than 8% hit: Concussion 5, Elemental Devastation 3, Call of Flame 3, Elemental Focus 1; Thundering Strikes 5, Ancestral Knowledge 3, Mental Dexterity 3, Elemental Weapons 3, Shamanistic Focus 1, Flurry 5, Stormstrike 1, Improved Ghost Wolf 2, Spirit Weapons 1, Mental Quickness 2, Improved Stormstrike 2, Maelstrom Weapon 5, Rage of the Farseer 1; Tidal Focus 5. **What changed from the published 17/34/0:** 5 Elemental points (Reverberation 3, Trial by Fire 2) moved to Tidal Focus 5 in Restoration. **How far from the guides:** the direction is published, the exact split is not confirmed. Wowhead's author says to move points into Tidal Focus below 8% hit; Method lists 11/32/8 and Timesaver 17/26/8 with Tidal Focus 5/5 for low hit; RankedBoost is reported to show 12/34/5 itself, unverified (see Published guides). **Why:** Tidal Focus gives 5% hit, worth about 385 EP at 77 per 1% while the player is below the cap, and pre-raid gear alone cannot reach 8%. **What it gives up:** shorter Shock cooldowns and stronger Fire Nova and Magma Totem; no sim in this file prices that. **Go back to 17/34/0 when** gear alone gives 8% hit or a sim shows the Elemental points are worth more. It has not been simmed.

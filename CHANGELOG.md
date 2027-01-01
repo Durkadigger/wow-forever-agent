@@ -354,3 +354,8 @@ Sources: `session-2026-09-23-paladin-beta.md`, a file the maintainer had another
 - `scripts/report_build.py`: new `{{type:Item}}` (cloth, leather or mail from the Where cell) and `{{place:Item}}` (the Where cell without it), and the space a removed tag left before a full stop is closed up.
 - Checker after the change: pre-raid profile 0 errors, raid profile 0 errors, self-test 29 of 29.
 
+## 2027-01-01 — Spiritcaller set tokens: which boss, which quest
+- `knowledge/gear/shaman-restoration-60-raid.md`: new section Set tokens. The Spiritcaller is bought with a class token (Warrior, Shaman, Warlock: "of the Harbinger") and a quest from Loren Ravenlock: head from Onyxia, shoulders from Kathris, chest from Valdrus Blackthorne, hands from Ravus (Barrow Deeps), legs from the Cache of the Warden, feet from Tracker Stillwind, each with one or two dungeon items to hand in [T2 wowhead-forever 2027-01-01 b:1.60.1.71619]. This replaces the earlier "quest set" wording and the open question about patterns and quest rewards.
+- Same file: new row Spiritcaller Gauntlets (+29 healing), the sixth healing piece [T2 wowhead-forever 2027-01-01 b:1.60.1.71619].
+- `knowledge/gear/shaman-enhancement-60.md`: new section for The Spiritcaller's Rage, the Strength version of the same set: six pieces and the set bonuses [T2 wowhead-forever 2027-01-01 b:1.60.1.71619]. Not scored. `Data as of` moved to 2027-01-01; nothing else in the file was re-read.
+
