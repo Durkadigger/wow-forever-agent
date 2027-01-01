@@ -134,11 +134,13 @@ Printed by `python scripts/bis_check.py --profile data/bis/shaman-restoration-60
 | Ring | Blessed Band of Light | +10 Sta, +8 Spi, +31 healing, +10 spell damage | Pix Xizzix, Booty Bay: 75 Reals |
 | Ring | Rosewine Circle | 6 mp5, +24 healing, +8 spell damage | Urok Doomhowl, Blackrock Spire [T5 fan-wowheadguide 2026-12-31] [T2 wowhead-forever 2026-12-31 b:1.60.1.71619] |
 | Ring | Channeler's Ring | +14 Int, +9 healing, +9 spell damage, 1% hit | Pix Xizzix, Booty Bay: 75 Reals [T2 in-game 2026-12-31] |
+| Trinket | Dormant Heart of the Mountain | Chance: casting Healing Wave in combat gives +40 healing and +13 spell damage for 15 sec; the client gives a 100% chance and no cooldown | Enchanting, binds when picked up. Requires level 50. The formula needs Enchanting 265; the item itself lists no skill to wear [T2 wago 2026-12-31 b:1.60.1.71619]. Last of Wowhead's listed trinkets [T5 fan-wowheadguide 2026-12-31] |
 | Trinket | Burst of Knowledge | 8 mp5. Use: spells cost 150 less mana for 10 sec, 6 min cooldown | Ambassador Flamelash, Blackrock Depths |
 | Trinket | Enamored Water Spirit | 4 mp5, +15 Frost Resistance. Use: summons a Mana Spring Totem for 24 sec that restores 41 mana every 2 sec, 10 min cooldown | Quest: Da Voodoo [T5 fan-wowheadguide 2026-12-31] [T2 in-game 2026-12-31] |
 | Trinket | Royal Seal of Eldre'Thalas | +15 Nature Resistance, +18 healing, +18 spell damage | Dire Maul class quest |
 | Trinket | Briarwood Reed | +15 healing, +15 spell damage, doubled in Marsh and Swamp areas | Jed Runewatcher, Blackrock Spire [T5 fan-wowheadguide 2026-12-31] [T2 wowhead-forever 2026-12-31 b:1.60.1.71619] |
-| Relic | Polished Driftwood Icon | 8% of mana regeneration continues while casting | Enchanting, binds when picked up. Requires level 20 |
+| Relic | Polished Driftwood Icon | 8% of mana regeneration continues while casting | Enchanting, binds when picked up. Requires level 20. The formula needs Enchanting 130; the item itself lists no skill to wear [T2 wago 2026-12-31 b:1.60.1.71619] |
+| Relic | Totem of Urgency | Lesser Healing Wave has 4% more crit | Enchanting, binds when equipped, so it can be bought. Epic, requires level 60. On neither guide's list; not priced [T2 wago 2026-12-31 b:1.60.1.71619] |
 | Relic | Tidal Totem | Healing Wave costs 5% less mana | Pix Xizzix, Booty Bay: 50 Reals |
 | Relic | Totem of Tides | Riptide costs 5% less mana | Isalien, Dire Maul East [T5 fan-method 2026-12-31] [T2 wowhead-forever 2026-12-31 b:1.60.1.71619] |
 
