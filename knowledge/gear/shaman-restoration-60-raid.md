@@ -1,6 +1,6 @@
 # WoW Forever — Restoration Shaman raid list (Phase 1: Barrow Deeps, Hyjal Summit, Onyxia)
 
-Data as of: 2026-12-31 b:1.60.1.71619
+Data as of: 2027-01-01 b:1.60.1.71619
 Provenance: [T2 wowhead-forever 2026-12-31 b:1.60.1.71619] for item stats, which boss drops each item and the drop chance (Wowhead's Forever tooltips and loot counts) unless a line carries its own tag. Which item is best in each slot is the guides' pick, tier 5, tagged where it appears.
 Source: Wowhead Forever item tooltips and loot tables, and the Wowhead and Icy Veins Restoration Shaman guides, read 31 Dec 2026. Method: `docs/bis-method.md`. Pre-raid gear is in `knowledge/gear/shaman-restoration-60.md`.
 
@@ -61,17 +61,17 @@ Worth taking if the target has not dropped. Ranks are Wowhead's "Great" rows [T5
 | Head | Hood of Twisted Renewal | +22 Int, +16 Spi, 2% crit, +29 healing, +10 spell damage | Ancient of Decay, Hyjal Summit, 10.9%. Cloth |
 | Head | Crystalheart Skullcap | +24 Int, +23 Spi, +55 healing, +18 spell damage | Amethrax, Barrow Deeps, 6.0%. Mail |
 | Head | Phantomspeaker Mask | +19 Sta, +24 Int, +15 Spi, 1% crit, +35 healing, +12 spell damage, +18 more healing in Haunted areas | Kathris, Hyjal Summit, 13.8%. Mail |
-| Head | Spiritcaller Helmet | +21 Sta, +18 Int, +17 Spi, 5 mp5, +10 Nature Resistance, +34 healing, +11 spell damage | Quest: The Eyes of the Spire, Mount Hyjal. Shaman only |
+| Head | Spiritcaller Helmet | +21 Sta, +18 Int, +17 Spi, 5 mp5, +10 Nature Resistance, +34 healing, +11 spell damage | Quest: The Eyes of the Spire, Mount Hyjal. Shaman only. Mail [T2 wowhead-forever 2027-01-01 b:1.60.1.71619] |
 | Neck | Whisperchain Amulet | +13 Sta, +10 Shadow Resistance, 1% crit, +24 healing, +8 spell damage | Kathris, Hyjal Summit, 15.6% |
 | Shoulders | Shoulders of the First Priestess | +11 Sta, +10 Int, +24 Spi, +35 healing, +12 spell damage | Anara Chillwind, Hyjal Summit, 9.8%. Cloth |
 | Shoulders | Spritewing Mantle | +11 Sta, +26 Int, 1% crit, +31 healing, +10 spell damage | Vaelorian, Hyjal Summit, 10.9%. Cloth |
-| Shoulders | Spiritcaller Epaulets | +17 Sta, +16 Int, +14 Spi, +8 Nature Resistance, +29 healing, +10 spell damage | Quest: The Weight of the World, Mount Hyjal. Shaman only |
+| Shoulders | Spiritcaller Epaulets | +17 Sta, +16 Int, +14 Spi, +8 Nature Resistance, +29 healing, +10 spell damage | Quest: The Weight of the World, Mount Hyjal. Shaman only. Mail [T2 wowhead-forever 2027-01-01 b:1.60.1.71619] |
 | Back | Hide of the Wild | +10 Int, +8 Sta, +42 healing, +14 spell damage | Leatherworking, binds when equipped. The pre-raid cloak |
 | Back | Cloak of Wild Majesty | +11 Sta, +11 Int, +6 Spi, 1% haste, +33 healing, +11 spell damage | Valdrus Blackthorne, Hyjal Summit, 12.0% |
 | Chest | Robe of Unseen Whispers | +18 Sta, +18 Int, +19 Spi, +51 healing, +17 spell damage | Old Gloomlurker, Hyjal Summit, 12.8%. Cloth |
 | Chest | Demonhide Harness | +23 Sta, +13 Int, +20 Spi, 1% crit, +44 healing, +15 spell damage | Umbrinoth, Barrow Deeps, 7.7% of 13 loots. Leather |
 | Chest | Echoesworn Brigandine | +18 Sta, +27 Int, +20 Spi, +37 healing, +12 spell damage | Vaelorian, Hyjal Summit, 11.4%. Leather |
-| Chest | Spiritcaller Breastplate | +23 Sta, +22 Int, +19 Spi, +10 Nature Resistance, +37 healing, +12 spell damage | Quest: Heart of Flesh, Heart of Stone, Mount Hyjal. Shaman only |
+| Chest | Spiritcaller Breastplate | +23 Sta, +22 Int, +19 Spi, +10 Nature Resistance, +37 healing, +12 spell damage | Quest: Heart of Flesh, Heart of Stone, Mount Hyjal. Shaman only. Mail [T2 wowhead-forever 2027-01-01 b:1.60.1.71619] |
 | Wrist | Spiritbound Wristguards | +10 Sta, +9 Int, +15 Spi, +29 healing, +10 spell damage | Vaelorian, Hyjal Summit, 10.1%. Mail |
 | Wrist | Vambraces of Echoing Stone | +8 Sta, +7 Int, 1% crit, +23 healing, +23 spell damage | Amethrax, Barrow Deeps, 2.7%. Mail |
 | Wrist | Snowdrift Bindings | +12 Sta, +19 Int, 0.5% crit, +18 healing, +6 spell damage | Elder Minderel, Hyjal Summit, 13.3%. Mail |
@@ -83,8 +83,8 @@ Worth taking if the target has not dropped. Ranks are Wowhead's "Great" rows [T5
 | Waist | Defiance Waistcord | +11 Sta, +12 Int, +19 Spi, 1% crit, +33 healing, +11 spell damage | Umbrinoth, Barrow Deeps, 15.4% of 13 loots. Cloth |
 | Legs | Lucid Slumber Leggings | +17 Sta, +18 Int, +19 Spi, +64 healing, +21 spell damage | Nythus the Dreambound (Dreambound Cache), Hyjal Summit, 14.4%. Cloth |
 | Legs | Kilt of Eternal Devotion | +16 Sta, +27 Int, +12 Spi, 1% crit, +44 healing, +15 spell damage | Darlissa, Barrow Deeps, 9.8%. Mail |
-| Legs | Spiritcaller Pants | +23 Sta, +22 Int, +15 Spi, +10 Nature Resistance, 1% crit, +29 healing, +10 spell damage | Quest: A Kingly Tribute, Barrow Deeps [T5 fan-wowheadguide 2026-12-31] [T2 wowhead-forever 2026-12-31 b:1.60.1.71619]. Shaman only |
-| Feet | Spiritcaller Greaves | +16 Sta, +14 Int, +13 Spi, +8 Nature Resistance, +40 healing, +13 spell damage | Quest: The Path of Frost, Hyjal Summit [T5 fan-wowheadguide 2026-12-31] [T2 wowhead-forever 2026-12-31 b:1.60.1.71619]. Shaman only |
+| Legs | Spiritcaller Pants | +23 Sta, +22 Int, +15 Spi, +10 Nature Resistance, 1% crit, +29 healing, +10 spell damage | Quest: A Kingly Tribute, Barrow Deeps [T5 fan-wowheadguide 2026-12-31] [T2 wowhead-forever 2026-12-31 b:1.60.1.71619]. Shaman only. Mail [T2 wowhead-forever 2027-01-01 b:1.60.1.71619] |
+| Feet | Spiritcaller Greaves | +16 Sta, +14 Int, +13 Spi, +8 Nature Resistance, +40 healing, +13 spell damage | Quest: The Path of Frost, Hyjal Summit [T5 fan-wowheadguide 2026-12-31] [T2 wowhead-forever 2026-12-31 b:1.60.1.71619]. Shaman only. Mail [T2 wowhead-forever 2027-01-01 b:1.60.1.71619] |
 | Feet | Sayaadstep Sandals | +12 Sta, +25 Int, +11 Spi, +37 healing, +13 spell damage | Darlissa, Barrow Deeps, 12.6%. Cloth |
 | Feet | Footwraps of Serenity | +18 Sta, +11 Int, +18 Spi, 1% crit, +29 healing, +10 spell damage | Lady Starsong, Hyjal Summit, 16.5%. Cloth |
 | Ring | Darkened Apotheosis Signet | +10 Sta, +9 Int, +40 healing, +13 spell damage, Fear effects are 5% less likely to hit you | Valdrus Blackthorne and The Wild King, Hyjal Summit, 15.5% |

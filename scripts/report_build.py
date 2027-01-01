@@ -7,6 +7,8 @@ The template is ordinary markdown with these extras:
 
   {{stats:Item Name}}    the item's full stat line from the gear file (source tags removed, Use / Chance in bold)
   {{where:Item Name}}    the item's Where / Source cell from the gear file
+  {{type:Item Name}}     cloth, leather or mail, read from that Where cell
+  {{place:Item Name}}    the Where cell without the armor type (use beside {{type:}})
   {{debates}}            the debates table from the profile, as `bis_check.py --debates-table` prints it
   <!--personal--> ... <!--/personal-->    kept in the personal version, removed with --share
   <!--share--> ... <!--/share-->          kept only with --share
@@ -59,10 +61,27 @@ def fill(template: str, pool: dict, prof: dict, share: bool) -> str:
 
     def where(m):
         it = item(m.group(1))
-        return "?" if it is None else re.sub(r"\s{2,}", " ", bc.TAG.sub("", it["where"])).strip()
+        if it is None:
+            return "?"
+        s = re.sub(r"\s{2,}", " ", bc.TAG.sub("", it["where"])).strip()
+        return re.sub(r"\s+([.,;])", r"\1", s)   # a removed tag leaves " ." behind
 
     t = re.sub(r"\{\{stats:([^}]+)\}\}", stats, t)
+    ARMOR = r"(Cloth|Leather|Mail|Plate)"
+
+    def armor_type(m):
+        """cloth, leather or mail, read from the item's Where cell in the gear file."""
+        it = item(m.group(1))
+        found = [] if it is None else re.findall(r"\b" + ARMOR + r"\b", bc.TAG.sub("", it["where"]))
+        return found[-1].lower() if found else "type not confirmed"
+
+    def place(m):
+        """The Where cell without its armor type, for tables that show {{type:}} beside the name."""
+        return re.sub(r"[.,;]?\s*\b" + ARMOR + r"\b\.?$", "", where(m)).strip()
+
     t = re.sub(r"\{\{where:([^}]+)\}\}", where, t)
+    t = re.sub(r"\{\{type:([^}]+)\}\}", armor_type, t)
+    t = re.sub(r"\{\{place:([^}]+)\}\}", place, t)
     t = t.replace("{{debates}}", bc.debates_table(prof))
     if missing:
         sys.exit("Not in the item pool with full stats: " + "; ".join(sorted(set(missing))) + ". Add them to the gear file first.")

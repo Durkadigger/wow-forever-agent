@@ -1,6 +1,6 @@
 # WoW Forever — Restoration Shaman at level 60 (pre-raid and Phase 1)
 
-Data as of: 2026-12-31 b:1.60.1.71619
+Data as of: 2027-01-01 b:1.60.1.71619
 Provenance: [T2 wowhead-forever 2026-12-31 b:1.60.1.71619] for item stats, sources and drop chances (Wowhead's Forever database, tooltips and kill counts) unless a line carries its own tag. Guide picks, stat orders and Auction House prices are tier 5 and are tagged where they appear. Verify an item against a member's own tooltip before spending a lot of gold on it.
 Source: Wowhead Forever item and spell tooltips, the Wowhead, Icy Veins and Method Restoration Shaman guides, wowhandbook.com stat weights, the client's spell table and Gold Capped prices (US Normal, Horde), all read 31 Dec 2026. Method: `docs/bis-method.md`.
 
@@ -43,16 +43,16 @@ Two profiles, as `docs/bis-method.md` asks for a healer. Neither is a sim.
 | Slot | Item | Stats | Where |
 |---|---|---|---|
 | Weapon | Glowing Brightwood Staff (2H staff) | +29 Int, +15 Sta, +9 Spi, +15 Nature Resistance, +150 healing, +50 spell damage | World drop, binds when equipped. Auction House 195g [T5 fan-itemdb 2026-12-31] [T2 wowhead-forever 2026-12-31 b:1.60.1.71619] |
-| Head | Living Crown | +18 Int, +14 Spi, +73 healing, +25 spell damage | Leatherworking, binds when equipped. Auction House 284g 99s [T5 fan-itemdb 2026-12-31] [T2 wowhead-forever 2026-12-31 b:1.60.1.71619] |
+| Head | Living Crown | +18 Int, +14 Spi, +73 healing, +25 spell damage | Leatherworking, binds when equipped. Auction House 284g 99s [T5 fan-itemdb 2026-12-31] [T2 wowhead-forever 2026-12-31 b:1.60.1.71619]. Leather [T2 wago 2027-01-01 b:1.60.1.71619] |
 | Neck | Animated Chain Necklace | +8 Sta, +7 Spi, +33 healing, +11 spell damage | Ramstein the Gorger, Stratholme, 10.9% |
-| Shoulders | Premier Linkmail Pauldrons | +19 Sta, +9 Int, +6 Spi, +15 healing, +5 spell damage | Blazik Fireclaw, Horde PvP vendor: 6,350 honor and 10 Arathi Basin Marks of Honor |
+| Shoulders | Premier Linkmail Pauldrons | +19 Sta, +9 Int, +6 Spi, +15 healing, +5 spell damage | Blazik Fireclaw, Horde PvP vendor: 6,350 honor and 10 Arathi Basin Marks of Honor. Mail [T2 wago 2027-01-01 b:1.60.1.71619] |
 | Back | Hide of the Wild | +10 Int, +8 Sta, +42 healing, +14 spell damage | Leatherworking, binds when equipped. Auction House 165g [T5 fan-itemdb 2026-12-31] [T2 wowhead-forever 2026-12-31 b:1.60.1.71619] |
-| Chest | Red Dragonscale Breastplate | +57 healing, +19 spell damage, +20 Fire Resistance | Leatherworking [T2 in-game 2026-12-31] |
-| Wrist | Loomguard Armbraces | +6 Sta, +7 Int, 3 mp5, +29 healing, +10 spell damage | Kirtonos the Herald, Scholomance |
+| Chest | Red Dragonscale Breastplate | +57 healing, +19 spell damage, +20 Fire Resistance | Leatherworking [T2 in-game 2026-12-31]. Mail [T2 wago 2027-01-01 b:1.60.1.71619] |
+| Wrist | Loomguard Armbraces | +6 Sta, +7 Int, 3 mp5, +29 healing, +10 spell damage | Kirtonos the Herald, Scholomance. Mail [T2 wowhead-forever 2027-01-01 b:1.60.1.71619] |
 | Hands | Hands of the Exalted Herald | +13 Int, +12 Spi, +31 healing, +10 spell damage | Princess Moira Bronzebeard, Blackrock Depths, 22.1%. Cloth |
-| Waist | Sash of Mercy | +14 Sta, +12 Spi, +53 healing, +18 spell damage | World drop, binds when equipped. Auction House 400g, usual price about 250g [T5 fan-itemdb 2026-12-31] [T2 wowhead-forever 2026-12-31 b:1.60.1.71619] |
+| Waist | Sash of Mercy | +14 Sta, +12 Spi, +53 healing, +18 spell damage | World drop, binds when equipped. Auction House 400g, usual price about 250g [T5 fan-itemdb 2026-12-31] [T2 wowhead-forever 2026-12-31 b:1.60.1.71619]. Leather [T2 wowhead-forever 2027-01-01 b:1.60.1.71619] |
 | Legs | Padre's Trousers | +20 Int, 7 mp5, +37 healing, +12 spell damage | Illyanna Ravenoak, Dire Maul West. Cloth |
-| Feet | Premier Linkmail Walkers | +17 Sta, +10 Int, +15 healing, +5 spell damage, Ghost Wolf is 15% faster | Blazik Fireclaw, Horde PvP vendor: 7,500 honor and 10 Darkspear Islands Marks of Honor |
+| Feet | Premier Linkmail Walkers | +17 Sta, +10 Int, +15 healing, +5 spell damage, Ghost Wolf is 15% faster | Blazik Fireclaw, Horde PvP vendor: 7,500 honor and 10 Darkspear Islands Marks of Honor. Mail [T2 wago 2027-01-01 b:1.60.1.71619] |
 | Ring 1 | Fordring's Seal | +5 Sta, +6 Int, +37 healing, +12 spell damage | Quest: In Dreams, Western Plaguelands. One reward only; Mark of Fordring is the other |
 | Ring 2 | Band of Mending | +7 Sta, +7 Int, +6 Spi, +31 healing, +10 spell damage | Sothos and Jarien's Heirlooms, Stratholme, 20.5% |
 | Trinket 1 | Serenity Field | +21 healing, +7 spell damage. Use: +72 Spi for 15 sec, 6 min cooldown | Pix Xizzix, Booty Bay: 125 Reals |
@@ -107,28 +107,28 @@ Printed by `python scripts/bis_check.py --profile data/bis/shaman-restoration-60
 | Weapon | Gift of the Elven Magi (dagger) | +6 Sta, +10 Int, +7 Spi, +135 healing, +45 spell damage | Stratholme |
 | Weapon | Lei of the Lifegiver (off-hand) | +11 Sta, 5 mp5, +37 healing, +12 spell damage | Alterac Valley, Frostwolf Clan Exalted |
 | Weapon | Penelope's Rose (off-hand) | +11 Int, +10 Spi, +22 healing, +7 spell damage | Kirtonos the Herald, Scholomance [T5 fan-wowheadguide 2026-12-31] [T2 wowhead-forever 2026-12-31 b:1.60.1.71619] |
-| Head | Crown of The Five Thunders | +16 Sta, +17 Int, +16 Spi, 1% crit, +33 healing, +11 spell damage | Tier 0.5 part 4, healing version |
+| Head | Crown of The Five Thunders | +16 Sta, +17 Int, +16 Spi, 1% crit, +33 healing, +11 spell damage | Tier 0.5 part 4, healing version. Mail [T2 wowhead-forever 2027-01-01 b:1.60.1.71619] |
 | Head | Bad Hat | +17 Int, +17 Spi, +37 healing, +12 spell damage | Quest: Deadliest Catch, Azshara [T5 fan-wowheadguide 2026-12-31] [T2 wowhead-forever 2026-12-31 b:1.60.1.71619]. Cloth |
 | Neck | Jeweled Amulet of Cainwyn | +18 Int, +10 Spi, +18 healing, +6 spell damage | World drop, binds when equipped. Auction House 205g, usual price about 170g [T5 fan-itemdb 2026-12-31] [T2 wowhead-forever 2026-12-31 b:1.60.1.71619] |
 | Neck | Tooth of Gnarr | +7 Sta, +11 Int, 3 mp5, +15 healing, +5 spell damage | General Drakkisath, Blackrock Spire [T5 fan-wowheadguide 2026-12-31] [T2 wowhead-forever 2026-12-31 b:1.60.1.71619] |
 | Neck | Heart of the Fiend | +10 Sta, +10 Spi, +22 healing, +7 spell damage | Kirtonos the Herald, Scholomance [T5 fan-wowheadguide 2026-12-31] [T2 wowhead-forever 2026-12-31 b:1.60.1.71619] |
 | Neck | Tempest Talisman | +6 Int, +6 Spi, 1% crit, +7 healing, +2 spell damage | Hydrospawn, Dire Maul East [T5 fan-method 2026-12-31] [T2 wowhead-forever 2026-12-31 b:1.60.1.71619] |
-| Shoulders | Mantle of The Five Thunders | +12 Sta, +13 Int, +12 Spi, +22 healing, +7 spell damage | Tier 0.5 part 3, healing version |
+| Shoulders | Mantle of The Five Thunders | +12 Sta, +13 Int, +12 Spi, +22 healing, +7 spell damage | Tier 0.5 part 3, healing version. Mail [T2 wowhead-forever 2027-01-01 b:1.60.1.71619] |
 | Shoulders | Mooncloth Shoulders | +9 Sta, +11 Spi, +37 healing, +13 spell damage | Tailoring, binds when equipped. Auction House 195g, one listed [T5 fan-itemdb 2026-12-31] [T2 wowhead-forever 2026-12-31 b:1.60.1.71619]. Cloth |
-| Shoulders | Living Shoulders | +8 Sta, +13 Spi, +3 Nature Resistance, +31 healing, +10 spell damage | Leatherworking, binds when equipped. Auction House 43g 99s [T5 fan-itemdb 2026-12-31] [T2 wowhead-forever 2026-12-31 b:1.60.1.71619] |
+| Shoulders | Living Shoulders | +8 Sta, +13 Spi, +3 Nature Resistance, +31 healing, +10 spell damage | Leatherworking, binds when equipped. Auction House 43g 99s [T5 fan-itemdb 2026-12-31] [T2 wowhead-forever 2026-12-31 b:1.60.1.71619]. Leather [T2 wago 2027-01-01 b:1.60.1.71619] |
 | Back | Drape of Recovery | +8 Sta, 4 mp5, +31 healing, +10 spell damage | Pix Xizzix, Booty Bay: 75 Reals [T5 fan-wowheadguide 2026-12-31] [T2 wowhead-forever 2026-12-31 b:1.60.1.71619] |
 | Chest | Robes of the Exalted | +8 Int, +25 Spi, +40 healing, +13 spell damage | Baron Rivendare, Stratholme. Cloth |
-| Chest | Tunic of The Five Thunders | +16 Sta, +16 Int, +15 Spi, 1% crit, +37 healing, +12 spell damage | Tier 0.5 part 4, healing version |
-| Wrist | Bracers of The Five Thunders | +9 Int, +8 Sta, +11 Spi, +18 healing, +6 spell damage | Tier 0.5 part 1, healing version [T2 in-game 2026-12-31] |
-| Hands | Grasp of The Five Thunders | +11 Int, +10 Sta, +18 Spi, +24 healing, +8 spell damage | Tier 0.5 part 2, healing version [T2 in-game 2026-12-31] |
-| Hands | Mender's Mail Gauntlets | +6 Sta, +9 Int, +9 Spi, +31 healing, +10 spell damage | Leatherworking [T5 fan-wowheadguide 2026-12-31] [T2 wowhead-forever 2026-12-31 b:1.60.1.71619] |
-| Waist | Sash of The Five Thunders | +13 Int, +12 Sta, +12 Spi, +18 healing, +6 spell damage, 0.5% crit | Tier 0.5 part 2, healing version [T2 in-game 2026-12-31] |
+| Chest | Tunic of The Five Thunders | +16 Sta, +16 Int, +15 Spi, 1% crit, +37 healing, +12 spell damage | Tier 0.5 part 4, healing version. Mail [T2 wowhead-forever 2027-01-01 b:1.60.1.71619] |
+| Wrist | Bracers of The Five Thunders | +9 Int, +8 Sta, +11 Spi, +18 healing, +6 spell damage | Tier 0.5 part 1, healing version [T2 in-game 2026-12-31]. Mail [T2 wowhead-forever 2027-01-01 b:1.60.1.71619] |
+| Hands | Grasp of The Five Thunders | +11 Int, +10 Sta, +18 Spi, +24 healing, +8 spell damage | Tier 0.5 part 2, healing version [T2 in-game 2026-12-31]. Mail [T2 wowhead-forever 2027-01-01 b:1.60.1.71619] |
+| Hands | Mender's Mail Gauntlets | +6 Sta, +9 Int, +9 Spi, +31 healing, +10 spell damage | Leatherworking [T5 fan-wowheadguide 2026-12-31] [T2 wowhead-forever 2026-12-31 b:1.60.1.71619]. Mail [T2 wago 2027-01-01 b:1.60.1.71619] |
+| Waist | Sash of The Five Thunders | +13 Int, +12 Sta, +12 Spi, +18 healing, +6 spell damage, 0.5% crit | Tier 0.5 part 2, healing version [T2 in-game 2026-12-31]. Mail [T2 wowhead-forever 2027-01-01 b:1.60.1.71619] |
 | Waist | Wisdom of the Timbermaw | +14 Int, +9 Spi, +31 healing, +11 spell damage | Binds when equipped. Auction House 35g 97s [T5 fan-itemdb 2026-12-31]. Cloth [T2 wowhead-forever 2026-12-31 b:1.60.1.71619] |
 | Waist | Eyestalk Cord | +9 Sta, +18 Int, +31 healing, +10 spell damage | Immol'thar, Dire Maul [T5 fan-wowheadguide 2026-12-31] [T2 wowhead-forever 2026-12-31 b:1.60.1.71619]. Leather |
-| Legs | Legplates of the Chromatic Defier | +14 Sta, +16 Int, +19 Spi, +5 Fire Resistance, +5 Nature Resistance, +5 Frost Resistance, +5 Shadow Resistance, +5 Arcane Resistance, +44 healing, +15 spell damage | Quest from Jeziba the Sculptor: 1 Chromatic Carapace, 10 Brilliant Chromatic Scales, 10 Blood of Heroes, 5 Skin of Shadow |
-| Legs | Leggings of The Five Thunders | +15 Sta, +16 Int, +18 Spi, +31 healing, +10 spell damage | Tier 0.5 part 3, healing version |
-| Legs | Red Dragonscale Leggings | +32 Int, +20 healing, +20 spell damage | Leatherworking [T2 in-game 2026-12-31] |
-| Feet | Greaves of The Five Thunders | +11 Sta, +13 Int, +20 Spi, 2 mp5, +20 healing, +7 spell damage | Tier 0.5 part 3, healing version |
+| Legs | Legplates of the Chromatic Defier | +14 Sta, +16 Int, +19 Spi, +5 Fire Resistance, +5 Nature Resistance, +5 Frost Resistance, +5 Shadow Resistance, +5 Arcane Resistance, +44 healing, +15 spell damage | Quest from Jeziba the Sculptor: 1 Chromatic Carapace, 10 Brilliant Chromatic Scales, 10 Blood of Heroes, 5 Skin of Shadow. Mail [T2 wowhead-forever 2027-01-01 b:1.60.1.71619] |
+| Legs | Leggings of The Five Thunders | +15 Sta, +16 Int, +18 Spi, +31 healing, +10 spell damage | Tier 0.5 part 3, healing version. Mail [T2 wowhead-forever 2027-01-01 b:1.60.1.71619] |
+| Legs | Red Dragonscale Leggings | +32 Int, +20 healing, +20 spell damage | Leatherworking [T2 in-game 2026-12-31]. Mail [T2 wago 2027-01-01 b:1.60.1.71619] |
+| Feet | Greaves of The Five Thunders | +11 Sta, +13 Int, +20 Spi, 2 mp5, +20 healing, +7 spell damage | Tier 0.5 part 3, healing version. Mail [T2 wowhead-forever 2027-01-01 b:1.60.1.71619] |
 | Feet | Verdant Footpads | 5 mp5, +38 healing, +12 spell damage | Stonespine, Stratholme, 30.6%. Leather |
 | Feet | Ogreseer Tower Boots | +13 Int, +13 Spi, +26 healing, +9 spell damage | Spirestone Lord Magus, Blackrock Spire [T5 fan-wowheadguide 2026-12-31] [T2 wowhead-forever 2026-12-31 b:1.60.1.71619]. Cloth |
 | Ring | Blessed Band of Light | +10 Sta, +8 Spi, +31 healing, +10 spell damage | Pix Xizzix, Booty Bay: 75 Reals |
@@ -155,7 +155,7 @@ Four pieces for quick reference. The full raid list, with every boss and drop ch
 |---|---|---|---|
 | Weapon | Gallowsbough (2H staff) | +24 Sta, +32 Int, 1.5% crit, +184 healing, +61 spell damage | Khalith the Dreadspinner, Barrow Deeps |
 | Neck | Umbrinoth's Heart | +12 Sta, +10 Int, +11 Spi, +40 healing, +13 spell damage | Not read |
-| Hands | Hands of the Ancestors | +16 Int, +16 Spi, +53 healing, +18 spell damage. Leather | Elder Tangleclaw, Barrow Deeps |
+| Hands | Hands of the Ancestors | +16 Int, +16 Spi, +53 healing, +18 spell damage. Leather | Elder Tangleclaw, Barrow Deeps. Leather [T2 wowhead-forever 2027-01-01 b:1.60.1.71619] |
 | Ring | Warden's Signet of Resolve | +10 Sta, +15 Spi, +39 healing, +13 spell damage | The Watchers, Exalted |
 
 ## Talents
